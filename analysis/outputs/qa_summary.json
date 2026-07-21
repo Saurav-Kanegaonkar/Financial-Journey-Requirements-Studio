@@ -1,0 +1,26 @@
+{
+  "source_rows": 2032,
+  "requirements_open_or_partial": 66,
+  "highest_friction_step": {
+    "journey_step": "verify identity",
+    "events": 140,
+    "completion_rate_pct": 33.6,
+    "support_contact_rate_pct": 67.1,
+    "avg_customer_effort_score": 60.7
+  },
+  "top_roadmap_candidate": {
+    "rank": 1,
+    "candidate_id": "OPP-12",
+    "opportunity": "Relationship-depth nudges",
+    "primary_segment": "Relationship deepening",
+    "target_metric": "transaction activation",
+    "reach_score": 61,
+    "evidence_score": 94,
+    "confidence_score": 46,
+    "effort_points": 2,
+    "control_risk_score": 84,
+    "weighted_priority_score": 45.8,
+    "priority_band": "Later"
+  },
+  "blocked_experiments": 24
+}

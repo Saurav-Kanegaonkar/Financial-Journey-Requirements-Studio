@@ -1,0 +1,361 @@
+input_id,stakeholder,segment,theme,urgency_score,confidence_score,decision_needed
+STK-0001,Product,Advisor-assisted servicing,unclear funding state,26,64,product priority
+STK-0002,Design,Relationship deepening,missing handoff context,63,20,product priority
+STK-0003,Engineering,Consumer onboarding,alert setup confusion,100,57,engineering sizing
+STK-0004,Risk,Small business setup,audit evidence gap,56,94,design copy
+STK-0005,Compliance,Advisor-assisted servicing,measurement ambiguity,93,50,risk review
+STK-0006,Operations,Relationship deepening,repeated verification,49,87,engineering sizing
+STK-0007,Support,Consumer onboarding,unclear funding state,86,43,product priority
+STK-0008,Customer,Small business setup,missing handoff context,42,80,design copy
+STK-0009,Product,Advisor-assisted servicing,alert setup confusion,79,36,engineering sizing
+STK-0010,Design,Relationship deepening,audit evidence gap,35,73,risk review
+STK-0011,Engineering,Consumer onboarding,measurement ambiguity,72,29,product priority
+STK-0012,Risk,Small business setup,repeated verification,28,66,design copy
+STK-0013,Compliance,Advisor-assisted servicing,unclear funding state,65,22,product priority
+STK-0014,Operations,Relationship deepening,missing handoff context,21,59,product priority
+STK-0015,Support,Consumer onboarding,alert setup confusion,58,96,risk review
+STK-0016,Customer,Small business setup,audit evidence gap,95,52,design copy
+STK-0017,Product,Advisor-assisted servicing,measurement ambiguity,51,89,product priority
+STK-0018,Design,Relationship deepening,repeated verification,88,45,engineering sizing
+STK-0019,Engineering,Consumer onboarding,unclear funding state,44,82,product priority
+STK-0020,Risk,Small business setup,missing handoff context,81,38,risk review
+STK-0021,Compliance,Advisor-assisted servicing,alert setup confusion,37,75,engineering sizing
+STK-0022,Operations,Relationship deepening,audit evidence gap,74,31,product priority
+STK-0023,Support,Consumer onboarding,measurement ambiguity,30,68,product priority
+STK-0024,Customer,Small business setup,repeated verification,67,24,design copy
+STK-0025,Product,Advisor-assisted servicing,unclear funding state,23,61,risk review
+STK-0026,Design,Relationship deepening,missing handoff context,60,98,product priority
+STK-0027,Engineering,Consumer onboarding,alert setup confusion,97,54,engineering sizing
+STK-0028,Risk,Small business setup,audit evidence gap,53,91,design copy
+STK-0029,Compliance,Advisor-assisted servicing,measurement ambiguity,90,47,product priority
+STK-0030,Operations,Relationship deepening,repeated verification,46,84,risk review
+STK-0031,Support,Consumer onboarding,unclear funding state,83,40,product priority
+STK-0032,Customer,Small business setup,missing handoff context,39,77,design copy
+STK-0033,Product,Advisor-assisted servicing,alert setup confusion,76,33,engineering sizing
+STK-0034,Design,Relationship deepening,audit evidence gap,32,70,product priority
+STK-0035,Engineering,Consumer onboarding,measurement ambiguity,69,26,risk review
+STK-0036,Risk,Small business setup,repeated verification,25,63,design copy
+STK-0037,Compliance,Advisor-assisted servicing,unclear funding state,62,100,product priority
+STK-0038,Operations,Relationship deepening,missing handoff context,99,56,product priority
+STK-0039,Support,Consumer onboarding,alert setup confusion,55,93,engineering sizing
+STK-0040,Customer,Small business setup,audit evidence gap,92,49,risk review
+STK-0041,Product,Advisor-assisted servicing,measurement ambiguity,48,86,product priority
+STK-0042,Design,Relationship deepening,repeated verification,85,42,engineering sizing
+STK-0043,Engineering,Consumer onboarding,unclear funding state,41,79,product priority
+STK-0044,Risk,Small business setup,missing handoff context,78,35,design copy
+STK-0045,Compliance,Advisor-assisted servicing,alert setup confusion,34,72,risk review
+STK-0046,Operations,Relationship deepening,audit evidence gap,71,28,product priority
+STK-0047,Support,Consumer onboarding,measurement ambiguity,27,65,product priority
+STK-0048,Customer,Small business setup,repeated verification,64,21,design copy
+STK-0049,Product,Advisor-assisted servicing,unclear funding state,20,58,product priority
+STK-0050,Design,Relationship deepening,missing handoff context,57,95,risk review
+STK-0051,Engineering,Consumer onboarding,alert setup confusion,94,51,engineering sizing
+STK-0052,Risk,Small business setup,audit evidence gap,50,88,design copy
+STK-0053,Compliance,Advisor-assisted servicing,measurement ambiguity,87,44,product priority
+STK-0054,Operations,Relationship deepening,repeated verification,43,81,engineering sizing
+STK-0055,Support,Consumer onboarding,unclear funding state,80,37,risk review
+STK-0056,Customer,Small business setup,missing handoff context,36,74,design copy
+STK-0057,Product,Advisor-assisted servicing,alert setup confusion,73,30,engineering sizing
+STK-0058,Design,Relationship deepening,audit evidence gap,29,67,product priority
+STK-0059,Engineering,Consumer onboarding,measurement ambiguity,66,23,product priority
+STK-0060,Risk,Small business setup,repeated verification,22,60,risk review
+STK-0061,Compliance,Advisor-assisted servicing,unclear funding state,59,97,product priority
+STK-0062,Operations,Relationship deepening,missing handoff context,96,53,product priority
+STK-0063,Support,Consumer onboarding,alert setup confusion,52,90,engineering sizing
+STK-0064,Customer,Small business setup,audit evidence gap,89,46,design copy
+STK-0065,Product,Advisor-assisted servicing,measurement ambiguity,45,83,risk review
+STK-0066,Design,Relationship deepening,repeated verification,82,39,engineering sizing
+STK-0067,Engineering,Consumer onboarding,unclear funding state,38,76,product priority
+STK-0068,Risk,Small business setup,missing handoff context,75,32,design copy
+STK-0069,Compliance,Advisor-assisted servicing,alert setup confusion,31,69,engineering sizing
+STK-0070,Operations,Relationship deepening,audit evidence gap,68,25,risk review
+STK-0071,Support,Consumer onboarding,measurement ambiguity,24,62,product priority
+STK-0072,Customer,Small business setup,repeated verification,61,99,design copy
+STK-0073,Product,Advisor-assisted servicing,unclear funding state,98,55,product priority
+STK-0074,Design,Relationship deepening,missing handoff context,54,92,product priority
+STK-0075,Engineering,Consumer onboarding,alert setup confusion,91,48,risk review
+STK-0076,Risk,Small business setup,audit evidence gap,47,85,design copy
+STK-0077,Compliance,Advisor-assisted servicing,measurement ambiguity,84,41,product priority
+STK-0078,Operations,Relationship deepening,repeated verification,40,78,engineering sizing
+STK-0079,Support,Consumer onboarding,unclear funding state,77,34,product priority
+STK-0080,Customer,Small business setup,missing handoff context,33,71,risk review
+STK-0081,Product,Advisor-assisted servicing,alert setup confusion,70,27,engineering sizing
+STK-0082,Design,Relationship deepening,audit evidence gap,26,64,product priority
+STK-0083,Engineering,Consumer onboarding,measurement ambiguity,63,20,product priority
+STK-0084,Risk,Small business setup,repeated verification,100,57,design copy
+STK-0085,Compliance,Advisor-assisted servicing,unclear funding state,56,94,risk review
+STK-0086,Operations,Relationship deepening,missing handoff context,93,50,product priority
+STK-0087,Support,Consumer onboarding,alert setup confusion,49,87,engineering sizing
+STK-0088,Customer,Small business setup,audit evidence gap,86,43,design copy
+STK-0089,Product,Advisor-assisted servicing,measurement ambiguity,42,80,product priority
+STK-0090,Design,Relationship deepening,repeated verification,79,36,risk review
+STK-0091,Engineering,Consumer onboarding,unclear funding state,35,73,product priority
+STK-0092,Risk,Small business setup,missing handoff context,72,29,design copy
+STK-0093,Compliance,Advisor-assisted servicing,alert setup confusion,28,66,engineering sizing
+STK-0094,Operations,Relationship deepening,audit evidence gap,65,22,product priority
+STK-0095,Support,Consumer onboarding,measurement ambiguity,21,59,risk review
+STK-0096,Customer,Small business setup,repeated verification,58,96,design copy
+STK-0097,Product,Advisor-assisted servicing,unclear funding state,95,52,product priority
+STK-0098,Design,Relationship deepening,missing handoff context,51,89,product priority
+STK-0099,Engineering,Consumer onboarding,alert setup confusion,88,45,engineering sizing
+STK-0100,Risk,Small business setup,audit evidence gap,44,82,risk review
+STK-0101,Compliance,Advisor-assisted servicing,measurement ambiguity,81,38,product priority
+STK-0102,Operations,Relationship deepening,repeated verification,37,75,engineering sizing
+STK-0103,Support,Consumer onboarding,unclear funding state,74,31,product priority
+STK-0104,Customer,Small business setup,missing handoff context,30,68,design copy
+STK-0105,Product,Advisor-assisted servicing,alert setup confusion,67,24,risk review
+STK-0106,Design,Relationship deepening,audit evidence gap,23,61,product priority
+STK-0107,Engineering,Consumer onboarding,measurement ambiguity,60,98,product priority
+STK-0108,Risk,Small business setup,repeated verification,97,54,design copy
+STK-0109,Compliance,Advisor-assisted servicing,unclear funding state,53,91,product priority
+STK-0110,Operations,Relationship deepening,missing handoff context,90,47,risk review
+STK-0111,Support,Consumer onboarding,alert setup confusion,46,84,engineering sizing
+STK-0112,Customer,Small business setup,audit evidence gap,83,40,design copy
+STK-0113,Product,Advisor-assisted servicing,measurement ambiguity,39,77,product priority
+STK-0114,Design,Relationship deepening,repeated verification,76,33,engineering sizing
+STK-0115,Engineering,Consumer onboarding,unclear funding state,32,70,risk review
+STK-0116,Risk,Small business setup,missing handoff context,69,26,design copy
+STK-0117,Compliance,Advisor-assisted servicing,alert setup confusion,25,63,engineering sizing
+STK-0118,Operations,Relationship deepening,audit evidence gap,62,100,product priority
+STK-0119,Support,Consumer onboarding,measurement ambiguity,99,56,product priority
+STK-0120,Customer,Small business setup,repeated verification,55,93,risk review
+STK-0121,Product,Advisor-assisted servicing,unclear funding state,92,49,product priority
+STK-0122,Design,Relationship deepening,missing handoff context,48,86,product priority
+STK-0123,Engineering,Consumer onboarding,alert setup confusion,85,42,engineering sizing
+STK-0124,Risk,Small business setup,audit evidence gap,41,79,design copy
+STK-0125,Compliance,Advisor-assisted servicing,measurement ambiguity,78,35,risk review
+STK-0126,Operations,Relationship deepening,repeated verification,34,72,engineering sizing
+STK-0127,Support,Consumer onboarding,unclear funding state,71,28,product priority
+STK-0128,Customer,Small business setup,missing handoff context,27,65,design copy
+STK-0129,Product,Advisor-assisted servicing,alert setup confusion,64,21,engineering sizing
+STK-0130,Design,Relationship deepening,audit evidence gap,20,58,risk review
+STK-0131,Engineering,Consumer onboarding,measurement ambiguity,57,95,product priority
+STK-0132,Risk,Small business setup,repeated verification,94,51,design copy
+STK-0133,Compliance,Advisor-assisted servicing,unclear funding state,50,88,product priority
+STK-0134,Operations,Relationship deepening,missing handoff context,87,44,product priority
+STK-0135,Support,Consumer onboarding,alert setup confusion,43,81,risk review
+STK-0136,Customer,Small business setup,audit evidence gap,80,37,design copy
+STK-0137,Product,Advisor-assisted servicing,measurement ambiguity,36,74,product priority
+STK-0138,Design,Relationship deepening,repeated verification,73,30,engineering sizing
+STK-0139,Engineering,Consumer onboarding,unclear funding state,29,67,product priority
+STK-0140,Risk,Small business setup,missing handoff context,66,23,risk review
+STK-0141,Compliance,Advisor-assisted servicing,alert setup confusion,22,60,engineering sizing
+STK-0142,Operations,Relationship deepening,audit evidence gap,59,97,product priority
+STK-0143,Support,Consumer onboarding,measurement ambiguity,96,53,product priority
+STK-0144,Customer,Small business setup,repeated verification,52,90,design copy
+STK-0145,Product,Advisor-assisted servicing,unclear funding state,89,46,risk review
+STK-0146,Design,Relationship deepening,missing handoff context,45,83,product priority
+STK-0147,Engineering,Consumer onboarding,alert setup confusion,82,39,engineering sizing
+STK-0148,Risk,Small business setup,audit evidence gap,38,76,design copy
+STK-0149,Compliance,Advisor-assisted servicing,measurement ambiguity,75,32,product priority
+STK-0150,Operations,Relationship deepening,repeated verification,31,69,risk review
+STK-0151,Support,Consumer onboarding,unclear funding state,68,25,product priority
+STK-0152,Customer,Small business setup,missing handoff context,24,62,design copy
+STK-0153,Product,Advisor-assisted servicing,alert setup confusion,61,99,engineering sizing
+STK-0154,Design,Relationship deepening,audit evidence gap,98,55,product priority
+STK-0155,Engineering,Consumer onboarding,measurement ambiguity,54,92,risk review
+STK-0156,Risk,Small business setup,repeated verification,91,48,design copy
+STK-0157,Compliance,Advisor-assisted servicing,unclear funding state,47,85,product priority
+STK-0158,Operations,Relationship deepening,missing handoff context,84,41,product priority
+STK-0159,Support,Consumer onboarding,alert setup confusion,40,78,engineering sizing
+STK-0160,Customer,Small business setup,audit evidence gap,77,34,risk review
+STK-0161,Product,Advisor-assisted servicing,measurement ambiguity,33,71,product priority
+STK-0162,Design,Relationship deepening,repeated verification,70,27,engineering sizing
+STK-0163,Engineering,Consumer onboarding,unclear funding state,26,64,product priority
+STK-0164,Risk,Small business setup,missing handoff context,63,20,design copy
+STK-0165,Compliance,Advisor-assisted servicing,alert setup confusion,100,57,risk review
+STK-0166,Operations,Relationship deepening,audit evidence gap,56,94,product priority
+STK-0167,Support,Consumer onboarding,measurement ambiguity,93,50,product priority
+STK-0168,Customer,Small business setup,repeated verification,49,87,design copy
+STK-0169,Product,Advisor-assisted servicing,unclear funding state,86,43,product priority
+STK-0170,Design,Relationship deepening,missing handoff context,42,80,risk review
+STK-0171,Engineering,Consumer onboarding,alert setup confusion,79,36,engineering sizing
+STK-0172,Risk,Small business setup,audit evidence gap,35,73,design copy
+STK-0173,Compliance,Advisor-assisted servicing,measurement ambiguity,72,29,product priority
+STK-0174,Operations,Relationship deepening,repeated verification,28,66,engineering sizing
+STK-0175,Support,Consumer onboarding,unclear funding state,65,22,risk review
+STK-0176,Customer,Small business setup,missing handoff context,21,59,design copy
+STK-0177,Product,Advisor-assisted servicing,alert setup confusion,58,96,engineering sizing
+STK-0178,Design,Relationship deepening,audit evidence gap,95,52,product priority
+STK-0179,Engineering,Consumer onboarding,measurement ambiguity,51,89,product priority
+STK-0180,Risk,Small business setup,repeated verification,88,45,risk review
+STK-0181,Compliance,Advisor-assisted servicing,unclear funding state,44,82,product priority
+STK-0182,Operations,Relationship deepening,missing handoff context,81,38,product priority
+STK-0183,Support,Consumer onboarding,alert setup confusion,37,75,engineering sizing
+STK-0184,Customer,Small business setup,audit evidence gap,74,31,design copy
+STK-0185,Product,Advisor-assisted servicing,measurement ambiguity,30,68,risk review
+STK-0186,Design,Relationship deepening,repeated verification,67,24,engineering sizing
+STK-0187,Engineering,Consumer onboarding,unclear funding state,23,61,product priority
+STK-0188,Risk,Small business setup,missing handoff context,60,98,design copy
+STK-0189,Compliance,Advisor-assisted servicing,alert setup confusion,97,54,engineering sizing
+STK-0190,Operations,Relationship deepening,audit evidence gap,53,91,risk review
+STK-0191,Support,Consumer onboarding,measurement ambiguity,90,47,product priority
+STK-0192,Customer,Small business setup,repeated verification,46,84,design copy
+STK-0193,Product,Advisor-assisted servicing,unclear funding state,83,40,product priority
+STK-0194,Design,Relationship deepening,missing handoff context,39,77,product priority
+STK-0195,Engineering,Consumer onboarding,alert setup confusion,76,33,risk review
+STK-0196,Risk,Small business setup,audit evidence gap,32,70,design copy
+STK-0197,Compliance,Advisor-assisted servicing,measurement ambiguity,69,26,product priority
+STK-0198,Operations,Relationship deepening,repeated verification,25,63,engineering sizing
+STK-0199,Support,Consumer onboarding,unclear funding state,62,100,product priority
+STK-0200,Customer,Small business setup,missing handoff context,99,56,risk review
+STK-0201,Product,Advisor-assisted servicing,alert setup confusion,55,93,engineering sizing
+STK-0202,Design,Relationship deepening,audit evidence gap,92,49,product priority
+STK-0203,Engineering,Consumer onboarding,measurement ambiguity,48,86,product priority
+STK-0204,Risk,Small business setup,repeated verification,85,42,design copy
+STK-0205,Compliance,Advisor-assisted servicing,unclear funding state,41,79,risk review
+STK-0206,Operations,Relationship deepening,missing handoff context,78,35,product priority
+STK-0207,Support,Consumer onboarding,alert setup confusion,34,72,engineering sizing
+STK-0208,Customer,Small business setup,audit evidence gap,71,28,design copy
+STK-0209,Product,Advisor-assisted servicing,measurement ambiguity,27,65,product priority
+STK-0210,Design,Relationship deepening,repeated verification,64,21,risk review
+STK-0211,Engineering,Consumer onboarding,unclear funding state,20,58,product priority
+STK-0212,Risk,Small business setup,missing handoff context,57,95,design copy
+STK-0213,Compliance,Advisor-assisted servicing,alert setup confusion,94,51,engineering sizing
+STK-0214,Operations,Relationship deepening,audit evidence gap,50,88,product priority
+STK-0215,Support,Consumer onboarding,measurement ambiguity,87,44,risk review
+STK-0216,Customer,Small business setup,repeated verification,43,81,design copy
+STK-0217,Product,Advisor-assisted servicing,unclear funding state,80,37,product priority
+STK-0218,Design,Relationship deepening,missing handoff context,36,74,product priority
+STK-0219,Engineering,Consumer onboarding,alert setup confusion,73,30,engineering sizing
+STK-0220,Risk,Small business setup,audit evidence gap,29,67,risk review
+STK-0221,Compliance,Advisor-assisted servicing,measurement ambiguity,66,23,product priority
+STK-0222,Operations,Relationship deepening,repeated verification,22,60,engineering sizing
+STK-0223,Support,Consumer onboarding,unclear funding state,59,97,product priority
+STK-0224,Customer,Small business setup,missing handoff context,96,53,design copy
+STK-0225,Product,Advisor-assisted servicing,alert setup confusion,52,90,risk review
+STK-0226,Design,Relationship deepening,audit evidence gap,89,46,product priority
+STK-0227,Engineering,Consumer onboarding,measurement ambiguity,45,83,product priority
+STK-0228,Risk,Small business setup,repeated verification,82,39,design copy
+STK-0229,Compliance,Advisor-assisted servicing,unclear funding state,38,76,product priority
+STK-0230,Operations,Relationship deepening,missing handoff context,75,32,risk review
+STK-0231,Support,Consumer onboarding,alert setup confusion,31,69,engineering sizing
+STK-0232,Customer,Small business setup,audit evidence gap,68,25,design copy
+STK-0233,Product,Advisor-assisted servicing,measurement ambiguity,24,62,product priority
+STK-0234,Design,Relationship deepening,repeated verification,61,99,engineering sizing
+STK-0235,Engineering,Consumer onboarding,unclear funding state,98,55,risk review
+STK-0236,Risk,Small business setup,missing handoff context,54,92,design copy
+STK-0237,Compliance,Advisor-assisted servicing,alert setup confusion,91,48,engineering sizing
+STK-0238,Operations,Relationship deepening,audit evidence gap,47,85,product priority
+STK-0239,Support,Consumer onboarding,measurement ambiguity,84,41,product priority
+STK-0240,Customer,Small business setup,repeated verification,40,78,risk review
+STK-0241,Product,Advisor-assisted servicing,unclear funding state,77,34,product priority
+STK-0242,Design,Relationship deepening,missing handoff context,33,71,product priority
+STK-0243,Engineering,Consumer onboarding,alert setup confusion,70,27,engineering sizing
+STK-0244,Risk,Small business setup,audit evidence gap,26,64,design copy
+STK-0245,Compliance,Advisor-assisted servicing,measurement ambiguity,63,20,risk review
+STK-0246,Operations,Relationship deepening,repeated verification,100,57,engineering sizing
+STK-0247,Support,Consumer onboarding,unclear funding state,56,94,product priority
+STK-0248,Customer,Small business setup,missing handoff context,93,50,design copy
+STK-0249,Product,Advisor-assisted servicing,alert setup confusion,49,87,engineering sizing
+STK-0250,Design,Relationship deepening,audit evidence gap,86,43,risk review
+STK-0251,Engineering,Consumer onboarding,measurement ambiguity,42,80,product priority
+STK-0252,Risk,Small business setup,repeated verification,79,36,design copy
+STK-0253,Compliance,Advisor-assisted servicing,unclear funding state,35,73,product priority
+STK-0254,Operations,Relationship deepening,missing handoff context,72,29,product priority
+STK-0255,Support,Consumer onboarding,alert setup confusion,28,66,risk review
+STK-0256,Customer,Small business setup,audit evidence gap,65,22,design copy
+STK-0257,Product,Advisor-assisted servicing,measurement ambiguity,21,59,product priority
+STK-0258,Design,Relationship deepening,repeated verification,58,96,engineering sizing
+STK-0259,Engineering,Consumer onboarding,unclear funding state,95,52,product priority
+STK-0260,Risk,Small business setup,missing handoff context,51,89,risk review
+STK-0261,Compliance,Advisor-assisted servicing,alert setup confusion,88,45,engineering sizing
+STK-0262,Operations,Relationship deepening,audit evidence gap,44,82,product priority
+STK-0263,Support,Consumer onboarding,measurement ambiguity,81,38,product priority
+STK-0264,Customer,Small business setup,repeated verification,37,75,design copy
+STK-0265,Product,Advisor-assisted servicing,unclear funding state,74,31,risk review
+STK-0266,Design,Relationship deepening,missing handoff context,30,68,product priority
+STK-0267,Engineering,Consumer onboarding,alert setup confusion,67,24,engineering sizing
+STK-0268,Risk,Small business setup,audit evidence gap,23,61,design copy
+STK-0269,Compliance,Advisor-assisted servicing,measurement ambiguity,60,98,product priority
+STK-0270,Operations,Relationship deepening,repeated verification,97,54,risk review
+STK-0271,Support,Consumer onboarding,unclear funding state,53,91,product priority
+STK-0272,Customer,Small business setup,missing handoff context,90,47,design copy
+STK-0273,Product,Advisor-assisted servicing,alert setup confusion,46,84,engineering sizing
+STK-0274,Design,Relationship deepening,audit evidence gap,83,40,product priority
+STK-0275,Engineering,Consumer onboarding,measurement ambiguity,39,77,risk review
+STK-0276,Risk,Small business setup,repeated verification,76,33,design copy
+STK-0277,Compliance,Advisor-assisted servicing,unclear funding state,32,70,product priority
+STK-0278,Operations,Relationship deepening,missing handoff context,69,26,product priority
+STK-0279,Support,Consumer onboarding,alert setup confusion,25,63,engineering sizing
+STK-0280,Customer,Small business setup,audit evidence gap,62,100,risk review
+STK-0281,Product,Advisor-assisted servicing,measurement ambiguity,99,56,product priority
+STK-0282,Design,Relationship deepening,repeated verification,55,93,engineering sizing
+STK-0283,Engineering,Consumer onboarding,unclear funding state,92,49,product priority
+STK-0284,Risk,Small business setup,missing handoff context,48,86,design copy
+STK-0285,Compliance,Advisor-assisted servicing,alert setup confusion,85,42,risk review
+STK-0286,Operations,Relationship deepening,audit evidence gap,41,79,product priority
+STK-0287,Support,Consumer onboarding,measurement ambiguity,78,35,product priority
+STK-0288,Customer,Small business setup,repeated verification,34,72,design copy
+STK-0289,Product,Advisor-assisted servicing,unclear funding state,71,28,product priority
+STK-0290,Design,Relationship deepening,missing handoff context,27,65,risk review
+STK-0291,Engineering,Consumer onboarding,alert setup confusion,64,21,engineering sizing
+STK-0292,Risk,Small business setup,audit evidence gap,20,58,design copy
+STK-0293,Compliance,Advisor-assisted servicing,measurement ambiguity,57,95,product priority
+STK-0294,Operations,Relationship deepening,repeated verification,94,51,engineering sizing
+STK-0295,Support,Consumer onboarding,unclear funding state,50,88,risk review
+STK-0296,Customer,Small business setup,missing handoff context,87,44,design copy
+STK-0297,Product,Advisor-assisted servicing,alert setup confusion,43,81,engineering sizing
+STK-0298,Design,Relationship deepening,audit evidence gap,80,37,product priority
+STK-0299,Engineering,Consumer onboarding,measurement ambiguity,36,74,product priority
+STK-0300,Risk,Small business setup,repeated verification,73,30,risk review
+STK-0301,Compliance,Advisor-assisted servicing,unclear funding state,29,67,product priority
+STK-0302,Operations,Relationship deepening,missing handoff context,66,23,product priority
+STK-0303,Support,Consumer onboarding,alert setup confusion,22,60,engineering sizing
+STK-0304,Customer,Small business setup,audit evidence gap,59,97,design copy
+STK-0305,Product,Advisor-assisted servicing,measurement ambiguity,96,53,risk review
+STK-0306,Design,Relationship deepening,repeated verification,52,90,engineering sizing
+STK-0307,Engineering,Consumer onboarding,unclear funding state,89,46,product priority
+STK-0308,Risk,Small business setup,missing handoff context,45,83,design copy
+STK-0309,Compliance,Advisor-assisted servicing,alert setup confusion,82,39,engineering sizing
+STK-0310,Operations,Relationship deepening,audit evidence gap,38,76,risk review
+STK-0311,Support,Consumer onboarding,measurement ambiguity,75,32,product priority
+STK-0312,Customer,Small business setup,repeated verification,31,69,design copy
+STK-0313,Product,Advisor-assisted servicing,unclear funding state,68,25,product priority
+STK-0314,Design,Relationship deepening,missing handoff context,24,62,product priority
+STK-0315,Engineering,Consumer onboarding,alert setup confusion,61,99,risk review
+STK-0316,Risk,Small business setup,audit evidence gap,98,55,design copy
+STK-0317,Compliance,Advisor-assisted servicing,measurement ambiguity,54,92,product priority
+STK-0318,Operations,Relationship deepening,repeated verification,91,48,engineering sizing
+STK-0319,Support,Consumer onboarding,unclear funding state,47,85,product priority
+STK-0320,Customer,Small business setup,missing handoff context,84,41,risk review
+STK-0321,Product,Advisor-assisted servicing,alert setup confusion,40,78,engineering sizing
+STK-0322,Design,Relationship deepening,audit evidence gap,77,34,product priority
+STK-0323,Engineering,Consumer onboarding,measurement ambiguity,33,71,product priority
+STK-0324,Risk,Small business setup,repeated verification,70,27,design copy
+STK-0325,Compliance,Advisor-assisted servicing,unclear funding state,26,64,risk review
+STK-0326,Operations,Relationship deepening,missing handoff context,63,20,product priority
+STK-0327,Support,Consumer onboarding,alert setup confusion,100,57,engineering sizing
+STK-0328,Customer,Small business setup,audit evidence gap,56,94,design copy
+STK-0329,Product,Advisor-assisted servicing,measurement ambiguity,93,50,product priority
+STK-0330,Design,Relationship deepening,repeated verification,49,87,risk review
+STK-0331,Engineering,Consumer onboarding,unclear funding state,86,43,product priority
+STK-0332,Risk,Small business setup,missing handoff context,42,80,design copy
+STK-0333,Compliance,Advisor-assisted servicing,alert setup confusion,79,36,engineering sizing
+STK-0334,Operations,Relationship deepening,audit evidence gap,35,73,product priority
+STK-0335,Support,Consumer onboarding,measurement ambiguity,72,29,risk review
+STK-0336,Customer,Small business setup,repeated verification,28,66,design copy
+STK-0337,Product,Advisor-assisted servicing,unclear funding state,65,22,product priority
+STK-0338,Design,Relationship deepening,missing handoff context,21,59,product priority
+STK-0339,Engineering,Consumer onboarding,alert setup confusion,58,96,engineering sizing
+STK-0340,Risk,Small business setup,audit evidence gap,95,52,risk review
+STK-0341,Compliance,Advisor-assisted servicing,measurement ambiguity,51,89,product priority
+STK-0342,Operations,Relationship deepening,repeated verification,88,45,engineering sizing
+STK-0343,Support,Consumer onboarding,unclear funding state,44,82,product priority
+STK-0344,Customer,Small business setup,missing handoff context,81,38,design copy
+STK-0345,Product,Advisor-assisted servicing,alert setup confusion,37,75,risk review
+STK-0346,Design,Relationship deepening,audit evidence gap,74,31,product priority
+STK-0347,Engineering,Consumer onboarding,measurement ambiguity,30,68,product priority
+STK-0348,Risk,Small business setup,repeated verification,67,24,design copy
+STK-0349,Compliance,Advisor-assisted servicing,unclear funding state,23,61,product priority
+STK-0350,Operations,Relationship deepening,missing handoff context,60,98,risk review
+STK-0351,Support,Consumer onboarding,alert setup confusion,97,54,engineering sizing
+STK-0352,Customer,Small business setup,audit evidence gap,53,91,design copy
+STK-0353,Product,Advisor-assisted servicing,measurement ambiguity,90,47,product priority
+STK-0354,Design,Relationship deepening,repeated verification,46,84,engineering sizing
+STK-0355,Engineering,Consumer onboarding,unclear funding state,83,40,risk review
+STK-0356,Risk,Small business setup,missing handoff context,39,77,design copy
+STK-0357,Compliance,Advisor-assisted servicing,alert setup confusion,76,33,engineering sizing
+STK-0358,Operations,Relationship deepening,audit evidence gap,32,70,product priority
+STK-0359,Support,Consumer onboarding,measurement ambiguity,69,26,product priority
+STK-0360,Customer,Small business setup,repeated verification,25,63,risk review

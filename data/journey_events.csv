@@ -1,0 +1,981 @@
+event_id,segment,channel,journey_step,week,completed,minutes_to_complete,customer_effort_score,support_contact,product_depth_signal
+EVT-00001,Relationship deepening,branch handoff,verify identity,2026-W02,true,16,70,false,0
+EVT-00002,Consumer onboarding,contact center,link funding source,2026-W03,false,44,26,true,0
+EVT-00003,Small business setup,mobile,select product goal,2026-W04,true,9,63,false,0
+EVT-00004,Advisor-assisted servicing,web,schedule transfer,2026-W05,false,37,100,true,0
+EVT-00005,Relationship deepening,branch handoff,configure alerts,2026-W06,true,24,56,false,0
+EVT-00006,Consumer onboarding,contact center,confirm relationship,2026-W01,true,24,93,true,1
+EVT-00007,Small business setup,mobile,discover product fit,2026-W02,true,17,49,false,0
+EVT-00008,Advisor-assisted servicing,web,verify identity,2026-W03,false,23,86,true,0
+EVT-00009,Relationship deepening,branch handoff,link funding source,2026-W04,false,60,42,true,0
+EVT-00010,Consumer onboarding,contact center,select product goal,2026-W05,true,3,79,true,0
+EVT-00011,Small business setup,mobile,schedule transfer,2026-W06,false,53,35,true,0
+EVT-00012,Advisor-assisted servicing,web,configure alerts,2026-W01,true,18,72,false,0
+EVT-00013,Relationship deepening,branch handoff,confirm relationship,2026-W02,false,46,28,true,1
+EVT-00014,Consumer onboarding,contact center,discover product fit,2026-W03,true,11,65,false,0
+EVT-00015,Small business setup,mobile,verify identity,2026-W04,false,39,21,true,0
+EVT-00016,Advisor-assisted servicing,web,link funding source,2026-W05,true,4,58,false,0
+EVT-00017,Relationship deepening,branch handoff,select product goal,2026-W06,true,4,95,true,0
+EVT-00018,Consumer onboarding,contact center,schedule transfer,2026-W01,true,19,51,false,0
+EVT-00019,Small business setup,mobile,configure alerts,2026-W02,false,25,88,true,0
+EVT-00020,Advisor-assisted servicing,web,confirm relationship,2026-W03,false,62,44,true,0
+EVT-00021,Relationship deepening,branch handoff,discover product fit,2026-W04,true,5,81,true,0
+EVT-00022,Consumer onboarding,contact center,verify identity,2026-W05,false,55,37,true,0
+EVT-00023,Small business setup,mobile,link funding source,2026-W06,true,20,74,false,0
+EVT-00024,Advisor-assisted servicing,web,select product goal,2026-W01,false,48,30,true,0
+EVT-00025,Relationship deepening,branch handoff,schedule transfer,2026-W02,true,13,67,false,0
+EVT-00026,Consumer onboarding,contact center,configure alerts,2026-W03,false,41,23,true,1
+EVT-00027,Small business setup,mobile,confirm relationship,2026-W04,true,6,60,false,1
+EVT-00028,Advisor-assisted servicing,web,discover product fit,2026-W05,false,34,97,true,0
+EVT-00029,Relationship deepening,branch handoff,verify identity,2026-W06,true,21,53,false,0
+EVT-00030,Consumer onboarding,contact center,link funding source,2026-W01,true,14,90,true,0
+EVT-00031,Small business setup,mobile,select product goal,2026-W02,false,64,46,true,0
+EVT-00032,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,7,83,true,0
+EVT-00033,Relationship deepening,branch handoff,configure alerts,2026-W04,false,57,39,true,0
+EVT-00034,Consumer onboarding,contact center,confirm relationship,2026-W05,true,22,76,false,2
+EVT-00035,Small business setup,mobile,discover product fit,2026-W06,false,50,32,true,0
+EVT-00036,Advisor-assisted servicing,web,verify identity,2026-W01,true,15,69,false,0
+EVT-00037,Relationship deepening,branch handoff,link funding source,2026-W02,false,43,25,true,0
+EVT-00038,Consumer onboarding,contact center,select product goal,2026-W03,true,8,62,true,0
+EVT-00039,Small business setup,mobile,schedule transfer,2026-W04,false,36,99,true,1
+EVT-00040,Advisor-assisted servicing,web,configure alerts,2026-W05,true,23,55,false,0
+EVT-00041,Relationship deepening,branch handoff,confirm relationship,2026-W06,true,23,92,true,3
+EVT-00042,Consumer onboarding,contact center,discover product fit,2026-W01,false,19,48,true,0
+EVT-00043,Small business setup,mobile,verify identity,2026-W02,false,22,85,true,0
+EVT-00044,Advisor-assisted servicing,web,link funding source,2026-W03,false,59,41,true,0
+EVT-00045,Relationship deepening,branch handoff,select product goal,2026-W04,true,24,78,false,0
+EVT-00046,Consumer onboarding,contact center,schedule transfer,2026-W05,false,52,34,true,0
+EVT-00047,Small business setup,mobile,configure alerts,2026-W06,true,17,71,false,0
+EVT-00048,Advisor-assisted servicing,web,confirm relationship,2026-W01,false,45,27,true,0
+EVT-00049,Relationship deepening,branch handoff,discover product fit,2026-W02,true,10,64,false,0
+EVT-00050,Consumer onboarding,contact center,verify identity,2026-W03,false,38,20,true,0
+EVT-00051,Small business setup,mobile,link funding source,2026-W04,true,3,57,false,0
+EVT-00052,Advisor-assisted servicing,web,select product goal,2026-W05,true,3,94,true,1
+EVT-00053,Relationship deepening,branch handoff,schedule transfer,2026-W06,true,18,50,false,0
+EVT-00054,Consumer onboarding,contact center,configure alerts,2026-W01,false,24,87,true,0
+EVT-00055,Small business setup,mobile,confirm relationship,2026-W02,false,61,43,true,0
+EVT-00056,Advisor-assisted servicing,web,discover product fit,2026-W03,true,4,80,true,0
+EVT-00057,Relationship deepening,branch handoff,verify identity,2026-W04,false,54,36,true,0
+EVT-00058,Consumer onboarding,contact center,link funding source,2026-W05,true,19,73,false,0
+EVT-00059,Small business setup,mobile,select product goal,2026-W06,false,47,29,true,0
+EVT-00060,Advisor-assisted servicing,web,schedule transfer,2026-W01,true,12,66,false,0
+EVT-00061,Relationship deepening,branch handoff,configure alerts,2026-W02,false,40,22,true,0
+EVT-00062,Consumer onboarding,contact center,confirm relationship,2026-W03,true,5,59,false,3
+EVT-00063,Small business setup,mobile,discover product fit,2026-W04,false,33,96,true,0
+EVT-00064,Advisor-assisted servicing,web,verify identity,2026-W05,true,20,52,false,0
+EVT-00065,Relationship deepening,branch handoff,link funding source,2026-W06,true,13,89,true,1
+EVT-00066,Consumer onboarding,contact center,select product goal,2026-W01,false,63,45,true,0
+EVT-00067,Small business setup,mobile,schedule transfer,2026-W02,true,6,82,true,0
+EVT-00068,Advisor-assisted servicing,web,configure alerts,2026-W03,false,56,38,true,0
+EVT-00069,Relationship deepening,branch handoff,confirm relationship,2026-W04,true,21,75,false,1
+EVT-00070,Consumer onboarding,contact center,discover product fit,2026-W05,false,49,31,true,0
+EVT-00071,Small business setup,mobile,verify identity,2026-W06,true,14,68,false,0
+EVT-00072,Advisor-assisted servicing,web,link funding source,2026-W01,false,42,24,true,0
+EVT-00073,Relationship deepening,branch handoff,select product goal,2026-W02,true,7,61,false,0
+EVT-00074,Consumer onboarding,contact center,schedule transfer,2026-W03,false,35,98,true,0
+EVT-00075,Small business setup,mobile,configure alerts,2026-W04,true,22,54,false,0
+EVT-00076,Advisor-assisted servicing,web,confirm relationship,2026-W05,true,15,91,true,2
+EVT-00077,Relationship deepening,branch handoff,discover product fit,2026-W06,false,18,47,true,0
+EVT-00078,Consumer onboarding,contact center,verify identity,2026-W01,false,21,84,true,1
+EVT-00079,Small business setup,mobile,link funding source,2026-W02,false,58,40,true,0
+EVT-00080,Advisor-assisted servicing,web,select product goal,2026-W03,true,23,77,false,0
+EVT-00081,Relationship deepening,branch handoff,schedule transfer,2026-W04,false,51,33,true,0
+EVT-00082,Consumer onboarding,contact center,configure alerts,2026-W05,true,16,70,false,0
+EVT-00083,Small business setup,mobile,confirm relationship,2026-W06,false,44,26,true,0
+EVT-00084,Advisor-assisted servicing,web,discover product fit,2026-W01,true,9,63,false,0
+EVT-00085,Relationship deepening,branch handoff,verify identity,2026-W02,false,37,100,true,0
+EVT-00086,Consumer onboarding,contact center,link funding source,2026-W03,true,24,56,false,0
+EVT-00087,Small business setup,mobile,select product goal,2026-W04,true,24,93,true,0
+EVT-00088,Advisor-assisted servicing,web,schedule transfer,2026-W05,true,17,49,false,0
+EVT-00089,Relationship deepening,branch handoff,configure alerts,2026-W06,false,23,86,true,0
+EVT-00090,Consumer onboarding,contact center,confirm relationship,2026-W01,false,60,42,true,0
+EVT-00091,Small business setup,mobile,discover product fit,2026-W02,true,3,79,true,1
+EVT-00092,Advisor-assisted servicing,web,verify identity,2026-W03,false,53,35,true,0
+EVT-00093,Relationship deepening,branch handoff,link funding source,2026-W04,true,18,72,false,0
+EVT-00094,Consumer onboarding,contact center,select product goal,2026-W05,false,46,28,true,0
+EVT-00095,Small business setup,mobile,schedule transfer,2026-W06,true,11,65,true,0
+EVT-00096,Advisor-assisted servicing,web,configure alerts,2026-W01,false,39,21,true,0
+EVT-00097,Relationship deepening,branch handoff,confirm relationship,2026-W02,true,4,58,false,2
+EVT-00098,Consumer onboarding,contact center,discover product fit,2026-W03,true,4,95,true,0
+EVT-00099,Small business setup,mobile,verify identity,2026-W04,true,19,51,false,0
+EVT-00100,Advisor-assisted servicing,web,link funding source,2026-W05,true,12,88,true,0
+EVT-00101,Relationship deepening,branch handoff,select product goal,2026-W06,false,62,44,true,0
+EVT-00102,Consumer onboarding,contact center,schedule transfer,2026-W01,true,5,81,true,0
+EVT-00103,Small business setup,mobile,configure alerts,2026-W02,false,55,37,true,0
+EVT-00104,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,20,74,false,3
+EVT-00105,Relationship deepening,branch handoff,discover product fit,2026-W04,false,48,30,true,0
+EVT-00106,Consumer onboarding,contact center,verify identity,2026-W05,true,13,67,false,0
+EVT-00107,Small business setup,mobile,link funding source,2026-W06,true,13,23,false,0
+EVT-00108,Advisor-assisted servicing,web,select product goal,2026-W01,true,6,60,false,0
+EVT-00109,Relationship deepening,branch handoff,schedule transfer,2026-W02,false,34,97,true,0
+EVT-00110,Consumer onboarding,contact center,configure alerts,2026-W03,true,21,53,false,0
+EVT-00111,Small business setup,mobile,confirm relationship,2026-W04,true,14,90,true,1
+EVT-00112,Advisor-assisted servicing,web,discover product fit,2026-W05,false,64,46,true,0
+EVT-00113,Relationship deepening,branch handoff,verify identity,2026-W06,false,20,83,true,0
+EVT-00114,Consumer onboarding,contact center,link funding source,2026-W01,false,57,39,true,0
+EVT-00115,Small business setup,mobile,select product goal,2026-W02,true,22,76,false,0
+EVT-00116,Advisor-assisted servicing,web,schedule transfer,2026-W03,false,50,32,true,0
+EVT-00117,Relationship deepening,branch handoff,configure alerts,2026-W04,true,15,69,false,1
+EVT-00118,Consumer onboarding,contact center,confirm relationship,2026-W05,false,43,25,true,0
+EVT-00119,Small business setup,mobile,discover product fit,2026-W06,true,8,62,false,0
+EVT-00120,Advisor-assisted servicing,web,verify identity,2026-W01,false,36,99,true,0
+EVT-00121,Relationship deepening,branch handoff,link funding source,2026-W02,true,23,55,false,0
+EVT-00122,Consumer onboarding,contact center,select product goal,2026-W03,true,23,92,true,0
+EVT-00123,Small business setup,mobile,schedule transfer,2026-W04,false,19,48,true,0
+EVT-00124,Advisor-assisted servicing,web,configure alerts,2026-W05,false,22,85,true,0
+EVT-00125,Relationship deepening,branch handoff,confirm relationship,2026-W06,false,59,41,true,0
+EVT-00126,Consumer onboarding,contact center,discover product fit,2026-W01,true,24,78,false,0
+EVT-00127,Small business setup,mobile,verify identity,2026-W02,false,52,34,true,0
+EVT-00128,Advisor-assisted servicing,web,link funding source,2026-W03,true,17,71,false,0
+EVT-00129,Relationship deepening,branch handoff,select product goal,2026-W04,false,45,27,true,0
+EVT-00130,Consumer onboarding,contact center,schedule transfer,2026-W05,true,10,64,false,1
+EVT-00131,Small business setup,mobile,configure alerts,2026-W06,false,38,20,true,0
+EVT-00132,Advisor-assisted servicing,web,confirm relationship,2026-W01,true,3,57,false,1
+EVT-00133,Relationship deepening,branch handoff,discover product fit,2026-W02,true,3,94,true,0
+EVT-00134,Consumer onboarding,contact center,verify identity,2026-W03,true,18,50,false,0
+EVT-00135,Small business setup,mobile,link funding source,2026-W04,true,11,87,true,0
+EVT-00136,Advisor-assisted servicing,web,select product goal,2026-W05,false,61,43,true,0
+EVT-00137,Relationship deepening,branch handoff,schedule transfer,2026-W06,true,4,80,true,0
+EVT-00138,Consumer onboarding,contact center,configure alerts,2026-W01,false,54,36,true,0
+EVT-00139,Small business setup,mobile,confirm relationship,2026-W02,true,19,73,false,2
+EVT-00140,Advisor-assisted servicing,web,discover product fit,2026-W03,false,47,29,true,0
+EVT-00141,Relationship deepening,branch handoff,verify identity,2026-W04,true,12,66,false,0
+EVT-00142,Consumer onboarding,contact center,link funding source,2026-W05,true,12,22,false,0
+EVT-00143,Small business setup,mobile,select product goal,2026-W06,true,5,59,false,1
+EVT-00144,Advisor-assisted servicing,web,schedule transfer,2026-W01,false,33,96,true,0
+EVT-00145,Relationship deepening,branch handoff,configure alerts,2026-W02,true,20,52,false,0
+EVT-00146,Consumer onboarding,contact center,confirm relationship,2026-W03,true,13,89,true,3
+EVT-00147,Small business setup,mobile,discover product fit,2026-W04,false,63,45,true,0
+EVT-00148,Advisor-assisted servicing,web,verify identity,2026-W05,false,19,82,true,0
+EVT-00149,Relationship deepening,branch handoff,link funding source,2026-W06,false,56,38,true,0
+EVT-00150,Consumer onboarding,contact center,select product goal,2026-W01,true,21,75,false,0
+EVT-00151,Small business setup,mobile,schedule transfer,2026-W02,false,49,31,true,0
+EVT-00152,Advisor-assisted servicing,web,configure alerts,2026-W03,true,14,68,true,0
+EVT-00153,Relationship deepening,branch handoff,confirm relationship,2026-W04,false,42,24,true,0
+EVT-00154,Consumer onboarding,contact center,discover product fit,2026-W05,true,7,61,false,0
+EVT-00155,Small business setup,mobile,verify identity,2026-W06,false,35,98,true,0
+EVT-00156,Advisor-assisted servicing,web,link funding source,2026-W01,true,22,54,false,1
+EVT-00157,Relationship deepening,branch handoff,select product goal,2026-W02,true,15,91,true,0
+EVT-00158,Consumer onboarding,contact center,schedule transfer,2026-W03,false,18,47,true,0
+EVT-00159,Small business setup,mobile,configure alerts,2026-W04,false,21,84,true,0
+EVT-00160,Advisor-assisted servicing,web,confirm relationship,2026-W05,false,58,40,true,0
+EVT-00161,Relationship deepening,branch handoff,discover product fit,2026-W06,true,23,77,false,0
+EVT-00162,Consumer onboarding,contact center,verify identity,2026-W01,false,51,33,true,0
+EVT-00163,Small business setup,mobile,link funding source,2026-W02,true,16,70,false,0
+EVT-00164,Advisor-assisted servicing,web,select product goal,2026-W03,false,44,26,true,0
+EVT-00165,Relationship deepening,branch handoff,schedule transfer,2026-W04,true,9,63,false,0
+EVT-00166,Consumer onboarding,contact center,configure alerts,2026-W05,false,37,100,true,0
+EVT-00167,Small business setup,mobile,confirm relationship,2026-W06,true,24,56,false,3
+EVT-00168,Advisor-assisted servicing,web,discover product fit,2026-W01,true,24,93,true,0
+EVT-00169,Relationship deepening,branch handoff,verify identity,2026-W02,true,17,49,false,1
+EVT-00170,Consumer onboarding,contact center,link funding source,2026-W03,true,10,86,true,0
+EVT-00171,Small business setup,mobile,select product goal,2026-W04,false,60,42,true,0
+EVT-00172,Advisor-assisted servicing,web,schedule transfer,2026-W05,true,3,79,true,0
+EVT-00173,Relationship deepening,branch handoff,configure alerts,2026-W06,false,53,35,true,0
+EVT-00174,Consumer onboarding,contact center,confirm relationship,2026-W01,true,18,72,false,1
+EVT-00175,Small business setup,mobile,discover product fit,2026-W02,false,46,28,true,0
+EVT-00176,Advisor-assisted servicing,web,verify identity,2026-W03,true,11,65,false,0
+EVT-00177,Relationship deepening,branch handoff,link funding source,2026-W04,true,11,21,false,0
+EVT-00178,Consumer onboarding,contact center,select product goal,2026-W05,true,4,58,false,0
+EVT-00179,Small business setup,mobile,schedule transfer,2026-W06,true,4,95,true,0
+EVT-00180,Advisor-assisted servicing,web,configure alerts,2026-W01,true,19,51,false,0
+EVT-00181,Relationship deepening,branch handoff,confirm relationship,2026-W02,true,12,88,true,2
+EVT-00182,Consumer onboarding,contact center,discover product fit,2026-W03,false,62,44,true,1
+EVT-00183,Small business setup,mobile,verify identity,2026-W04,false,18,81,true,0
+EVT-00184,Advisor-assisted servicing,web,link funding source,2026-W05,false,55,37,true,0
+EVT-00185,Relationship deepening,branch handoff,select product goal,2026-W06,true,20,74,false,0
+EVT-00186,Consumer onboarding,contact center,schedule transfer,2026-W01,false,48,30,true,0
+EVT-00187,Small business setup,mobile,configure alerts,2026-W02,true,13,67,false,0
+EVT-00188,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,13,23,false,3
+EVT-00189,Relationship deepening,branch handoff,discover product fit,2026-W04,true,6,60,false,0
+EVT-00190,Consumer onboarding,contact center,verify identity,2026-W05,false,34,97,true,0
+EVT-00191,Small business setup,mobile,link funding source,2026-W06,true,21,53,false,0
+EVT-00192,Advisor-assisted servicing,web,select product goal,2026-W01,true,14,90,true,0
+EVT-00193,Relationship deepening,branch handoff,schedule transfer,2026-W02,false,64,46,true,0
+EVT-00194,Consumer onboarding,contact center,configure alerts,2026-W03,false,20,83,true,0
+EVT-00195,Small business setup,mobile,confirm relationship,2026-W04,false,57,39,true,1
+EVT-00196,Advisor-assisted servicing,web,discover product fit,2026-W05,true,22,76,false,0
+EVT-00197,Relationship deepening,branch handoff,verify identity,2026-W06,false,50,32,true,0
+EVT-00198,Consumer onboarding,contact center,link funding source,2026-W01,true,15,69,false,0
+EVT-00199,Small business setup,mobile,select product goal,2026-W02,false,43,25,true,0
+EVT-00200,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,8,62,false,0
+EVT-00201,Relationship deepening,branch handoff,configure alerts,2026-W04,false,36,99,true,0
+EVT-00202,Consumer onboarding,contact center,confirm relationship,2026-W05,true,23,55,false,2
+EVT-00203,Small business setup,mobile,discover product fit,2026-W06,true,23,92,true,0
+EVT-00204,Advisor-assisted servicing,web,verify identity,2026-W01,false,19,48,true,0
+EVT-00205,Relationship deepening,branch handoff,link funding source,2026-W02,true,9,85,true,0
+EVT-00206,Consumer onboarding,contact center,select product goal,2026-W03,false,59,41,true,0
+EVT-00207,Small business setup,mobile,schedule transfer,2026-W04,true,24,78,false,0
+EVT-00208,Advisor-assisted servicing,web,configure alerts,2026-W05,false,52,34,true,1
+EVT-00209,Relationship deepening,branch handoff,confirm relationship,2026-W06,true,17,71,true,3
+EVT-00210,Consumer onboarding,contact center,discover product fit,2026-W01,false,45,27,true,0
+EVT-00211,Small business setup,mobile,verify identity,2026-W02,true,10,64,false,0
+EVT-00212,Advisor-assisted servicing,web,link funding source,2026-W03,true,10,20,false,0
+EVT-00213,Relationship deepening,branch handoff,select product goal,2026-W04,true,3,57,false,0
+EVT-00214,Consumer onboarding,contact center,schedule transfer,2026-W05,true,3,94,true,0
+EVT-00215,Small business setup,mobile,configure alerts,2026-W06,true,18,50,false,0
+EVT-00216,Advisor-assisted servicing,web,confirm relationship,2026-W01,true,11,87,true,1
+EVT-00217,Relationship deepening,branch handoff,discover product fit,2026-W02,false,61,43,true,0
+EVT-00218,Consumer onboarding,contact center,verify identity,2026-W03,false,64,80,true,0
+EVT-00219,Small business setup,mobile,link funding source,2026-W04,false,54,36,true,0
+EVT-00220,Advisor-assisted servicing,web,select product goal,2026-W05,true,19,73,false,0
+EVT-00221,Relationship deepening,branch handoff,schedule transfer,2026-W06,false,47,29,true,1
+EVT-00222,Consumer onboarding,contact center,configure alerts,2026-W01,true,12,66,false,0
+EVT-00223,Small business setup,mobile,confirm relationship,2026-W02,true,12,22,false,2
+EVT-00224,Advisor-assisted servicing,web,discover product fit,2026-W03,true,5,59,false,0
+EVT-00225,Relationship deepening,branch handoff,verify identity,2026-W04,false,33,96,true,0
+EVT-00226,Consumer onboarding,contact center,link funding source,2026-W05,true,20,52,false,0
+EVT-00227,Small business setup,mobile,select product goal,2026-W06,true,13,89,true,0
+EVT-00228,Advisor-assisted servicing,web,schedule transfer,2026-W01,false,63,45,true,0
+EVT-00229,Relationship deepening,branch handoff,configure alerts,2026-W02,false,19,82,true,0
+EVT-00230,Consumer onboarding,contact center,confirm relationship,2026-W03,false,56,38,true,0
+EVT-00231,Small business setup,mobile,discover product fit,2026-W04,true,21,75,false,0
+EVT-00232,Advisor-assisted servicing,web,verify identity,2026-W05,false,49,31,true,0
+EVT-00233,Relationship deepening,branch handoff,link funding source,2026-W06,true,14,68,false,0
+EVT-00234,Consumer onboarding,contact center,select product goal,2026-W01,false,42,24,true,1
+EVT-00235,Small business setup,mobile,schedule transfer,2026-W02,true,7,61,false,0
+EVT-00236,Advisor-assisted servicing,web,configure alerts,2026-W03,false,35,98,true,0
+EVT-00237,Relationship deepening,branch handoff,confirm relationship,2026-W04,true,22,54,false,1
+EVT-00238,Consumer onboarding,contact center,discover product fit,2026-W05,true,15,91,true,0
+EVT-00239,Small business setup,mobile,verify identity,2026-W06,false,18,47,true,0
+EVT-00240,Advisor-assisted servicing,web,link funding source,2026-W01,true,8,84,true,0
+EVT-00241,Relationship deepening,branch handoff,select product goal,2026-W02,false,58,40,true,0
+EVT-00242,Consumer onboarding,contact center,schedule transfer,2026-W03,true,23,77,false,0
+EVT-00243,Small business setup,mobile,configure alerts,2026-W04,false,51,33,true,0
+EVT-00244,Advisor-assisted servicing,web,confirm relationship,2026-W05,true,16,70,false,2
+EVT-00245,Relationship deepening,branch handoff,discover product fit,2026-W06,false,44,26,true,0
+EVT-00246,Consumer onboarding,contact center,verify identity,2026-W01,true,9,63,false,0
+EVT-00247,Small business setup,mobile,link funding source,2026-W02,false,37,100,true,1
+EVT-00248,Advisor-assisted servicing,web,select product goal,2026-W03,true,24,56,false,0
+EVT-00249,Relationship deepening,branch handoff,schedule transfer,2026-W04,true,24,93,true,0
+EVT-00250,Consumer onboarding,contact center,configure alerts,2026-W05,true,17,49,false,0
+EVT-00251,Small business setup,mobile,confirm relationship,2026-W06,true,10,86,true,3
+EVT-00252,Advisor-assisted servicing,web,discover product fit,2026-W01,false,60,42,true,0
+EVT-00253,Relationship deepening,branch handoff,verify identity,2026-W02,false,63,79,true,0
+EVT-00254,Consumer onboarding,contact center,link funding source,2026-W03,false,53,35,true,0
+EVT-00255,Small business setup,mobile,select product goal,2026-W04,true,18,72,false,0
+EVT-00256,Advisor-assisted servicing,web,schedule transfer,2026-W05,false,46,28,true,0
+EVT-00257,Relationship deepening,branch handoff,configure alerts,2026-W06,true,11,65,false,0
+EVT-00258,Consumer onboarding,contact center,confirm relationship,2026-W01,true,11,21,false,1
+EVT-00259,Small business setup,mobile,discover product fit,2026-W02,true,4,58,false,0
+EVT-00260,Advisor-assisted servicing,web,verify identity,2026-W03,false,32,95,true,1
+EVT-00261,Relationship deepening,branch handoff,link funding source,2026-W04,true,19,51,false,0
+EVT-00262,Consumer onboarding,contact center,select product goal,2026-W05,true,12,88,true,0
+EVT-00263,Small business setup,mobile,schedule transfer,2026-W06,false,62,44,true,0
+EVT-00264,Advisor-assisted servicing,web,configure alerts,2026-W01,false,18,81,true,0
+EVT-00265,Relationship deepening,branch handoff,confirm relationship,2026-W02,false,55,37,true,0
+EVT-00266,Consumer onboarding,contact center,discover product fit,2026-W03,true,20,74,true,0
+EVT-00267,Small business setup,mobile,verify identity,2026-W04,false,48,30,true,0
+EVT-00268,Advisor-assisted servicing,web,link funding source,2026-W05,true,13,67,false,0
+EVT-00269,Relationship deepening,branch handoff,select product goal,2026-W06,true,13,23,false,0
+EVT-00270,Consumer onboarding,contact center,schedule transfer,2026-W01,true,6,60,false,0
+EVT-00271,Small business setup,mobile,configure alerts,2026-W02,false,34,97,true,0
+EVT-00272,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,21,53,false,3
+EVT-00273,Relationship deepening,branch handoff,discover product fit,2026-W04,true,14,90,true,1
+EVT-00274,Consumer onboarding,contact center,verify identity,2026-W05,false,64,46,true,0
+EVT-00275,Small business setup,mobile,link funding source,2026-W06,true,7,83,true,0
+EVT-00276,Advisor-assisted servicing,web,select product goal,2026-W01,false,57,39,true,0
+EVT-00277,Relationship deepening,branch handoff,schedule transfer,2026-W02,true,22,76,false,0
+EVT-00278,Consumer onboarding,contact center,configure alerts,2026-W03,false,50,32,true,0
+EVT-00279,Small business setup,mobile,confirm relationship,2026-W04,true,15,69,false,1
+EVT-00280,Advisor-assisted servicing,web,discover product fit,2026-W05,false,43,25,true,0
+EVT-00281,Relationship deepening,branch handoff,verify identity,2026-W06,true,8,62,false,0
+EVT-00282,Consumer onboarding,contact center,link funding source,2026-W01,false,36,99,true,0
+EVT-00283,Small business setup,mobile,select product goal,2026-W02,true,23,55,false,0
+EVT-00284,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,23,92,true,0
+EVT-00285,Relationship deepening,branch handoff,configure alerts,2026-W04,false,19,48,true,0
+EVT-00286,Consumer onboarding,contact center,confirm relationship,2026-W05,true,9,85,true,2
+EVT-00287,Small business setup,mobile,discover product fit,2026-W06,false,59,41,true,0
+EVT-00288,Advisor-assisted servicing,web,verify identity,2026-W01,false,62,78,true,0
+EVT-00289,Relationship deepening,branch handoff,link funding source,2026-W02,false,52,34,true,0
+EVT-00290,Consumer onboarding,contact center,select product goal,2026-W03,true,17,71,false,0
+EVT-00291,Small business setup,mobile,schedule transfer,2026-W04,false,45,27,true,0
+EVT-00292,Advisor-assisted servicing,web,configure alerts,2026-W05,true,10,64,false,0
+EVT-00293,Relationship deepening,branch handoff,confirm relationship,2026-W06,true,10,20,false,3
+EVT-00294,Consumer onboarding,contact center,discover product fit,2026-W01,true,3,57,false,0
+EVT-00295,Small business setup,mobile,verify identity,2026-W02,false,31,94,true,0
+EVT-00296,Advisor-assisted servicing,web,link funding source,2026-W03,true,18,50,false,0
+EVT-00297,Relationship deepening,branch handoff,select product goal,2026-W04,true,11,87,true,0
+EVT-00298,Consumer onboarding,contact center,schedule transfer,2026-W05,false,61,43,true,0
+EVT-00299,Small business setup,mobile,configure alerts,2026-W06,false,64,80,true,1
+EVT-00300,Advisor-assisted servicing,web,confirm relationship,2026-W01,false,54,36,true,0
+EVT-00301,Relationship deepening,branch handoff,discover product fit,2026-W02,true,19,73,false,0
+EVT-00302,Consumer onboarding,contact center,verify identity,2026-W03,false,47,29,true,0
+EVT-00303,Small business setup,mobile,link funding source,2026-W04,true,12,66,false,0
+EVT-00304,Advisor-assisted servicing,web,select product goal,2026-W05,true,12,22,true,0
+EVT-00305,Relationship deepening,branch handoff,schedule transfer,2026-W06,true,5,59,false,0
+EVT-00306,Consumer onboarding,contact center,configure alerts,2026-W01,false,33,96,true,0
+EVT-00307,Small business setup,mobile,confirm relationship,2026-W02,true,20,52,false,2
+EVT-00308,Advisor-assisted servicing,web,discover product fit,2026-W03,true,13,89,true,0
+EVT-00309,Relationship deepening,branch handoff,verify identity,2026-W04,false,63,45,true,0
+EVT-00310,Consumer onboarding,contact center,link funding source,2026-W05,true,6,82,true,0
+EVT-00311,Small business setup,mobile,select product goal,2026-W06,false,56,38,true,0
+EVT-00312,Advisor-assisted servicing,web,schedule transfer,2026-W01,true,21,75,false,1
+EVT-00313,Relationship deepening,branch handoff,configure alerts,2026-W02,false,49,31,true,0
+EVT-00314,Consumer onboarding,contact center,confirm relationship,2026-W03,true,14,68,false,3
+EVT-00315,Small business setup,mobile,discover product fit,2026-W04,false,42,24,true,0
+EVT-00316,Advisor-assisted servicing,web,verify identity,2026-W05,true,7,61,false,0
+EVT-00317,Relationship deepening,branch handoff,link funding source,2026-W06,false,35,98,true,0
+EVT-00318,Consumer onboarding,contact center,select product goal,2026-W01,true,22,54,false,0
+EVT-00319,Small business setup,mobile,schedule transfer,2026-W02,true,15,91,true,0
+EVT-00320,Advisor-assisted servicing,web,configure alerts,2026-W03,false,18,47,true,0
+EVT-00321,Relationship deepening,branch handoff,confirm relationship,2026-W04,true,8,84,true,1
+EVT-00322,Consumer onboarding,contact center,discover product fit,2026-W05,false,58,40,true,0
+EVT-00323,Small business setup,mobile,verify identity,2026-W06,false,61,77,true,0
+EVT-00324,Advisor-assisted servicing,web,link funding source,2026-W01,false,51,33,true,0
+EVT-00325,Relationship deepening,branch handoff,select product goal,2026-W02,true,16,70,false,1
+EVT-00326,Consumer onboarding,contact center,schedule transfer,2026-W03,false,44,26,true,0
+EVT-00327,Small business setup,mobile,configure alerts,2026-W04,true,9,63,false,0
+EVT-00328,Advisor-assisted servicing,web,confirm relationship,2026-W05,false,37,100,true,0
+EVT-00329,Relationship deepening,branch handoff,discover product fit,2026-W06,true,24,56,false,0
+EVT-00330,Consumer onboarding,contact center,verify identity,2026-W01,false,30,93,true,0
+EVT-00331,Small business setup,mobile,link funding source,2026-W02,true,17,49,false,0
+EVT-00332,Advisor-assisted servicing,web,select product goal,2026-W03,true,10,86,true,0
+EVT-00333,Relationship deepening,branch handoff,schedule transfer,2026-W04,false,60,42,true,0
+EVT-00334,Consumer onboarding,contact center,configure alerts,2026-W05,false,63,79,true,0
+EVT-00335,Small business setup,mobile,confirm relationship,2026-W06,false,53,35,true,0
+EVT-00336,Advisor-assisted servicing,web,discover product fit,2026-W01,true,18,72,false,0
+EVT-00337,Relationship deepening,branch handoff,verify identity,2026-W02,false,46,28,true,0
+EVT-00338,Consumer onboarding,contact center,link funding source,2026-W03,true,11,65,false,1
+EVT-00339,Small business setup,mobile,select product goal,2026-W04,true,11,21,false,0
+EVT-00340,Advisor-assisted servicing,web,schedule transfer,2026-W05,true,4,58,false,0
+EVT-00341,Relationship deepening,branch handoff,configure alerts,2026-W06,false,32,95,true,0
+EVT-00342,Consumer onboarding,contact center,confirm relationship,2026-W01,true,19,51,true,1
+EVT-00343,Small business setup,mobile,discover product fit,2026-W02,true,12,88,true,0
+EVT-00344,Advisor-assisted servicing,web,verify identity,2026-W03,false,62,44,true,0
+EVT-00345,Relationship deepening,branch handoff,link funding source,2026-W04,true,5,81,true,0
+EVT-00346,Consumer onboarding,contact center,select product goal,2026-W05,false,55,37,true,0
+EVT-00347,Small business setup,mobile,schedule transfer,2026-W06,true,20,74,false,0
+EVT-00348,Advisor-assisted servicing,web,configure alerts,2026-W01,false,48,30,true,0
+EVT-00349,Relationship deepening,branch handoff,confirm relationship,2026-W02,true,13,67,false,2
+EVT-00350,Consumer onboarding,contact center,discover product fit,2026-W03,true,13,23,false,0
+EVT-00351,Small business setup,mobile,verify identity,2026-W04,true,6,60,false,1
+EVT-00352,Advisor-assisted servicing,web,link funding source,2026-W05,false,34,97,true,0
+EVT-00353,Relationship deepening,branch handoff,select product goal,2026-W06,true,21,53,false,0
+EVT-00354,Consumer onboarding,contact center,schedule transfer,2026-W01,true,14,90,true,0
+EVT-00355,Small business setup,mobile,configure alerts,2026-W02,false,64,46,true,0
+EVT-00356,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,7,83,true,3
+EVT-00357,Relationship deepening,branch handoff,discover product fit,2026-W04,false,57,39,true,0
+EVT-00358,Consumer onboarding,contact center,verify identity,2026-W05,true,22,76,false,0
+EVT-00359,Small business setup,mobile,link funding source,2026-W06,false,50,32,true,0
+EVT-00360,Advisor-assisted servicing,web,select product goal,2026-W01,true,15,69,false,0
+EVT-00361,Relationship deepening,branch handoff,schedule transfer,2026-W02,false,43,25,true,0
+EVT-00362,Consumer onboarding,contact center,configure alerts,2026-W03,true,8,62,false,0
+EVT-00363,Small business setup,mobile,confirm relationship,2026-W04,false,36,99,true,0
+EVT-00364,Advisor-assisted servicing,web,discover product fit,2026-W05,true,23,55,false,1
+EVT-00365,Relationship deepening,branch handoff,verify identity,2026-W06,false,29,92,true,0
+EVT-00366,Consumer onboarding,contact center,link funding source,2026-W01,false,19,48,true,0
+EVT-00367,Small business setup,mobile,select product goal,2026-W02,true,9,85,true,0
+EVT-00368,Advisor-assisted servicing,web,schedule transfer,2026-W03,false,59,41,true,0
+EVT-00369,Relationship deepening,branch handoff,configure alerts,2026-W04,false,62,78,true,0
+EVT-00370,Consumer onboarding,contact center,confirm relationship,2026-W05,false,52,34,true,0
+EVT-00371,Small business setup,mobile,discover product fit,2026-W06,true,17,71,false,0
+EVT-00372,Advisor-assisted servicing,web,verify identity,2026-W01,false,45,27,true,0
+EVT-00373,Relationship deepening,branch handoff,link funding source,2026-W02,true,10,64,false,0
+EVT-00374,Consumer onboarding,contact center,select product goal,2026-W03,true,10,20,false,0
+EVT-00375,Small business setup,mobile,schedule transfer,2026-W04,true,3,57,false,0
+EVT-00376,Advisor-assisted servicing,web,configure alerts,2026-W05,false,31,94,true,0
+EVT-00377,Relationship deepening,branch handoff,confirm relationship,2026-W06,true,18,50,false,3
+EVT-00378,Consumer onboarding,contact center,discover product fit,2026-W01,true,11,87,true,0
+EVT-00379,Small business setup,mobile,verify identity,2026-W02,false,61,43,true,0
+EVT-00380,Advisor-assisted servicing,web,link funding source,2026-W03,true,4,80,true,0
+EVT-00381,Relationship deepening,branch handoff,select product goal,2026-W04,false,54,36,true,0
+EVT-00382,Consumer onboarding,contact center,schedule transfer,2026-W05,true,19,73,false,0
+EVT-00383,Small business setup,mobile,configure alerts,2026-W06,false,47,29,true,0
+EVT-00384,Advisor-assisted servicing,web,confirm relationship,2026-W01,true,12,66,false,1
+EVT-00385,Relationship deepening,branch handoff,discover product fit,2026-W02,true,12,22,false,0
+EVT-00386,Consumer onboarding,contact center,verify identity,2026-W03,true,5,59,false,0
+EVT-00387,Small business setup,mobile,link funding source,2026-W04,false,33,96,true,0
+EVT-00388,Advisor-assisted servicing,web,select product goal,2026-W05,true,20,52,false,0
+EVT-00389,Relationship deepening,branch handoff,schedule transfer,2026-W06,true,13,89,true,0
+EVT-00390,Consumer onboarding,contact center,configure alerts,2026-W01,false,63,45,true,1
+EVT-00391,Small business setup,mobile,confirm relationship,2026-W02,true,6,82,true,2
+EVT-00392,Advisor-assisted servicing,web,discover product fit,2026-W03,false,56,38,true,0
+EVT-00393,Relationship deepening,branch handoff,verify identity,2026-W04,true,21,75,false,0
+EVT-00394,Consumer onboarding,contact center,link funding source,2026-W05,false,49,31,true,0
+EVT-00395,Small business setup,mobile,select product goal,2026-W06,true,14,68,false,0
+EVT-00396,Advisor-assisted servicing,web,schedule transfer,2026-W01,false,42,24,true,0
+EVT-00397,Relationship deepening,branch handoff,configure alerts,2026-W02,true,7,61,false,0
+EVT-00398,Consumer onboarding,contact center,confirm relationship,2026-W03,false,35,98,true,0
+EVT-00399,Small business setup,mobile,discover product fit,2026-W04,true,22,54,true,0
+EVT-00400,Advisor-assisted servicing,web,verify identity,2026-W05,false,28,91,true,0
+EVT-00401,Relationship deepening,branch handoff,link funding source,2026-W06,false,18,47,true,0
+EVT-00402,Consumer onboarding,contact center,select product goal,2026-W01,true,8,84,true,0
+EVT-00403,Small business setup,mobile,schedule transfer,2026-W02,false,58,40,true,1
+EVT-00404,Advisor-assisted servicing,web,configure alerts,2026-W03,false,61,77,true,0
+EVT-00405,Relationship deepening,branch handoff,confirm relationship,2026-W04,false,51,33,true,0
+EVT-00406,Consumer onboarding,contact center,discover product fit,2026-W05,true,16,70,false,0
+EVT-00407,Small business setup,mobile,verify identity,2026-W06,false,44,26,true,0
+EVT-00408,Advisor-assisted servicing,web,link funding source,2026-W01,true,9,63,false,0
+EVT-00409,Relationship deepening,branch handoff,select product goal,2026-W02,false,37,100,true,0
+EVT-00410,Consumer onboarding,contact center,schedule transfer,2026-W03,true,24,56,false,0
+EVT-00411,Small business setup,mobile,configure alerts,2026-W04,false,30,93,true,0
+EVT-00412,Advisor-assisted servicing,web,confirm relationship,2026-W05,true,17,49,false,2
+EVT-00413,Relationship deepening,branch handoff,discover product fit,2026-W06,true,10,86,true,0
+EVT-00414,Consumer onboarding,contact center,verify identity,2026-W01,false,60,42,true,0
+EVT-00415,Small business setup,mobile,link funding source,2026-W02,true,3,79,true,0
+EVT-00416,Advisor-assisted servicing,web,select product goal,2026-W03,false,53,35,true,1
+EVT-00417,Relationship deepening,branch handoff,schedule transfer,2026-W04,true,18,72,false,0
+EVT-00418,Consumer onboarding,contact center,configure alerts,2026-W05,false,46,28,true,0
+EVT-00419,Small business setup,mobile,confirm relationship,2026-W06,true,11,65,false,3
+EVT-00420,Advisor-assisted servicing,web,discover product fit,2026-W01,true,11,21,false,0
+EVT-00421,Relationship deepening,branch handoff,verify identity,2026-W02,true,4,58,false,0
+EVT-00422,Consumer onboarding,contact center,link funding source,2026-W03,true,4,95,true,0
+EVT-00423,Small business setup,mobile,select product goal,2026-W04,true,19,51,false,0
+EVT-00424,Advisor-assisted servicing,web,schedule transfer,2026-W05,true,12,88,true,0
+EVT-00425,Relationship deepening,branch handoff,configure alerts,2026-W06,false,62,44,true,0
+EVT-00426,Consumer onboarding,contact center,confirm relationship,2026-W01,true,5,81,true,1
+EVT-00427,Small business setup,mobile,discover product fit,2026-W02,false,55,37,true,0
+EVT-00428,Advisor-assisted servicing,web,verify identity,2026-W03,true,20,74,false,0
+EVT-00429,Relationship deepening,branch handoff,link funding source,2026-W04,false,48,30,true,1
+EVT-00430,Consumer onboarding,contact center,select product goal,2026-W05,true,13,67,false,0
+EVT-00431,Small business setup,mobile,schedule transfer,2026-W06,true,13,23,false,0
+EVT-00432,Advisor-assisted servicing,web,configure alerts,2026-W01,true,6,60,false,0
+EVT-00433,Relationship deepening,branch handoff,confirm relationship,2026-W02,false,34,97,true,0
+EVT-00434,Consumer onboarding,contact center,discover product fit,2026-W03,true,21,53,false,0
+EVT-00435,Small business setup,mobile,verify identity,2026-W04,false,27,90,true,0
+EVT-00436,Advisor-assisted servicing,web,link funding source,2026-W05,false,64,46,true,0
+EVT-00437,Relationship deepening,branch handoff,select product goal,2026-W06,true,7,83,true,0
+EVT-00438,Consumer onboarding,contact center,schedule transfer,2026-W01,false,57,39,true,0
+EVT-00439,Small business setup,mobile,configure alerts,2026-W02,true,22,76,false,0
+EVT-00440,Advisor-assisted servicing,web,confirm relationship,2026-W03,false,50,32,true,0
+EVT-00441,Relationship deepening,branch handoff,discover product fit,2026-W04,true,15,69,false,0
+EVT-00442,Consumer onboarding,contact center,verify identity,2026-W05,false,43,25,true,1
+EVT-00443,Small business setup,mobile,link funding source,2026-W06,true,8,62,false,0
+EVT-00444,Advisor-assisted servicing,web,select product goal,2026-W01,false,36,99,true,0
+EVT-00445,Relationship deepening,branch handoff,schedule transfer,2026-W02,true,23,55,false,0
+EVT-00446,Consumer onboarding,contact center,configure alerts,2026-W03,false,29,92,true,0
+EVT-00447,Small business setup,mobile,confirm relationship,2026-W04,false,19,48,true,0
+EVT-00448,Advisor-assisted servicing,web,discover product fit,2026-W05,true,9,85,true,0
+EVT-00449,Relationship deepening,branch handoff,verify identity,2026-W06,false,59,41,true,0
+EVT-00450,Consumer onboarding,contact center,link funding source,2026-W01,true,24,78,false,0
+EVT-00451,Small business setup,mobile,select product goal,2026-W02,false,52,34,true,0
+EVT-00452,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,17,71,false,0
+EVT-00453,Relationship deepening,branch handoff,configure alerts,2026-W04,false,45,27,true,0
+EVT-00454,Consumer onboarding,contact center,confirm relationship,2026-W05,true,10,64,false,2
+EVT-00455,Small business setup,mobile,discover product fit,2026-W06,true,10,20,false,1
+EVT-00456,Advisor-assisted servicing,web,verify identity,2026-W01,true,3,57,true,0
+EVT-00457,Relationship deepening,branch handoff,link funding source,2026-W02,true,3,94,true,0
+EVT-00458,Consumer onboarding,contact center,select product goal,2026-W03,true,18,50,false,0
+EVT-00459,Small business setup,mobile,schedule transfer,2026-W04,true,11,87,true,0
+EVT-00460,Advisor-assisted servicing,web,configure alerts,2026-W05,false,61,43,true,0
+EVT-00461,Relationship deepening,branch handoff,confirm relationship,2026-W06,true,4,80,true,3
+EVT-00462,Consumer onboarding,contact center,discover product fit,2026-W01,false,54,36,true,0
+EVT-00463,Small business setup,mobile,verify identity,2026-W02,true,19,73,false,0
+EVT-00464,Advisor-assisted servicing,web,link funding source,2026-W03,false,47,29,true,0
+EVT-00465,Relationship deepening,branch handoff,select product goal,2026-W04,true,12,66,false,0
+EVT-00466,Consumer onboarding,contact center,schedule transfer,2026-W05,true,12,22,false,0
+EVT-00467,Small business setup,mobile,configure alerts,2026-W06,true,5,59,false,0
+EVT-00468,Advisor-assisted servicing,web,confirm relationship,2026-W01,false,33,96,true,1
+EVT-00469,Relationship deepening,branch handoff,discover product fit,2026-W02,true,20,52,false,0
+EVT-00470,Consumer onboarding,contact center,verify identity,2026-W03,false,26,89,true,0
+EVT-00471,Small business setup,mobile,link funding source,2026-W04,false,63,45,true,0
+EVT-00472,Advisor-assisted servicing,web,select product goal,2026-W05,true,6,82,true,0
+EVT-00473,Relationship deepening,branch handoff,schedule transfer,2026-W06,false,56,38,true,0
+EVT-00474,Consumer onboarding,contact center,configure alerts,2026-W01,true,21,75,false,0
+EVT-00475,Small business setup,mobile,confirm relationship,2026-W02,false,49,31,true,0
+EVT-00476,Advisor-assisted servicing,web,discover product fit,2026-W03,true,14,68,false,0
+EVT-00477,Relationship deepening,branch handoff,verify identity,2026-W04,false,42,24,true,0
+EVT-00478,Consumer onboarding,contact center,link funding source,2026-W05,true,7,61,false,0
+EVT-00479,Small business setup,mobile,select product goal,2026-W06,false,35,98,true,0
+EVT-00480,Advisor-assisted servicing,web,schedule transfer,2026-W01,true,22,54,false,0
+EVT-00481,Relationship deepening,branch handoff,configure alerts,2026-W02,false,28,91,true,1
+EVT-00482,Consumer onboarding,contact center,confirm relationship,2026-W03,false,18,47,true,0
+EVT-00483,Small business setup,mobile,discover product fit,2026-W04,true,8,84,true,0
+EVT-00484,Advisor-assisted servicing,web,verify identity,2026-W05,false,58,40,true,0
+EVT-00485,Relationship deepening,branch handoff,link funding source,2026-W06,true,23,77,false,0
+EVT-00486,Consumer onboarding,contact center,select product goal,2026-W01,false,51,33,true,0
+EVT-00487,Small business setup,mobile,schedule transfer,2026-W02,true,16,70,false,0
+EVT-00488,Advisor-assisted servicing,web,configure alerts,2026-W03,false,44,26,true,0
+EVT-00489,Relationship deepening,branch handoff,confirm relationship,2026-W04,true,9,63,false,1
+EVT-00490,Consumer onboarding,contact center,discover product fit,2026-W05,false,37,100,true,0
+EVT-00491,Small business setup,mobile,verify identity,2026-W06,true,24,56,false,0
+EVT-00492,Advisor-assisted servicing,web,link funding source,2026-W01,true,24,93,true,0
+EVT-00493,Relationship deepening,branch handoff,select product goal,2026-W02,true,17,49,false,0
+EVT-00494,Consumer onboarding,contact center,schedule transfer,2026-W03,true,10,86,true,1
+EVT-00495,Small business setup,mobile,configure alerts,2026-W04,false,60,42,true,0
+EVT-00496,Advisor-assisted servicing,web,confirm relationship,2026-W05,true,3,79,true,2
+EVT-00497,Relationship deepening,branch handoff,discover product fit,2026-W06,false,53,35,true,0
+EVT-00498,Consumer onboarding,contact center,verify identity,2026-W01,true,18,72,false,0
+EVT-00499,Small business setup,mobile,link funding source,2026-W02,false,46,28,true,0
+EVT-00500,Advisor-assisted servicing,web,select product goal,2026-W03,true,11,65,false,0
+EVT-00501,Relationship deepening,branch handoff,schedule transfer,2026-W04,true,11,21,false,0
+EVT-00502,Consumer onboarding,contact center,configure alerts,2026-W05,true,4,58,false,0
+EVT-00503,Small business setup,mobile,confirm relationship,2026-W06,true,4,95,true,3
+EVT-00504,Advisor-assisted servicing,web,discover product fit,2026-W01,true,19,51,false,0
+EVT-00505,Relationship deepening,branch handoff,verify identity,2026-W02,false,25,88,true,0
+EVT-00506,Consumer onboarding,contact center,link funding source,2026-W03,false,62,44,true,0
+EVT-00507,Small business setup,mobile,select product goal,2026-W04,true,5,81,true,1
+EVT-00508,Advisor-assisted servicing,web,schedule transfer,2026-W05,false,55,37,true,0
+EVT-00509,Relationship deepening,branch handoff,configure alerts,2026-W06,true,20,74,false,0
+EVT-00510,Consumer onboarding,contact center,confirm relationship,2026-W01,false,48,30,true,0
+EVT-00511,Small business setup,mobile,discover product fit,2026-W02,true,13,67,false,0
+EVT-00512,Advisor-assisted servicing,web,verify identity,2026-W03,false,41,23,true,0
+EVT-00513,Relationship deepening,branch handoff,link funding source,2026-W04,true,6,60,true,0
+EVT-00514,Consumer onboarding,contact center,select product goal,2026-W05,false,34,97,true,0
+EVT-00515,Small business setup,mobile,schedule transfer,2026-W06,true,21,53,false,0
+EVT-00516,Advisor-assisted servicing,web,configure alerts,2026-W01,false,27,90,true,0
+EVT-00517,Relationship deepening,branch handoff,confirm relationship,2026-W02,false,64,46,true,0
+EVT-00518,Consumer onboarding,contact center,discover product fit,2026-W03,true,7,83,true,0
+EVT-00519,Small business setup,mobile,verify identity,2026-W04,false,57,39,true,0
+EVT-00520,Advisor-assisted servicing,web,link funding source,2026-W05,true,22,76,false,1
+EVT-00521,Relationship deepening,branch handoff,select product goal,2026-W06,false,50,32,true,0
+EVT-00522,Consumer onboarding,contact center,schedule transfer,2026-W01,true,15,69,false,0
+EVT-00523,Small business setup,mobile,configure alerts,2026-W02,false,43,25,true,0
+EVT-00524,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,8,62,false,3
+EVT-00525,Relationship deepening,branch handoff,discover product fit,2026-W04,false,36,99,true,0
+EVT-00526,Consumer onboarding,contact center,verify identity,2026-W05,true,23,55,false,0
+EVT-00527,Small business setup,mobile,link funding source,2026-W06,true,23,92,true,0
+EVT-00528,Advisor-assisted servicing,web,select product goal,2026-W01,false,19,48,true,0
+EVT-00529,Relationship deepening,branch handoff,schedule transfer,2026-W02,true,9,85,true,0
+EVT-00530,Consumer onboarding,contact center,configure alerts,2026-W03,false,59,41,true,0
+EVT-00531,Small business setup,mobile,confirm relationship,2026-W04,true,24,78,false,1
+EVT-00532,Advisor-assisted servicing,web,discover product fit,2026-W05,false,52,34,true,0
+EVT-00533,Relationship deepening,branch handoff,verify identity,2026-W06,true,17,71,false,1
+EVT-00534,Consumer onboarding,contact center,link funding source,2026-W01,false,45,27,true,0
+EVT-00535,Small business setup,mobile,select product goal,2026-W02,true,10,64,false,0
+EVT-00536,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,10,20,false,0
+EVT-00537,Relationship deepening,branch handoff,configure alerts,2026-W04,true,3,57,false,0
+EVT-00538,Consumer onboarding,contact center,confirm relationship,2026-W05,true,3,94,true,2
+EVT-00539,Small business setup,mobile,discover product fit,2026-W06,true,18,50,false,0
+EVT-00540,Advisor-assisted servicing,web,verify identity,2026-W01,false,24,87,true,0
+EVT-00541,Relationship deepening,branch handoff,link funding source,2026-W02,false,61,43,true,0
+EVT-00542,Consumer onboarding,contact center,select product goal,2026-W03,true,4,80,true,0
+EVT-00543,Small business setup,mobile,schedule transfer,2026-W04,false,54,36,true,0
+EVT-00544,Advisor-assisted servicing,web,configure alerts,2026-W05,true,19,73,false,0
+EVT-00545,Relationship deepening,branch handoff,confirm relationship,2026-W06,false,47,29,true,0
+EVT-00546,Consumer onboarding,contact center,discover product fit,2026-W01,true,12,66,false,1
+EVT-00547,Small business setup,mobile,verify identity,2026-W02,false,40,22,true,0
+EVT-00548,Advisor-assisted servicing,web,link funding source,2026-W03,true,5,59,false,0
+EVT-00549,Relationship deepening,branch handoff,select product goal,2026-W04,false,33,96,true,0
+EVT-00550,Consumer onboarding,contact center,schedule transfer,2026-W05,true,20,52,false,0
+EVT-00551,Small business setup,mobile,configure alerts,2026-W06,false,26,89,true,0
+EVT-00552,Advisor-assisted servicing,web,confirm relationship,2026-W01,false,63,45,true,0
+EVT-00553,Relationship deepening,branch handoff,discover product fit,2026-W02,true,6,82,true,0
+EVT-00554,Consumer onboarding,contact center,verify identity,2026-W03,false,56,38,true,0
+EVT-00555,Small business setup,mobile,link funding source,2026-W04,true,21,75,false,0
+EVT-00556,Advisor-assisted servicing,web,select product goal,2026-W05,false,49,31,true,0
+EVT-00557,Relationship deepening,branch handoff,schedule transfer,2026-W06,true,14,68,false,0
+EVT-00558,Consumer onboarding,contact center,configure alerts,2026-W01,false,42,24,true,0
+EVT-00559,Small business setup,mobile,confirm relationship,2026-W02,true,7,61,false,2
+EVT-00560,Advisor-assisted servicing,web,discover product fit,2026-W03,false,35,98,true,0
+EVT-00561,Relationship deepening,branch handoff,verify identity,2026-W04,true,22,54,false,0
+EVT-00562,Consumer onboarding,contact center,link funding source,2026-W05,true,15,91,true,0
+EVT-00563,Small business setup,mobile,select product goal,2026-W06,false,18,47,true,0
+EVT-00564,Advisor-assisted servicing,web,schedule transfer,2026-W01,true,8,84,true,0
+EVT-00565,Relationship deepening,branch handoff,configure alerts,2026-W02,false,58,40,true,0
+EVT-00566,Consumer onboarding,contact center,confirm relationship,2026-W03,true,23,77,false,3
+EVT-00567,Small business setup,mobile,discover product fit,2026-W04,false,51,33,true,0
+EVT-00568,Advisor-assisted servicing,web,verify identity,2026-W05,true,16,70,false,0
+EVT-00569,Relationship deepening,branch handoff,link funding source,2026-W06,false,44,26,true,0
+EVT-00570,Consumer onboarding,contact center,select product goal,2026-W01,true,9,63,true,0
+EVT-00571,Small business setup,mobile,schedule transfer,2026-W02,false,37,100,true,0
+EVT-00572,Advisor-assisted servicing,web,configure alerts,2026-W03,true,24,56,false,1
+EVT-00573,Relationship deepening,branch handoff,confirm relationship,2026-W04,true,24,93,true,1
+EVT-00574,Consumer onboarding,contact center,discover product fit,2026-W05,true,17,49,false,0
+EVT-00575,Small business setup,mobile,verify identity,2026-W06,false,23,86,true,0
+EVT-00576,Advisor-assisted servicing,web,link funding source,2026-W01,false,60,42,true,0
+EVT-00577,Relationship deepening,branch handoff,select product goal,2026-W02,true,3,79,true,0
+EVT-00578,Consumer onboarding,contact center,schedule transfer,2026-W03,false,53,35,true,0
+EVT-00579,Small business setup,mobile,configure alerts,2026-W04,true,18,72,false,0
+EVT-00580,Advisor-assisted servicing,web,confirm relationship,2026-W05,false,46,28,true,0
+EVT-00581,Relationship deepening,branch handoff,discover product fit,2026-W06,true,11,65,false,0
+EVT-00582,Consumer onboarding,contact center,verify identity,2026-W01,false,39,21,true,0
+EVT-00583,Small business setup,mobile,link funding source,2026-W02,true,4,58,false,0
+EVT-00584,Advisor-assisted servicing,web,select product goal,2026-W03,true,4,95,true,0
+EVT-00585,Relationship deepening,branch handoff,schedule transfer,2026-W04,true,19,51,false,1
+EVT-00586,Consumer onboarding,contact center,configure alerts,2026-W05,false,25,88,true,0
+EVT-00587,Small business setup,mobile,confirm relationship,2026-W06,false,62,44,true,0
+EVT-00588,Advisor-assisted servicing,web,discover product fit,2026-W01,true,5,81,true,0
+EVT-00589,Relationship deepening,branch handoff,verify identity,2026-W02,false,55,37,true,0
+EVT-00590,Consumer onboarding,contact center,link funding source,2026-W03,true,20,74,false,0
+EVT-00591,Small business setup,mobile,select product goal,2026-W04,false,48,30,true,0
+EVT-00592,Advisor-assisted servicing,web,schedule transfer,2026-W05,true,13,67,false,0
+EVT-00593,Relationship deepening,branch handoff,configure alerts,2026-W06,false,41,23,true,0
+EVT-00594,Consumer onboarding,contact center,confirm relationship,2026-W01,true,6,60,false,1
+EVT-00595,Small business setup,mobile,discover product fit,2026-W02,false,34,97,true,0
+EVT-00596,Advisor-assisted servicing,web,verify identity,2026-W03,true,21,53,false,0
+EVT-00597,Relationship deepening,branch handoff,link funding source,2026-W04,true,14,90,true,0
+EVT-00598,Consumer onboarding,contact center,select product goal,2026-W05,false,64,46,true,1
+EVT-00599,Small business setup,mobile,schedule transfer,2026-W06,true,7,83,true,0
+EVT-00600,Advisor-assisted servicing,web,configure alerts,2026-W01,false,57,39,true,0
+EVT-00601,Relationship deepening,branch handoff,confirm relationship,2026-W02,true,22,76,false,2
+EVT-00602,Consumer onboarding,contact center,discover product fit,2026-W03,false,50,32,true,0
+EVT-00603,Small business setup,mobile,verify identity,2026-W04,true,15,69,false,0
+EVT-00604,Advisor-assisted servicing,web,link funding source,2026-W05,false,43,25,true,0
+EVT-00605,Relationship deepening,branch handoff,select product goal,2026-W06,true,8,62,false,0
+EVT-00606,Consumer onboarding,contact center,schedule transfer,2026-W01,false,36,99,true,0
+EVT-00607,Small business setup,mobile,configure alerts,2026-W02,true,23,55,false,0
+EVT-00608,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,23,92,true,3
+EVT-00609,Relationship deepening,branch handoff,discover product fit,2026-W04,false,19,48,true,0
+EVT-00610,Consumer onboarding,contact center,verify identity,2026-W05,false,22,85,true,0
+EVT-00611,Small business setup,mobile,link funding source,2026-W06,false,59,41,true,1
+EVT-00612,Advisor-assisted servicing,web,select product goal,2026-W01,true,24,78,false,0
+EVT-00613,Relationship deepening,branch handoff,schedule transfer,2026-W02,false,52,34,true,0
+EVT-00614,Consumer onboarding,contact center,configure alerts,2026-W03,true,17,71,false,0
+EVT-00615,Small business setup,mobile,confirm relationship,2026-W04,false,45,27,true,0
+EVT-00616,Advisor-assisted servicing,web,discover product fit,2026-W05,true,10,64,false,0
+EVT-00617,Relationship deepening,branch handoff,verify identity,2026-W06,false,38,20,true,0
+EVT-00618,Consumer onboarding,contact center,link funding source,2026-W01,true,3,57,false,0
+EVT-00619,Small business setup,mobile,select product goal,2026-W02,true,3,94,true,0
+EVT-00620,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,18,50,false,0
+EVT-00621,Relationship deepening,branch handoff,configure alerts,2026-W04,false,24,87,true,0
+EVT-00622,Consumer onboarding,contact center,confirm relationship,2026-W05,false,61,43,true,0
+EVT-00623,Small business setup,mobile,discover product fit,2026-W06,true,4,80,true,0
+EVT-00624,Advisor-assisted servicing,web,verify identity,2026-W01,false,54,36,true,1
+EVT-00625,Relationship deepening,branch handoff,link funding source,2026-W02,true,19,73,false,0
+EVT-00626,Consumer onboarding,contact center,select product goal,2026-W03,false,47,29,true,0
+EVT-00627,Small business setup,mobile,schedule transfer,2026-W04,true,12,66,true,0
+EVT-00628,Advisor-assisted servicing,web,configure alerts,2026-W05,false,40,22,true,0
+EVT-00629,Relationship deepening,branch handoff,confirm relationship,2026-W06,true,5,59,false,3
+EVT-00630,Consumer onboarding,contact center,discover product fit,2026-W01,false,33,96,true,0
+EVT-00631,Small business setup,mobile,verify identity,2026-W02,true,20,52,false,0
+EVT-00632,Advisor-assisted servicing,web,link funding source,2026-W03,true,13,89,true,0
+EVT-00633,Relationship deepening,branch handoff,select product goal,2026-W04,false,63,45,true,0
+EVT-00634,Consumer onboarding,contact center,schedule transfer,2026-W05,true,6,82,true,0
+EVT-00635,Small business setup,mobile,configure alerts,2026-W06,false,56,38,true,0
+EVT-00636,Advisor-assisted servicing,web,confirm relationship,2026-W01,true,21,75,false,1
+EVT-00637,Relationship deepening,branch handoff,discover product fit,2026-W02,false,49,31,true,1
+EVT-00638,Consumer onboarding,contact center,verify identity,2026-W03,true,14,68,false,0
+EVT-00639,Small business setup,mobile,link funding source,2026-W04,false,42,24,true,0
+EVT-00640,Advisor-assisted servicing,web,select product goal,2026-W05,true,7,61,false,0
+EVT-00641,Relationship deepening,branch handoff,schedule transfer,2026-W06,false,35,98,true,0
+EVT-00642,Consumer onboarding,contact center,configure alerts,2026-W01,true,22,54,false,0
+EVT-00643,Small business setup,mobile,confirm relationship,2026-W02,true,15,91,true,2
+EVT-00644,Advisor-assisted servicing,web,discover product fit,2026-W03,false,18,47,true,0
+EVT-00645,Relationship deepening,branch handoff,verify identity,2026-W04,false,21,84,true,0
+EVT-00646,Consumer onboarding,contact center,link funding source,2026-W05,false,58,40,true,0
+EVT-00647,Small business setup,mobile,select product goal,2026-W06,true,23,77,false,0
+EVT-00648,Advisor-assisted servicing,web,schedule transfer,2026-W01,false,51,33,true,0
+EVT-00649,Relationship deepening,branch handoff,configure alerts,2026-W02,true,16,70,false,0
+EVT-00650,Consumer onboarding,contact center,confirm relationship,2026-W03,false,44,26,true,1
+EVT-00651,Small business setup,mobile,discover product fit,2026-W04,true,9,63,false,0
+EVT-00652,Advisor-assisted servicing,web,verify identity,2026-W05,false,37,100,true,0
+EVT-00653,Relationship deepening,branch handoff,link funding source,2026-W06,true,24,56,false,0
+EVT-00654,Consumer onboarding,contact center,select product goal,2026-W01,true,24,93,true,0
+EVT-00655,Small business setup,mobile,schedule transfer,2026-W02,true,17,49,false,0
+EVT-00656,Advisor-assisted servicing,web,configure alerts,2026-W03,false,23,86,true,0
+EVT-00657,Relationship deepening,branch handoff,confirm relationship,2026-W04,false,60,42,true,0
+EVT-00658,Consumer onboarding,contact center,discover product fit,2026-W05,true,3,79,true,0
+EVT-00659,Small business setup,mobile,verify identity,2026-W06,false,53,35,true,0
+EVT-00660,Advisor-assisted servicing,web,link funding source,2026-W01,true,18,72,false,0
+EVT-00661,Relationship deepening,branch handoff,select product goal,2026-W02,false,46,28,true,0
+EVT-00662,Consumer onboarding,contact center,schedule transfer,2026-W03,true,11,65,false,0
+EVT-00663,Small business setup,mobile,configure alerts,2026-W04,false,39,21,true,1
+EVT-00664,Advisor-assisted servicing,web,confirm relationship,2026-W05,true,4,58,false,2
+EVT-00665,Relationship deepening,branch handoff,discover product fit,2026-W06,true,4,95,true,0
+EVT-00666,Consumer onboarding,contact center,verify identity,2026-W01,true,19,51,false,0
+EVT-00667,Small business setup,mobile,link funding source,2026-W02,true,12,88,true,0
+EVT-00668,Advisor-assisted servicing,web,select product goal,2026-W03,false,62,44,true,0
+EVT-00669,Relationship deepening,branch handoff,schedule transfer,2026-W04,true,5,81,true,0
+EVT-00670,Consumer onboarding,contact center,configure alerts,2026-W05,false,55,37,true,0
+EVT-00671,Small business setup,mobile,confirm relationship,2026-W06,true,20,74,false,3
+EVT-00672,Advisor-assisted servicing,web,discover product fit,2026-W01,false,48,30,true,0
+EVT-00673,Relationship deepening,branch handoff,verify identity,2026-W02,true,13,67,false,0
+EVT-00674,Consumer onboarding,contact center,link funding source,2026-W03,true,13,23,false,0
+EVT-00675,Small business setup,mobile,select product goal,2026-W04,true,6,60,false,0
+EVT-00676,Advisor-assisted servicing,web,schedule transfer,2026-W05,false,34,97,true,1
+EVT-00677,Relationship deepening,branch handoff,configure alerts,2026-W06,true,21,53,false,0
+EVT-00678,Consumer onboarding,contact center,confirm relationship,2026-W01,true,14,90,true,1
+EVT-00679,Small business setup,mobile,discover product fit,2026-W02,false,64,46,true,0
+EVT-00680,Advisor-assisted servicing,web,verify identity,2026-W03,false,20,83,true,0
+EVT-00681,Relationship deepening,branch handoff,link funding source,2026-W04,false,57,39,true,0
+EVT-00682,Consumer onboarding,contact center,select product goal,2026-W05,true,22,76,false,0
+EVT-00683,Small business setup,mobile,schedule transfer,2026-W06,false,50,32,true,0
+EVT-00684,Advisor-assisted servicing,web,configure alerts,2026-W01,true,15,69,true,0
+EVT-00685,Relationship deepening,branch handoff,confirm relationship,2026-W02,false,43,25,true,0
+EVT-00686,Consumer onboarding,contact center,discover product fit,2026-W03,true,8,62,false,0
+EVT-00687,Small business setup,mobile,verify identity,2026-W04,false,36,99,true,0
+EVT-00688,Advisor-assisted servicing,web,link funding source,2026-W05,true,23,55,false,0
+EVT-00689,Relationship deepening,branch handoff,select product goal,2026-W06,true,23,92,true,1
+EVT-00690,Consumer onboarding,contact center,schedule transfer,2026-W01,false,19,48,true,0
+EVT-00691,Small business setup,mobile,configure alerts,2026-W02,false,22,85,true,0
+EVT-00692,Advisor-assisted servicing,web,confirm relationship,2026-W03,false,59,41,true,0
+EVT-00693,Relationship deepening,branch handoff,discover product fit,2026-W04,true,24,78,false,0
+EVT-00694,Consumer onboarding,contact center,verify identity,2026-W05,false,52,34,true,0
+EVT-00695,Small business setup,mobile,link funding source,2026-W06,true,17,71,false,0
+EVT-00696,Advisor-assisted servicing,web,select product goal,2026-W01,false,45,27,true,0
+EVT-00697,Relationship deepening,branch handoff,schedule transfer,2026-W02,true,10,64,false,0
+EVT-00698,Consumer onboarding,contact center,configure alerts,2026-W03,false,38,20,true,0
+EVT-00699,Small business setup,mobile,confirm relationship,2026-W04,true,3,57,false,1
+EVT-00700,Advisor-assisted servicing,web,discover product fit,2026-W05,true,3,94,true,0
+EVT-00701,Relationship deepening,branch handoff,verify identity,2026-W06,true,18,50,false,0
+EVT-00702,Consumer onboarding,contact center,link funding source,2026-W01,true,11,87,true,1
+EVT-00703,Small business setup,mobile,select product goal,2026-W02,false,61,43,true,0
+EVT-00704,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,4,80,true,0
+EVT-00705,Relationship deepening,branch handoff,configure alerts,2026-W04,false,54,36,true,0
+EVT-00706,Consumer onboarding,contact center,confirm relationship,2026-W05,true,19,73,false,2
+EVT-00707,Small business setup,mobile,discover product fit,2026-W06,false,47,29,true,0
+EVT-00708,Advisor-assisted servicing,web,verify identity,2026-W01,true,12,66,false,0
+EVT-00709,Relationship deepening,branch handoff,link funding source,2026-W02,true,12,22,false,0
+EVT-00710,Consumer onboarding,contact center,select product goal,2026-W03,true,5,59,false,0
+EVT-00711,Small business setup,mobile,schedule transfer,2026-W04,false,33,96,true,0
+EVT-00712,Advisor-assisted servicing,web,configure alerts,2026-W05,true,20,52,false,0
+EVT-00713,Relationship deepening,branch handoff,confirm relationship,2026-W06,true,13,89,true,3
+EVT-00714,Consumer onboarding,contact center,discover product fit,2026-W01,false,63,45,true,0
+EVT-00715,Small business setup,mobile,verify identity,2026-W02,false,19,82,true,1
+EVT-00716,Advisor-assisted servicing,web,link funding source,2026-W03,false,56,38,true,0
+EVT-00717,Relationship deepening,branch handoff,select product goal,2026-W04,true,21,75,false,0
+EVT-00718,Consumer onboarding,contact center,schedule transfer,2026-W05,false,49,31,true,0
+EVT-00719,Small business setup,mobile,configure alerts,2026-W06,true,14,68,false,0
+EVT-00720,Advisor-assisted servicing,web,confirm relationship,2026-W01,false,42,24,true,0
+EVT-00721,Relationship deepening,branch handoff,discover product fit,2026-W02,true,7,61,false,0
+EVT-00722,Consumer onboarding,contact center,verify identity,2026-W03,false,35,98,true,0
+EVT-00723,Small business setup,mobile,link funding source,2026-W04,true,22,54,false,0
+EVT-00724,Advisor-assisted servicing,web,select product goal,2026-W05,true,15,91,true,0
+EVT-00725,Relationship deepening,branch handoff,schedule transfer,2026-W06,false,18,47,true,0
+EVT-00726,Consumer onboarding,contact center,configure alerts,2026-W01,false,21,84,true,0
+EVT-00727,Small business setup,mobile,confirm relationship,2026-W02,false,58,40,true,0
+EVT-00728,Advisor-assisted servicing,web,discover product fit,2026-W03,true,23,77,false,1
+EVT-00729,Relationship deepening,branch handoff,verify identity,2026-W04,false,51,33,true,0
+EVT-00730,Consumer onboarding,contact center,link funding source,2026-W05,true,16,70,false,0
+EVT-00731,Small business setup,mobile,select product goal,2026-W06,false,44,26,true,0
+EVT-00732,Advisor-assisted servicing,web,schedule transfer,2026-W01,true,9,63,false,0
+EVT-00733,Relationship deepening,branch handoff,configure alerts,2026-W02,false,37,100,true,0
+EVT-00734,Consumer onboarding,contact center,confirm relationship,2026-W03,true,24,56,false,3
+EVT-00735,Small business setup,mobile,discover product fit,2026-W04,true,24,93,true,0
+EVT-00736,Advisor-assisted servicing,web,verify identity,2026-W05,true,17,49,false,0
+EVT-00737,Relationship deepening,branch handoff,link funding source,2026-W06,true,10,86,true,0
+EVT-00738,Consumer onboarding,contact center,select product goal,2026-W01,false,60,42,true,0
+EVT-00739,Small business setup,mobile,schedule transfer,2026-W02,true,3,79,true,0
+EVT-00740,Advisor-assisted servicing,web,configure alerts,2026-W03,false,53,35,true,0
+EVT-00741,Relationship deepening,branch handoff,confirm relationship,2026-W04,true,18,72,true,1
+EVT-00742,Consumer onboarding,contact center,discover product fit,2026-W05,false,46,28,true,0
+EVT-00743,Small business setup,mobile,verify identity,2026-W06,true,11,65,false,0
+EVT-00744,Advisor-assisted servicing,web,link funding source,2026-W01,true,11,21,false,0
+EVT-00745,Relationship deepening,branch handoff,select product goal,2026-W02,true,4,58,false,0
+EVT-00746,Consumer onboarding,contact center,schedule transfer,2026-W03,true,4,95,true,0
+EVT-00747,Small business setup,mobile,configure alerts,2026-W04,true,19,51,false,0
+EVT-00748,Advisor-assisted servicing,web,confirm relationship,2026-W05,true,12,88,true,2
+EVT-00749,Relationship deepening,branch handoff,discover product fit,2026-W06,false,62,44,true,0
+EVT-00750,Consumer onboarding,contact center,verify identity,2026-W01,false,18,81,true,0
+EVT-00751,Small business setup,mobile,link funding source,2026-W02,false,55,37,true,0
+EVT-00752,Advisor-assisted servicing,web,select product goal,2026-W03,true,20,74,false,0
+EVT-00753,Relationship deepening,branch handoff,schedule transfer,2026-W04,false,48,30,true,0
+EVT-00754,Consumer onboarding,contact center,configure alerts,2026-W05,true,13,67,false,1
+EVT-00755,Small business setup,mobile,confirm relationship,2026-W06,true,13,23,false,3
+EVT-00756,Advisor-assisted servicing,web,discover product fit,2026-W01,true,6,60,false,0
+EVT-00757,Relationship deepening,branch handoff,verify identity,2026-W02,false,34,97,true,0
+EVT-00758,Consumer onboarding,contact center,link funding source,2026-W03,true,21,53,false,0
+EVT-00759,Small business setup,mobile,select product goal,2026-W04,true,14,90,true,0
+EVT-00760,Advisor-assisted servicing,web,schedule transfer,2026-W05,false,64,46,true,0
+EVT-00761,Relationship deepening,branch handoff,configure alerts,2026-W06,false,20,83,true,0
+EVT-00762,Consumer onboarding,contact center,confirm relationship,2026-W01,false,57,39,true,0
+EVT-00763,Small business setup,mobile,discover product fit,2026-W02,true,22,76,false,0
+EVT-00764,Advisor-assisted servicing,web,verify identity,2026-W03,false,50,32,true,0
+EVT-00765,Relationship deepening,branch handoff,link funding source,2026-W04,true,15,69,false,0
+EVT-00766,Consumer onboarding,contact center,select product goal,2026-W05,false,43,25,true,0
+EVT-00767,Small business setup,mobile,schedule transfer,2026-W06,true,8,62,false,1
+EVT-00768,Advisor-assisted servicing,web,configure alerts,2026-W01,false,36,99,true,0
+EVT-00769,Relationship deepening,branch handoff,confirm relationship,2026-W02,true,23,55,false,2
+EVT-00770,Consumer onboarding,contact center,discover product fit,2026-W03,true,23,92,true,0
+EVT-00771,Small business setup,mobile,verify identity,2026-W04,false,19,48,true,0
+EVT-00772,Advisor-assisted servicing,web,link funding source,2026-W05,true,9,85,true,0
+EVT-00773,Relationship deepening,branch handoff,select product goal,2026-W06,false,59,41,true,0
+EVT-00774,Consumer onboarding,contact center,schedule transfer,2026-W01,true,24,78,false,0
+EVT-00775,Small business setup,mobile,configure alerts,2026-W02,false,52,34,true,0
+EVT-00776,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,17,71,false,3
+EVT-00777,Relationship deepening,branch handoff,discover product fit,2026-W04,false,45,27,true,0
+EVT-00778,Consumer onboarding,contact center,verify identity,2026-W05,true,10,64,false,0
+EVT-00779,Small business setup,mobile,link funding source,2026-W06,true,10,20,true,0
+EVT-00780,Advisor-assisted servicing,web,select product goal,2026-W01,true,3,57,false,1
+EVT-00781,Relationship deepening,branch handoff,schedule transfer,2026-W02,true,3,94,true,0
+EVT-00782,Consumer onboarding,contact center,configure alerts,2026-W03,true,18,50,false,0
+EVT-00783,Small business setup,mobile,confirm relationship,2026-W04,true,11,87,true,1
+EVT-00784,Advisor-assisted servicing,web,discover product fit,2026-W05,false,61,43,true,0
+EVT-00785,Relationship deepening,branch handoff,verify identity,2026-W06,false,64,80,true,0
+EVT-00786,Consumer onboarding,contact center,link funding source,2026-W01,false,54,36,true,0
+EVT-00787,Small business setup,mobile,select product goal,2026-W02,true,19,73,false,0
+EVT-00788,Advisor-assisted servicing,web,schedule transfer,2026-W03,false,47,29,true,0
+EVT-00789,Relationship deepening,branch handoff,configure alerts,2026-W04,true,12,66,false,0
+EVT-00790,Consumer onboarding,contact center,confirm relationship,2026-W05,true,12,22,false,2
+EVT-00791,Small business setup,mobile,discover product fit,2026-W06,true,5,59,false,0
+EVT-00792,Advisor-assisted servicing,web,verify identity,2026-W01,false,33,96,true,0
+EVT-00793,Relationship deepening,branch handoff,link funding source,2026-W02,true,20,52,false,1
+EVT-00794,Consumer onboarding,contact center,select product goal,2026-W03,true,13,89,true,0
+EVT-00795,Small business setup,mobile,schedule transfer,2026-W04,false,63,45,true,0
+EVT-00796,Advisor-assisted servicing,web,configure alerts,2026-W05,false,19,82,true,0
+EVT-00797,Relationship deepening,branch handoff,confirm relationship,2026-W06,false,56,38,true,0
+EVT-00798,Consumer onboarding,contact center,discover product fit,2026-W01,true,21,75,true,0
+EVT-00799,Small business setup,mobile,verify identity,2026-W02,false,49,31,true,0
+EVT-00800,Advisor-assisted servicing,web,link funding source,2026-W03,true,14,68,false,0
+EVT-00801,Relationship deepening,branch handoff,select product goal,2026-W04,false,42,24,true,0
+EVT-00802,Consumer onboarding,contact center,schedule transfer,2026-W05,true,7,61,false,0
+EVT-00803,Small business setup,mobile,configure alerts,2026-W06,false,35,98,true,0
+EVT-00804,Advisor-assisted servicing,web,confirm relationship,2026-W01,true,22,54,false,1
+EVT-00805,Relationship deepening,branch handoff,discover product fit,2026-W02,true,15,91,true,0
+EVT-00806,Consumer onboarding,contact center,verify identity,2026-W03,false,18,47,true,1
+EVT-00807,Small business setup,mobile,link funding source,2026-W04,true,8,84,true,0
+EVT-00808,Advisor-assisted servicing,web,select product goal,2026-W05,false,58,40,true,0
+EVT-00809,Relationship deepening,branch handoff,schedule transfer,2026-W06,true,23,77,false,0
+EVT-00810,Consumer onboarding,contact center,configure alerts,2026-W01,false,51,33,true,0
+EVT-00811,Small business setup,mobile,confirm relationship,2026-W02,true,16,70,false,2
+EVT-00812,Advisor-assisted servicing,web,discover product fit,2026-W03,false,44,26,true,0
+EVT-00813,Relationship deepening,branch handoff,verify identity,2026-W04,true,9,63,false,0
+EVT-00814,Consumer onboarding,contact center,link funding source,2026-W05,false,37,100,true,0
+EVT-00815,Small business setup,mobile,select product goal,2026-W06,true,24,56,false,0
+EVT-00816,Advisor-assisted servicing,web,schedule transfer,2026-W01,true,24,93,true,0
+EVT-00817,Relationship deepening,branch handoff,configure alerts,2026-W02,true,17,49,true,0
+EVT-00818,Consumer onboarding,contact center,confirm relationship,2026-W03,true,10,86,true,3
+EVT-00819,Small business setup,mobile,discover product fit,2026-W04,false,60,42,true,1
+EVT-00820,Advisor-assisted servicing,web,verify identity,2026-W05,false,63,79,true,0
+EVT-00821,Relationship deepening,branch handoff,link funding source,2026-W06,false,53,35,true,0
+EVT-00822,Consumer onboarding,contact center,select product goal,2026-W01,true,18,72,false,0
+EVT-00823,Small business setup,mobile,schedule transfer,2026-W02,false,46,28,true,0
+EVT-00824,Advisor-assisted servicing,web,configure alerts,2026-W03,true,11,65,false,0
+EVT-00825,Relationship deepening,branch handoff,confirm relationship,2026-W04,true,11,21,false,1
+EVT-00826,Consumer onboarding,contact center,discover product fit,2026-W05,true,4,58,false,0
+EVT-00827,Small business setup,mobile,verify identity,2026-W06,false,32,95,true,0
+EVT-00828,Advisor-assisted servicing,web,link funding source,2026-W01,true,19,51,false,0
+EVT-00829,Relationship deepening,branch handoff,select product goal,2026-W02,true,12,88,true,0
+EVT-00830,Consumer onboarding,contact center,schedule transfer,2026-W03,false,62,44,true,0
+EVT-00831,Small business setup,mobile,configure alerts,2026-W04,false,18,81,true,0
+EVT-00832,Advisor-assisted servicing,web,confirm relationship,2026-W05,false,55,37,true,1
+EVT-00833,Relationship deepening,branch handoff,discover product fit,2026-W06,true,20,74,false,0
+EVT-00834,Consumer onboarding,contact center,verify identity,2026-W01,false,48,30,true,0
+EVT-00835,Small business setup,mobile,link funding source,2026-W02,true,13,67,false,0
+EVT-00836,Advisor-assisted servicing,web,select product goal,2026-W03,true,13,23,true,0
+EVT-00837,Relationship deepening,branch handoff,schedule transfer,2026-W04,true,6,60,false,0
+EVT-00838,Consumer onboarding,contact center,configure alerts,2026-W05,false,34,97,true,0
+EVT-00839,Small business setup,mobile,confirm relationship,2026-W06,true,21,53,false,3
+EVT-00840,Advisor-assisted servicing,web,discover product fit,2026-W01,true,14,90,true,0
+EVT-00841,Relationship deepening,branch handoff,verify identity,2026-W02,false,64,46,true,0
+EVT-00842,Consumer onboarding,contact center,link funding source,2026-W03,true,7,83,true,0
+EVT-00843,Small business setup,mobile,select product goal,2026-W04,false,57,39,true,0
+EVT-00844,Advisor-assisted servicing,web,schedule transfer,2026-W05,true,22,76,false,0
+EVT-00845,Relationship deepening,branch handoff,configure alerts,2026-W06,false,50,32,true,1
+EVT-00846,Consumer onboarding,contact center,confirm relationship,2026-W01,true,15,69,false,1
+EVT-00847,Small business setup,mobile,discover product fit,2026-W02,false,43,25,true,0
+EVT-00848,Advisor-assisted servicing,web,verify identity,2026-W03,true,8,62,false,0
+EVT-00849,Relationship deepening,branch handoff,link funding source,2026-W04,false,36,99,true,0
+EVT-00850,Consumer onboarding,contact center,select product goal,2026-W05,true,23,55,false,0
+EVT-00851,Small business setup,mobile,schedule transfer,2026-W06,true,23,92,true,0
+EVT-00852,Advisor-assisted servicing,web,configure alerts,2026-W01,false,19,48,true,0
+EVT-00853,Relationship deepening,branch handoff,confirm relationship,2026-W02,true,9,85,true,2
+EVT-00854,Consumer onboarding,contact center,discover product fit,2026-W03,false,59,41,true,0
+EVT-00855,Small business setup,mobile,verify identity,2026-W04,false,62,78,true,0
+EVT-00856,Advisor-assisted servicing,web,link funding source,2026-W05,false,52,34,true,0
+EVT-00857,Relationship deepening,branch handoff,select product goal,2026-W06,true,17,71,false,0
+EVT-00858,Consumer onboarding,contact center,schedule transfer,2026-W01,false,45,27,true,1
+EVT-00859,Small business setup,mobile,configure alerts,2026-W02,true,10,64,false,0
+EVT-00860,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,10,20,false,3
+EVT-00861,Relationship deepening,branch handoff,discover product fit,2026-W04,true,3,57,false,0
+EVT-00862,Consumer onboarding,contact center,verify identity,2026-W05,false,31,94,true,0
+EVT-00863,Small business setup,mobile,link funding source,2026-W06,true,18,50,false,0
+EVT-00864,Advisor-assisted servicing,web,select product goal,2026-W01,true,11,87,true,0
+EVT-00865,Relationship deepening,branch handoff,schedule transfer,2026-W02,false,61,43,true,0
+EVT-00866,Consumer onboarding,contact center,configure alerts,2026-W03,false,64,80,true,0
+EVT-00867,Small business setup,mobile,confirm relationship,2026-W04,false,54,36,true,0
+EVT-00868,Advisor-assisted servicing,web,discover product fit,2026-W05,true,19,73,false,0
+EVT-00869,Relationship deepening,branch handoff,verify identity,2026-W06,false,47,29,true,0
+EVT-00870,Consumer onboarding,contact center,link funding source,2026-W01,true,12,66,false,0
+EVT-00871,Small business setup,mobile,select product goal,2026-W02,true,12,22,false,1
+EVT-00872,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,5,59,false,0
+EVT-00873,Relationship deepening,branch handoff,configure alerts,2026-W04,false,33,96,true,0
+EVT-00874,Consumer onboarding,contact center,confirm relationship,2026-W05,true,20,52,true,2
+EVT-00875,Small business setup,mobile,discover product fit,2026-W06,true,13,89,true,0
+EVT-00876,Advisor-assisted servicing,web,verify identity,2026-W01,false,63,45,true,0
+EVT-00877,Relationship deepening,branch handoff,link funding source,2026-W02,true,6,82,true,0
+EVT-00878,Consumer onboarding,contact center,select product goal,2026-W03,false,56,38,true,0
+EVT-00879,Small business setup,mobile,schedule transfer,2026-W04,true,21,75,false,0
+EVT-00880,Advisor-assisted servicing,web,configure alerts,2026-W05,false,49,31,true,0
+EVT-00881,Relationship deepening,branch handoff,confirm relationship,2026-W06,true,14,68,false,3
+EVT-00882,Consumer onboarding,contact center,discover product fit,2026-W01,false,42,24,true,0
+EVT-00883,Small business setup,mobile,verify identity,2026-W02,true,7,61,false,0
+EVT-00884,Advisor-assisted servicing,web,link funding source,2026-W03,false,35,98,true,1
+EVT-00885,Relationship deepening,branch handoff,select product goal,2026-W04,true,22,54,false,0
+EVT-00886,Consumer onboarding,contact center,schedule transfer,2026-W05,true,15,91,true,0
+EVT-00887,Small business setup,mobile,configure alerts,2026-W06,false,18,47,true,0
+EVT-00888,Advisor-assisted servicing,web,confirm relationship,2026-W01,true,8,84,true,1
+EVT-00889,Relationship deepening,branch handoff,discover product fit,2026-W02,false,58,40,true,0
+EVT-00890,Consumer onboarding,contact center,verify identity,2026-W03,false,61,77,true,0
+EVT-00891,Small business setup,mobile,link funding source,2026-W04,false,51,33,true,0
+EVT-00892,Advisor-assisted servicing,web,select product goal,2026-W05,true,16,70,false,0
+EVT-00893,Relationship deepening,branch handoff,schedule transfer,2026-W06,false,44,26,true,0
+EVT-00894,Consumer onboarding,contact center,configure alerts,2026-W01,true,9,63,false,0
+EVT-00895,Small business setup,mobile,confirm relationship,2026-W02,false,37,100,true,0
+EVT-00896,Advisor-assisted servicing,web,discover product fit,2026-W03,true,24,56,false,0
+EVT-00897,Relationship deepening,branch handoff,verify identity,2026-W04,false,30,93,true,1
+EVT-00898,Consumer onboarding,contact center,link funding source,2026-W05,true,17,49,false,0
+EVT-00899,Small business setup,mobile,select product goal,2026-W06,true,10,86,true,0
+EVT-00900,Advisor-assisted servicing,web,schedule transfer,2026-W01,false,60,42,true,0
+EVT-00901,Relationship deepening,branch handoff,configure alerts,2026-W02,false,63,79,true,0
+EVT-00902,Consumer onboarding,contact center,confirm relationship,2026-W03,false,53,35,true,0
+EVT-00903,Small business setup,mobile,discover product fit,2026-W04,true,18,72,false,0
+EVT-00904,Advisor-assisted servicing,web,verify identity,2026-W05,false,46,28,true,0
+EVT-00905,Relationship deepening,branch handoff,link funding source,2026-W06,true,11,65,false,0
+EVT-00906,Consumer onboarding,contact center,select product goal,2026-W01,true,11,21,false,0
+EVT-00907,Small business setup,mobile,schedule transfer,2026-W02,true,4,58,false,0
+EVT-00908,Advisor-assisted servicing,web,configure alerts,2026-W03,false,32,95,true,0
+EVT-00909,Relationship deepening,branch handoff,confirm relationship,2026-W04,true,19,51,false,1
+EVT-00910,Consumer onboarding,contact center,discover product fit,2026-W05,true,12,88,true,1
+EVT-00911,Small business setup,mobile,verify identity,2026-W06,false,62,44,true,0
+EVT-00912,Advisor-assisted servicing,web,link funding source,2026-W01,true,5,81,true,0
+EVT-00913,Relationship deepening,branch handoff,select product goal,2026-W02,false,55,37,true,0
+EVT-00914,Consumer onboarding,contact center,schedule transfer,2026-W03,true,20,74,false,0
+EVT-00915,Small business setup,mobile,configure alerts,2026-W04,false,48,30,true,0
+EVT-00916,Advisor-assisted servicing,web,confirm relationship,2026-W05,true,13,67,false,2
+EVT-00917,Relationship deepening,branch handoff,discover product fit,2026-W06,true,13,23,false,0
+EVT-00918,Consumer onboarding,contact center,verify identity,2026-W01,true,6,60,false,0
+EVT-00919,Small business setup,mobile,link funding source,2026-W02,false,34,97,true,0
+EVT-00920,Advisor-assisted servicing,web,select product goal,2026-W03,true,21,53,false,0
+EVT-00921,Relationship deepening,branch handoff,schedule transfer,2026-W04,true,14,90,true,0
+EVT-00922,Consumer onboarding,contact center,configure alerts,2026-W05,false,64,46,true,0
+EVT-00923,Small business setup,mobile,confirm relationship,2026-W06,true,7,83,true,3
+EVT-00924,Advisor-assisted servicing,web,discover product fit,2026-W01,false,57,39,true,0
+EVT-00925,Relationship deepening,branch handoff,verify identity,2026-W02,true,22,76,false,0
+EVT-00926,Consumer onboarding,contact center,link funding source,2026-W03,false,50,32,true,0
+EVT-00927,Small business setup,mobile,select product goal,2026-W04,true,15,69,false,0
+EVT-00928,Advisor-assisted servicing,web,schedule transfer,2026-W05,false,43,25,true,0
+EVT-00929,Relationship deepening,branch handoff,configure alerts,2026-W06,true,8,62,false,0
+EVT-00930,Consumer onboarding,contact center,confirm relationship,2026-W01,false,36,99,true,0
+EVT-00931,Small business setup,mobile,discover product fit,2026-W02,true,23,55,true,0
+EVT-00932,Advisor-assisted servicing,web,verify identity,2026-W03,false,29,92,true,0
+EVT-00933,Relationship deepening,branch handoff,link funding source,2026-W04,false,19,48,true,0
+EVT-00934,Consumer onboarding,contact center,select product goal,2026-W05,true,9,85,true,0
+EVT-00935,Small business setup,mobile,schedule transfer,2026-W06,false,59,41,true,0
+EVT-00936,Advisor-assisted servicing,web,configure alerts,2026-W01,false,62,78,true,1
+EVT-00937,Relationship deepening,branch handoff,confirm relationship,2026-W02,false,52,34,true,0
+EVT-00938,Consumer onboarding,contact center,discover product fit,2026-W03,true,17,71,false,0
+EVT-00939,Small business setup,mobile,verify identity,2026-W04,false,45,27,true,0
+EVT-00940,Advisor-assisted servicing,web,link funding source,2026-W05,true,10,64,false,0
+EVT-00941,Relationship deepening,branch handoff,select product goal,2026-W06,true,10,20,false,0
+EVT-00942,Consumer onboarding,contact center,schedule transfer,2026-W01,true,3,57,false,0
+EVT-00943,Small business setup,mobile,configure alerts,2026-W02,false,31,94,true,0
+EVT-00944,Advisor-assisted servicing,web,confirm relationship,2026-W03,true,18,50,false,3
+EVT-00945,Relationship deepening,branch handoff,discover product fit,2026-W04,true,11,87,true,0
+EVT-00946,Consumer onboarding,contact center,verify identity,2026-W05,false,61,43,true,0
+EVT-00947,Small business setup,mobile,link funding source,2026-W06,true,4,80,true,0
+EVT-00948,Advisor-assisted servicing,web,select product goal,2026-W01,false,54,36,true,0
+EVT-00949,Relationship deepening,branch handoff,schedule transfer,2026-W02,true,19,73,false,1
+EVT-00950,Consumer onboarding,contact center,configure alerts,2026-W03,false,47,29,true,0
+EVT-00951,Small business setup,mobile,confirm relationship,2026-W04,true,12,66,false,1
+EVT-00952,Advisor-assisted servicing,web,discover product fit,2026-W05,true,12,22,false,0
+EVT-00953,Relationship deepening,branch handoff,verify identity,2026-W06,true,5,59,false,0
+EVT-00954,Consumer onboarding,contact center,link funding source,2026-W01,false,33,96,true,0
+EVT-00955,Small business setup,mobile,select product goal,2026-W02,true,20,52,false,0
+EVT-00956,Advisor-assisted servicing,web,schedule transfer,2026-W03,true,13,89,true,0
+EVT-00957,Relationship deepening,branch handoff,configure alerts,2026-W04,false,63,45,true,0
+EVT-00958,Consumer onboarding,contact center,confirm relationship,2026-W05,true,6,82,true,2
+EVT-00959,Small business setup,mobile,discover product fit,2026-W06,false,56,38,true,0
+EVT-00960,Advisor-assisted servicing,web,verify identity,2026-W01,true,21,75,false,0
+EVT-00961,Relationship deepening,branch handoff,link funding source,2026-W02,false,49,31,true,0
+EVT-00962,Consumer onboarding,contact center,select product goal,2026-W03,true,14,68,false,1
+EVT-00963,Small business setup,mobile,schedule transfer,2026-W04,false,42,24,true,0
+EVT-00964,Advisor-assisted servicing,web,configure alerts,2026-W05,true,7,61,false,0
+EVT-00965,Relationship deepening,branch handoff,confirm relationship,2026-W06,false,35,98,true,0
+EVT-00966,Consumer onboarding,contact center,discover product fit,2026-W01,true,22,54,false,0
+EVT-00967,Small business setup,mobile,verify identity,2026-W02,false,28,91,true,0
+EVT-00968,Advisor-assisted servicing,web,link funding source,2026-W03,false,18,47,true,0
+EVT-00969,Relationship deepening,branch handoff,select product goal,2026-W04,true,8,84,true,0
+EVT-00970,Consumer onboarding,contact center,schedule transfer,2026-W05,false,58,40,true,0
+EVT-00971,Small business setup,mobile,configure alerts,2026-W06,false,61,77,true,0
+EVT-00972,Advisor-assisted servicing,web,confirm relationship,2026-W01,false,51,33,true,0
+EVT-00973,Relationship deepening,branch handoff,discover product fit,2026-W02,true,16,70,false,0
+EVT-00974,Consumer onboarding,contact center,verify identity,2026-W03,false,44,26,true,0
+EVT-00975,Small business setup,mobile,link funding source,2026-W04,true,9,63,false,1
+EVT-00976,Advisor-assisted servicing,web,select product goal,2026-W05,false,37,100,true,0
+EVT-00977,Relationship deepening,branch handoff,schedule transfer,2026-W06,true,24,56,false,0
+EVT-00978,Consumer onboarding,contact center,configure alerts,2026-W01,false,30,93,true,0
+EVT-00979,Small business setup,mobile,confirm relationship,2026-W02,true,17,49,false,2
+EVT-00980,Advisor-assisted servicing,web,discover product fit,2026-W03,true,10,86,true,0

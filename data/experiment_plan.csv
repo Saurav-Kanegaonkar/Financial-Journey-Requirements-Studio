@@ -1,0 +1,221 @@
+experiment_id,candidate_id,hypothesis,guardrail_metric,minimum_detectable_effect_pts,sample_size_estimate,launch_readiness
+EXP-0001,OPP-02,Improve transaction activation for Small business setup,support contact rate,3,1337,ready
+EXP-0002,OPP-03,Improve feature adoption for Advisor-assisted servicing,complaint rate,4,1474,ready
+EXP-0003,OPP-04,Improve customer effort for Relationship deepening,latency,5,1611,ready
+EXP-0004,OPP-05,Improve roadmap throughput for Consumer onboarding,accessibility defect rate,6,1748,needs evidence
+EXP-0005,OPP-06,Improve workflow completion for Small business setup,fraud review rate,7,1885,ready
+EXP-0006,OPP-07,Improve transaction activation for Advisor-assisted servicing,support contact rate,2,2022,ready
+EXP-0007,OPP-08,Improve feature adoption for Relationship deepening,complaint rate,3,2159,ready
+EXP-0008,OPP-09,Improve customer effort for Consumer onboarding,latency,4,2296,needs evidence
+EXP-0009,OPP-10,Improve roadmap throughput for Small business setup,accessibility defect rate,5,2433,blocked
+EXP-0010,OPP-11,Improve workflow completion for Advisor-assisted servicing,fraud review rate,6,2570,ready
+EXP-0011,OPP-12,Improve transaction activation for Relationship deepening,support contact rate,7,2707,ready
+EXP-0012,OPP-01,Improve workflow completion for Consumer onboarding,complaint rate,2,2844,needs evidence
+EXP-0013,OPP-02,Improve transaction activation for Small business setup,latency,3,2981,ready
+EXP-0014,OPP-03,Improve feature adoption for Advisor-assisted servicing,accessibility defect rate,4,3118,ready
+EXP-0015,OPP-04,Improve customer effort for Relationship deepening,fraud review rate,5,3255,ready
+EXP-0016,OPP-05,Improve roadmap throughput for Consumer onboarding,support contact rate,6,3392,needs evidence
+EXP-0017,OPP-06,Improve workflow completion for Small business setup,complaint rate,7,3529,ready
+EXP-0018,OPP-07,Improve transaction activation for Advisor-assisted servicing,latency,2,3666,blocked
+EXP-0019,OPP-08,Improve feature adoption for Relationship deepening,accessibility defect rate,3,3803,ready
+EXP-0020,OPP-09,Improve customer effort for Consumer onboarding,fraud review rate,4,3940,needs evidence
+EXP-0021,OPP-10,Improve roadmap throughput for Small business setup,support contact rate,5,4077,ready
+EXP-0022,OPP-11,Improve workflow completion for Advisor-assisted servicing,complaint rate,6,4214,ready
+EXP-0023,OPP-12,Improve transaction activation for Relationship deepening,latency,7,4351,ready
+EXP-0024,OPP-01,Improve workflow completion for Consumer onboarding,accessibility defect rate,2,4488,needs evidence
+EXP-0025,OPP-02,Improve transaction activation for Small business setup,fraud review rate,3,4625,ready
+EXP-0026,OPP-03,Improve feature adoption for Advisor-assisted servicing,support contact rate,4,4762,ready
+EXP-0027,OPP-04,Improve customer effort for Relationship deepening,complaint rate,5,4899,blocked
+EXP-0028,OPP-05,Improve roadmap throughput for Consumer onboarding,latency,6,5036,needs evidence
+EXP-0029,OPP-06,Improve workflow completion for Small business setup,accessibility defect rate,7,5173,ready
+EXP-0030,OPP-07,Improve transaction activation for Advisor-assisted servicing,fraud review rate,2,5310,ready
+EXP-0031,OPP-08,Improve feature adoption for Relationship deepening,support contact rate,3,5447,ready
+EXP-0032,OPP-09,Improve customer effort for Consumer onboarding,complaint rate,4,5584,needs evidence
+EXP-0033,OPP-10,Improve roadmap throughput for Small business setup,latency,5,5721,ready
+EXP-0034,OPP-11,Improve workflow completion for Advisor-assisted servicing,accessibility defect rate,6,5858,ready
+EXP-0035,OPP-12,Improve transaction activation for Relationship deepening,fraud review rate,7,5995,ready
+EXP-0036,OPP-01,Improve workflow completion for Consumer onboarding,support contact rate,2,6132,blocked
+EXP-0037,OPP-02,Improve transaction activation for Small business setup,complaint rate,3,6269,ready
+EXP-0038,OPP-03,Improve feature adoption for Advisor-assisted servicing,latency,4,6406,ready
+EXP-0039,OPP-04,Improve customer effort for Relationship deepening,accessibility defect rate,5,6543,ready
+EXP-0040,OPP-05,Improve roadmap throughput for Consumer onboarding,fraud review rate,6,6680,needs evidence
+EXP-0041,OPP-06,Improve workflow completion for Small business setup,support contact rate,7,6817,ready
+EXP-0042,OPP-07,Improve transaction activation for Advisor-assisted servicing,complaint rate,2,6954,ready
+EXP-0043,OPP-08,Improve feature adoption for Relationship deepening,latency,3,7091,ready
+EXP-0044,OPP-09,Improve customer effort for Consumer onboarding,accessibility defect rate,4,7228,needs evidence
+EXP-0045,OPP-10,Improve roadmap throughput for Small business setup,fraud review rate,5,7365,blocked
+EXP-0046,OPP-11,Improve workflow completion for Advisor-assisted servicing,support contact rate,6,7502,ready
+EXP-0047,OPP-12,Improve transaction activation for Relationship deepening,complaint rate,7,7639,ready
+EXP-0048,OPP-01,Improve workflow completion for Consumer onboarding,latency,2,7776,needs evidence
+EXP-0049,OPP-02,Improve transaction activation for Small business setup,accessibility defect rate,3,7913,ready
+EXP-0050,OPP-03,Improve feature adoption for Advisor-assisted servicing,fraud review rate,4,1250,ready
+EXP-0051,OPP-04,Improve customer effort for Relationship deepening,support contact rate,5,1387,ready
+EXP-0052,OPP-05,Improve roadmap throughput for Consumer onboarding,complaint rate,6,1524,needs evidence
+EXP-0053,OPP-06,Improve workflow completion for Small business setup,latency,7,1661,ready
+EXP-0054,OPP-07,Improve transaction activation for Advisor-assisted servicing,accessibility defect rate,2,1798,blocked
+EXP-0055,OPP-08,Improve feature adoption for Relationship deepening,fraud review rate,3,1935,ready
+EXP-0056,OPP-09,Improve customer effort for Consumer onboarding,support contact rate,4,2072,needs evidence
+EXP-0057,OPP-10,Improve roadmap throughput for Small business setup,complaint rate,5,2209,ready
+EXP-0058,OPP-11,Improve workflow completion for Advisor-assisted servicing,latency,6,2346,ready
+EXP-0059,OPP-12,Improve transaction activation for Relationship deepening,accessibility defect rate,7,2483,ready
+EXP-0060,OPP-01,Improve workflow completion for Consumer onboarding,fraud review rate,2,2620,needs evidence
+EXP-0061,OPP-02,Improve transaction activation for Small business setup,support contact rate,3,2757,ready
+EXP-0062,OPP-03,Improve feature adoption for Advisor-assisted servicing,complaint rate,4,2894,ready
+EXP-0063,OPP-04,Improve customer effort for Relationship deepening,latency,5,3031,blocked
+EXP-0064,OPP-05,Improve roadmap throughput for Consumer onboarding,accessibility defect rate,6,3168,needs evidence
+EXP-0065,OPP-06,Improve workflow completion for Small business setup,fraud review rate,7,3305,ready
+EXP-0066,OPP-07,Improve transaction activation for Advisor-assisted servicing,support contact rate,2,3442,ready
+EXP-0067,OPP-08,Improve feature adoption for Relationship deepening,complaint rate,3,3579,ready
+EXP-0068,OPP-09,Improve customer effort for Consumer onboarding,latency,4,3716,needs evidence
+EXP-0069,OPP-10,Improve roadmap throughput for Small business setup,accessibility defect rate,5,3853,ready
+EXP-0070,OPP-11,Improve workflow completion for Advisor-assisted servicing,fraud review rate,6,3990,ready
+EXP-0071,OPP-12,Improve transaction activation for Relationship deepening,support contact rate,7,4127,ready
+EXP-0072,OPP-01,Improve workflow completion for Consumer onboarding,complaint rate,2,4264,blocked
+EXP-0073,OPP-02,Improve transaction activation for Small business setup,latency,3,4401,ready
+EXP-0074,OPP-03,Improve feature adoption for Advisor-assisted servicing,accessibility defect rate,4,4538,ready
+EXP-0075,OPP-04,Improve customer effort for Relationship deepening,fraud review rate,5,4675,ready
+EXP-0076,OPP-05,Improve roadmap throughput for Consumer onboarding,support contact rate,6,4812,needs evidence
+EXP-0077,OPP-06,Improve workflow completion for Small business setup,complaint rate,7,4949,ready
+EXP-0078,OPP-07,Improve transaction activation for Advisor-assisted servicing,latency,2,5086,ready
+EXP-0079,OPP-08,Improve feature adoption for Relationship deepening,accessibility defect rate,3,5223,ready
+EXP-0080,OPP-09,Improve customer effort for Consumer onboarding,fraud review rate,4,5360,needs evidence
+EXP-0081,OPP-10,Improve roadmap throughput for Small business setup,support contact rate,5,5497,blocked
+EXP-0082,OPP-11,Improve workflow completion for Advisor-assisted servicing,complaint rate,6,5634,ready
+EXP-0083,OPP-12,Improve transaction activation for Relationship deepening,latency,7,5771,ready
+EXP-0084,OPP-01,Improve workflow completion for Consumer onboarding,accessibility defect rate,2,5908,needs evidence
+EXP-0085,OPP-02,Improve transaction activation for Small business setup,fraud review rate,3,6045,ready
+EXP-0086,OPP-03,Improve feature adoption for Advisor-assisted servicing,support contact rate,4,6182,ready
+EXP-0087,OPP-04,Improve customer effort for Relationship deepening,complaint rate,5,6319,ready
+EXP-0088,OPP-05,Improve roadmap throughput for Consumer onboarding,latency,6,6456,needs evidence
+EXP-0089,OPP-06,Improve workflow completion for Small business setup,accessibility defect rate,7,6593,ready
+EXP-0090,OPP-07,Improve transaction activation for Advisor-assisted servicing,fraud review rate,2,6730,blocked
+EXP-0091,OPP-08,Improve feature adoption for Relationship deepening,support contact rate,3,6867,ready
+EXP-0092,OPP-09,Improve customer effort for Consumer onboarding,complaint rate,4,7004,needs evidence
+EXP-0093,OPP-10,Improve roadmap throughput for Small business setup,latency,5,7141,ready
+EXP-0094,OPP-11,Improve workflow completion for Advisor-assisted servicing,accessibility defect rate,6,7278,ready
+EXP-0095,OPP-12,Improve transaction activation for Relationship deepening,fraud review rate,7,7415,ready
+EXP-0096,OPP-01,Improve workflow completion for Consumer onboarding,support contact rate,2,7552,needs evidence
+EXP-0097,OPP-02,Improve transaction activation for Small business setup,complaint rate,3,7689,ready
+EXP-0098,OPP-03,Improve feature adoption for Advisor-assisted servicing,latency,4,7826,ready
+EXP-0099,OPP-04,Improve customer effort for Relationship deepening,accessibility defect rate,5,7963,blocked
+EXP-0100,OPP-05,Improve roadmap throughput for Consumer onboarding,fraud review rate,6,1300,needs evidence
+EXP-0101,OPP-06,Improve workflow completion for Small business setup,support contact rate,7,1437,ready
+EXP-0102,OPP-07,Improve transaction activation for Advisor-assisted servicing,complaint rate,2,1574,ready
+EXP-0103,OPP-08,Improve feature adoption for Relationship deepening,latency,3,1711,ready
+EXP-0104,OPP-09,Improve customer effort for Consumer onboarding,accessibility defect rate,4,1848,needs evidence
+EXP-0105,OPP-10,Improve roadmap throughput for Small business setup,fraud review rate,5,1985,ready
+EXP-0106,OPP-11,Improve workflow completion for Advisor-assisted servicing,support contact rate,6,2122,ready
+EXP-0107,OPP-12,Improve transaction activation for Relationship deepening,complaint rate,7,2259,ready
+EXP-0108,OPP-01,Improve workflow completion for Consumer onboarding,latency,2,2396,blocked
+EXP-0109,OPP-02,Improve transaction activation for Small business setup,accessibility defect rate,3,2533,ready
+EXP-0110,OPP-03,Improve feature adoption for Advisor-assisted servicing,fraud review rate,4,2670,ready
+EXP-0111,OPP-04,Improve customer effort for Relationship deepening,support contact rate,5,2807,ready
+EXP-0112,OPP-05,Improve roadmap throughput for Consumer onboarding,complaint rate,6,2944,needs evidence
+EXP-0113,OPP-06,Improve workflow completion for Small business setup,latency,7,3081,ready
+EXP-0114,OPP-07,Improve transaction activation for Advisor-assisted servicing,accessibility defect rate,2,3218,ready
+EXP-0115,OPP-08,Improve feature adoption for Relationship deepening,fraud review rate,3,3355,ready
+EXP-0116,OPP-09,Improve customer effort for Consumer onboarding,support contact rate,4,3492,needs evidence
+EXP-0117,OPP-10,Improve roadmap throughput for Small business setup,complaint rate,5,3629,blocked
+EXP-0118,OPP-11,Improve workflow completion for Advisor-assisted servicing,latency,6,3766,ready
+EXP-0119,OPP-12,Improve transaction activation for Relationship deepening,accessibility defect rate,7,3903,ready
+EXP-0120,OPP-01,Improve workflow completion for Consumer onboarding,fraud review rate,2,4040,needs evidence
+EXP-0121,OPP-02,Improve transaction activation for Small business setup,support contact rate,3,4177,ready
+EXP-0122,OPP-03,Improve feature adoption for Advisor-assisted servicing,complaint rate,4,4314,ready
+EXP-0123,OPP-04,Improve customer effort for Relationship deepening,latency,5,4451,ready
+EXP-0124,OPP-05,Improve roadmap throughput for Consumer onboarding,accessibility defect rate,6,4588,needs evidence
+EXP-0125,OPP-06,Improve workflow completion for Small business setup,fraud review rate,7,4725,ready
+EXP-0126,OPP-07,Improve transaction activation for Advisor-assisted servicing,support contact rate,2,4862,blocked
+EXP-0127,OPP-08,Improve feature adoption for Relationship deepening,complaint rate,3,4999,ready
+EXP-0128,OPP-09,Improve customer effort for Consumer onboarding,latency,4,5136,needs evidence
+EXP-0129,OPP-10,Improve roadmap throughput for Small business setup,accessibility defect rate,5,5273,ready
+EXP-0130,OPP-11,Improve workflow completion for Advisor-assisted servicing,fraud review rate,6,5410,ready
+EXP-0131,OPP-12,Improve transaction activation for Relationship deepening,support contact rate,7,5547,ready
+EXP-0132,OPP-01,Improve workflow completion for Consumer onboarding,complaint rate,2,5684,needs evidence
+EXP-0133,OPP-02,Improve transaction activation for Small business setup,latency,3,5821,ready
+EXP-0134,OPP-03,Improve feature adoption for Advisor-assisted servicing,accessibility defect rate,4,5958,ready
+EXP-0135,OPP-04,Improve customer effort for Relationship deepening,fraud review rate,5,6095,blocked
+EXP-0136,OPP-05,Improve roadmap throughput for Consumer onboarding,support contact rate,6,6232,needs evidence
+EXP-0137,OPP-06,Improve workflow completion for Small business setup,complaint rate,7,6369,ready
+EXP-0138,OPP-07,Improve transaction activation for Advisor-assisted servicing,latency,2,6506,ready
+EXP-0139,OPP-08,Improve feature adoption for Relationship deepening,accessibility defect rate,3,6643,ready
+EXP-0140,OPP-09,Improve customer effort for Consumer onboarding,fraud review rate,4,6780,needs evidence
+EXP-0141,OPP-10,Improve roadmap throughput for Small business setup,support contact rate,5,6917,ready
+EXP-0142,OPP-11,Improve workflow completion for Advisor-assisted servicing,complaint rate,6,7054,ready
+EXP-0143,OPP-12,Improve transaction activation for Relationship deepening,latency,7,7191,ready
+EXP-0144,OPP-01,Improve workflow completion for Consumer onboarding,accessibility defect rate,2,7328,blocked
+EXP-0145,OPP-02,Improve transaction activation for Small business setup,fraud review rate,3,7465,ready
+EXP-0146,OPP-03,Improve feature adoption for Advisor-assisted servicing,support contact rate,4,7602,ready
+EXP-0147,OPP-04,Improve customer effort for Relationship deepening,complaint rate,5,7739,ready
+EXP-0148,OPP-05,Improve roadmap throughput for Consumer onboarding,latency,6,7876,needs evidence
+EXP-0149,OPP-06,Improve workflow completion for Small business setup,accessibility defect rate,7,1213,ready
+EXP-0150,OPP-07,Improve transaction activation for Advisor-assisted servicing,fraud review rate,2,1350,ready
+EXP-0151,OPP-08,Improve feature adoption for Relationship deepening,support contact rate,3,1487,ready
+EXP-0152,OPP-09,Improve customer effort for Consumer onboarding,complaint rate,4,1624,needs evidence
+EXP-0153,OPP-10,Improve roadmap throughput for Small business setup,latency,5,1761,blocked
+EXP-0154,OPP-11,Improve workflow completion for Advisor-assisted servicing,accessibility defect rate,6,1898,ready
+EXP-0155,OPP-12,Improve transaction activation for Relationship deepening,fraud review rate,7,2035,ready
+EXP-0156,OPP-01,Improve workflow completion for Consumer onboarding,support contact rate,2,2172,needs evidence
+EXP-0157,OPP-02,Improve transaction activation for Small business setup,complaint rate,3,2309,ready
+EXP-0158,OPP-03,Improve feature adoption for Advisor-assisted servicing,latency,4,2446,ready
+EXP-0159,OPP-04,Improve customer effort for Relationship deepening,accessibility defect rate,5,2583,ready
+EXP-0160,OPP-05,Improve roadmap throughput for Consumer onboarding,fraud review rate,6,2720,needs evidence
+EXP-0161,OPP-06,Improve workflow completion for Small business setup,support contact rate,7,2857,ready
+EXP-0162,OPP-07,Improve transaction activation for Advisor-assisted servicing,complaint rate,2,2994,blocked
+EXP-0163,OPP-08,Improve feature adoption for Relationship deepening,latency,3,3131,ready
+EXP-0164,OPP-09,Improve customer effort for Consumer onboarding,accessibility defect rate,4,3268,needs evidence
+EXP-0165,OPP-10,Improve roadmap throughput for Small business setup,fraud review rate,5,3405,ready
+EXP-0166,OPP-11,Improve workflow completion for Advisor-assisted servicing,support contact rate,6,3542,ready
+EXP-0167,OPP-12,Improve transaction activation for Relationship deepening,complaint rate,7,3679,ready
+EXP-0168,OPP-01,Improve workflow completion for Consumer onboarding,latency,2,3816,needs evidence
+EXP-0169,OPP-02,Improve transaction activation for Small business setup,accessibility defect rate,3,3953,ready
+EXP-0170,OPP-03,Improve feature adoption for Advisor-assisted servicing,fraud review rate,4,4090,ready
+EXP-0171,OPP-04,Improve customer effort for Relationship deepening,support contact rate,5,4227,blocked
+EXP-0172,OPP-05,Improve roadmap throughput for Consumer onboarding,complaint rate,6,4364,needs evidence
+EXP-0173,OPP-06,Improve workflow completion for Small business setup,latency,7,4501,ready
+EXP-0174,OPP-07,Improve transaction activation for Advisor-assisted servicing,accessibility defect rate,2,4638,ready
+EXP-0175,OPP-08,Improve feature adoption for Relationship deepening,fraud review rate,3,4775,ready
+EXP-0176,OPP-09,Improve customer effort for Consumer onboarding,support contact rate,4,4912,needs evidence
+EXP-0177,OPP-10,Improve roadmap throughput for Small business setup,complaint rate,5,5049,ready
+EXP-0178,OPP-11,Improve workflow completion for Advisor-assisted servicing,latency,6,5186,ready
+EXP-0179,OPP-12,Improve transaction activation for Relationship deepening,accessibility defect rate,7,5323,ready
+EXP-0180,OPP-01,Improve workflow completion for Consumer onboarding,fraud review rate,2,5460,blocked
+EXP-0181,OPP-02,Improve transaction activation for Small business setup,support contact rate,3,5597,ready
+EXP-0182,OPP-03,Improve feature adoption for Advisor-assisted servicing,complaint rate,4,5734,ready
+EXP-0183,OPP-04,Improve customer effort for Relationship deepening,latency,5,5871,ready
+EXP-0184,OPP-05,Improve roadmap throughput for Consumer onboarding,accessibility defect rate,6,6008,needs evidence
+EXP-0185,OPP-06,Improve workflow completion for Small business setup,fraud review rate,7,6145,ready
+EXP-0186,OPP-07,Improve transaction activation for Advisor-assisted servicing,support contact rate,2,6282,ready
+EXP-0187,OPP-08,Improve feature adoption for Relationship deepening,complaint rate,3,6419,ready
+EXP-0188,OPP-09,Improve customer effort for Consumer onboarding,latency,4,6556,needs evidence
+EXP-0189,OPP-10,Improve roadmap throughput for Small business setup,accessibility defect rate,5,6693,blocked
+EXP-0190,OPP-11,Improve workflow completion for Advisor-assisted servicing,fraud review rate,6,6830,ready
+EXP-0191,OPP-12,Improve transaction activation for Relationship deepening,support contact rate,7,6967,ready
+EXP-0192,OPP-01,Improve workflow completion for Consumer onboarding,complaint rate,2,7104,needs evidence
+EXP-0193,OPP-02,Improve transaction activation for Small business setup,latency,3,7241,ready
+EXP-0194,OPP-03,Improve feature adoption for Advisor-assisted servicing,accessibility defect rate,4,7378,ready
+EXP-0195,OPP-04,Improve customer effort for Relationship deepening,fraud review rate,5,7515,ready
+EXP-0196,OPP-05,Improve roadmap throughput for Consumer onboarding,support contact rate,6,7652,needs evidence
+EXP-0197,OPP-06,Improve workflow completion for Small business setup,complaint rate,7,7789,ready
+EXP-0198,OPP-07,Improve transaction activation for Advisor-assisted servicing,latency,2,7926,blocked
+EXP-0199,OPP-08,Improve feature adoption for Relationship deepening,accessibility defect rate,3,1263,ready
+EXP-0200,OPP-09,Improve customer effort for Consumer onboarding,fraud review rate,4,1400,needs evidence
+EXP-0201,OPP-10,Improve roadmap throughput for Small business setup,support contact rate,5,1537,ready
+EXP-0202,OPP-11,Improve workflow completion for Advisor-assisted servicing,complaint rate,6,1674,ready
+EXP-0203,OPP-12,Improve transaction activation for Relationship deepening,latency,7,1811,ready
+EXP-0204,OPP-01,Improve workflow completion for Consumer onboarding,accessibility defect rate,2,1948,needs evidence
+EXP-0205,OPP-02,Improve transaction activation for Small business setup,fraud review rate,3,2085,ready
+EXP-0206,OPP-03,Improve feature adoption for Advisor-assisted servicing,support contact rate,4,2222,ready
+EXP-0207,OPP-04,Improve customer effort for Relationship deepening,complaint rate,5,2359,blocked
+EXP-0208,OPP-05,Improve roadmap throughput for Consumer onboarding,latency,6,2496,needs evidence
+EXP-0209,OPP-06,Improve workflow completion for Small business setup,accessibility defect rate,7,2633,ready
+EXP-0210,OPP-07,Improve transaction activation for Advisor-assisted servicing,fraud review rate,2,2770,ready
+EXP-0211,OPP-08,Improve feature adoption for Relationship deepening,support contact rate,3,2907,ready
+EXP-0212,OPP-09,Improve customer effort for Consumer onboarding,complaint rate,4,3044,needs evidence
+EXP-0213,OPP-10,Improve roadmap throughput for Small business setup,latency,5,3181,ready
+EXP-0214,OPP-11,Improve workflow completion for Advisor-assisted servicing,accessibility defect rate,6,3318,ready
+EXP-0215,OPP-12,Improve transaction activation for Relationship deepening,fraud review rate,7,3455,ready
+EXP-0216,OPP-01,Improve workflow completion for Consumer onboarding,support contact rate,2,3592,blocked
+EXP-0217,OPP-02,Improve transaction activation for Small business setup,complaint rate,3,3729,ready
+EXP-0218,OPP-03,Improve feature adoption for Advisor-assisted servicing,latency,4,3866,ready
+EXP-0219,OPP-04,Improve customer effort for Relationship deepening,accessibility defect rate,5,4003,ready
+EXP-0220,OPP-05,Improve roadmap throughput for Consumer onboarding,fraud review rate,6,4140,needs evidence

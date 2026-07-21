@@ -1,0 +1,461 @@
+requirement_id,category,stakeholder,source,priority,acceptance_criteria_count,journey_step,trace_status,customer_effort_score,control_risk_score
+REQ-0001,Funding and transfers,Risk,journey workshop,could,3,link funding source,traced,80,66
+REQ-0002,Alerts and servicing,Compliance,support theme,must,4,select product goal,traced,36,22
+REQ-0003,Controls and audit,Operations,control review,could,5,schedule transfer,traced,73,59
+REQ-0004,Experience analytics,Support,analytics review,must,6,configure alerts,traced,29,96
+REQ-0005,Identity and eligibility,Customer,interview,could,2,confirm relationship,traced,66,52
+REQ-0006,Funding and transfers,Product,journey workshop,must,3,discover product fit,traced,22,89
+REQ-0007,Alerts and servicing,Design,support theme,could,4,verify identity,traced,59,45
+REQ-0008,Controls and audit,Engineering,control review,should,5,link funding source,traced,96,82
+REQ-0009,Experience analytics,Risk,analytics review,could,6,select product goal,traced,52,38
+REQ-0010,Identity and eligibility,Compliance,interview,should,2,schedule transfer,traced,89,75
+REQ-0011,Funding and transfers,Operations,journey workshop,must,3,configure alerts,partial,45,31
+REQ-0012,Alerts and servicing,Support,support theme,could,4,confirm relationship,traced,82,68
+REQ-0013,Controls and audit,Customer,control review,must,5,discover product fit,traced,38,24
+REQ-0014,Experience analytics,Product,analytics review,could,6,verify identity,traced,75,61
+REQ-0015,Identity and eligibility,Design,interview,must,2,link funding source,traced,31,98
+REQ-0016,Funding and transfers,Engineering,journey workshop,could,3,select product goal,traced,68,54
+REQ-0017,Alerts and servicing,Risk,support theme,must,4,schedule transfer,open,24,91
+REQ-0018,Controls and audit,Compliance,control review,could,5,configure alerts,traced,61,47
+REQ-0019,Experience analytics,Operations,analytics review,should,6,confirm relationship,traced,98,84
+REQ-0020,Identity and eligibility,Support,interview,could,2,discover product fit,traced,54,40
+REQ-0021,Funding and transfers,Customer,journey workshop,should,3,verify identity,traced,91,77
+REQ-0022,Alerts and servicing,Product,support theme,must,4,link funding source,partial,47,33
+REQ-0023,Controls and audit,Design,control review,should,5,select product goal,traced,84,70
+REQ-0024,Experience analytics,Engineering,analytics review,must,6,schedule transfer,traced,40,26
+REQ-0025,Identity and eligibility,Risk,interview,could,2,configure alerts,traced,77,63
+REQ-0026,Funding and transfers,Compliance,journey workshop,must,3,confirm relationship,traced,33,100
+REQ-0027,Alerts and servicing,Operations,support theme,could,4,discover product fit,traced,70,56
+REQ-0028,Controls and audit,Support,control review,must,5,verify identity,traced,26,93
+REQ-0029,Experience analytics,Customer,analytics review,could,6,link funding source,traced,63,49
+REQ-0030,Identity and eligibility,Product,interview,should,2,select product goal,traced,100,86
+REQ-0031,Funding and transfers,Design,journey workshop,could,3,schedule transfer,traced,56,42
+REQ-0032,Alerts and servicing,Engineering,support theme,should,4,configure alerts,traced,93,79
+REQ-0033,Controls and audit,Risk,control review,could,5,confirm relationship,partial,49,35
+REQ-0034,Experience analytics,Compliance,analytics review,should,6,discover product fit,open,86,72
+REQ-0035,Identity and eligibility,Operations,interview,must,2,verify identity,traced,42,28
+REQ-0036,Funding and transfers,Support,journey workshop,could,3,link funding source,traced,79,65
+REQ-0037,Alerts and servicing,Customer,support theme,must,4,select product goal,traced,35,21
+REQ-0038,Controls and audit,Product,control review,could,5,schedule transfer,traced,72,58
+REQ-0039,Experience analytics,Design,analytics review,must,6,configure alerts,traced,28,95
+REQ-0040,Identity and eligibility,Engineering,interview,could,2,confirm relationship,traced,65,51
+REQ-0041,Funding and transfers,Risk,journey workshop,should,3,discover product fit,traced,21,88
+REQ-0042,Alerts and servicing,Compliance,support theme,could,4,verify identity,traced,58,44
+REQ-0043,Controls and audit,Operations,control review,should,5,link funding source,traced,95,81
+REQ-0044,Experience analytics,Support,analytics review,could,6,select product goal,partial,51,37
+REQ-0045,Identity and eligibility,Customer,interview,should,2,schedule transfer,traced,88,74
+REQ-0046,Funding and transfers,Product,journey workshop,must,3,configure alerts,traced,44,30
+REQ-0047,Alerts and servicing,Design,support theme,could,4,confirm relationship,traced,81,67
+REQ-0048,Controls and audit,Engineering,control review,must,5,discover product fit,traced,37,23
+REQ-0049,Experience analytics,Risk,analytics review,could,6,verify identity,traced,74,60
+REQ-0050,Identity and eligibility,Compliance,interview,must,2,link funding source,traced,30,97
+REQ-0051,Funding and transfers,Operations,journey workshop,could,3,select product goal,open,67,53
+REQ-0052,Alerts and servicing,Support,support theme,must,4,schedule transfer,traced,23,90
+REQ-0053,Controls and audit,Customer,control review,could,5,configure alerts,traced,60,46
+REQ-0054,Experience analytics,Product,analytics review,should,6,confirm relationship,traced,97,83
+REQ-0055,Identity and eligibility,Design,interview,could,2,discover product fit,partial,53,39
+REQ-0056,Funding and transfers,Engineering,journey workshop,should,3,verify identity,traced,90,76
+REQ-0057,Alerts and servicing,Risk,support theme,must,4,link funding source,traced,46,32
+REQ-0058,Controls and audit,Compliance,control review,should,5,select product goal,traced,83,69
+REQ-0059,Experience analytics,Operations,analytics review,must,6,schedule transfer,traced,39,25
+REQ-0060,Identity and eligibility,Support,interview,could,2,configure alerts,traced,76,62
+REQ-0061,Funding and transfers,Customer,journey workshop,must,3,confirm relationship,traced,32,99
+REQ-0062,Alerts and servicing,Product,support theme,could,4,discover product fit,traced,69,55
+REQ-0063,Controls and audit,Design,control review,must,5,verify identity,traced,25,92
+REQ-0064,Experience analytics,Engineering,analytics review,could,6,link funding source,traced,62,48
+REQ-0065,Identity and eligibility,Risk,interview,should,2,select product goal,traced,99,85
+REQ-0066,Funding and transfers,Compliance,journey workshop,could,3,schedule transfer,partial,55,41
+REQ-0067,Alerts and servicing,Operations,support theme,should,4,configure alerts,traced,92,78
+REQ-0068,Controls and audit,Support,control review,could,5,confirm relationship,open,48,34
+REQ-0069,Experience analytics,Customer,analytics review,should,6,discover product fit,traced,85,71
+REQ-0070,Identity and eligibility,Product,interview,must,2,verify identity,traced,41,27
+REQ-0071,Funding and transfers,Design,journey workshop,could,3,link funding source,traced,78,64
+REQ-0072,Alerts and servicing,Engineering,support theme,must,4,select product goal,traced,34,20
+REQ-0073,Controls and audit,Risk,control review,could,5,schedule transfer,traced,71,57
+REQ-0074,Experience analytics,Compliance,analytics review,must,6,configure alerts,traced,27,94
+REQ-0075,Identity and eligibility,Operations,interview,could,2,confirm relationship,traced,64,50
+REQ-0076,Funding and transfers,Support,journey workshop,should,3,discover product fit,traced,20,87
+REQ-0077,Alerts and servicing,Customer,support theme,could,4,verify identity,partial,57,43
+REQ-0078,Controls and audit,Product,control review,should,5,link funding source,traced,94,80
+REQ-0079,Experience analytics,Design,analytics review,could,6,select product goal,traced,50,36
+REQ-0080,Identity and eligibility,Engineering,interview,should,2,schedule transfer,traced,87,73
+REQ-0081,Funding and transfers,Risk,journey workshop,must,3,configure alerts,traced,43,29
+REQ-0082,Alerts and servicing,Compliance,support theme,could,4,confirm relationship,traced,80,66
+REQ-0083,Controls and audit,Operations,control review,must,5,discover product fit,traced,36,22
+REQ-0084,Experience analytics,Support,analytics review,could,6,verify identity,traced,73,59
+REQ-0085,Identity and eligibility,Customer,interview,must,2,link funding source,open,29,96
+REQ-0086,Funding and transfers,Product,journey workshop,could,3,select product goal,traced,66,52
+REQ-0087,Alerts and servicing,Design,support theme,must,4,schedule transfer,traced,22,89
+REQ-0088,Controls and audit,Engineering,control review,could,5,configure alerts,partial,59,45
+REQ-0089,Experience analytics,Risk,analytics review,should,6,confirm relationship,traced,96,82
+REQ-0090,Identity and eligibility,Compliance,interview,could,2,discover product fit,traced,52,38
+REQ-0091,Funding and transfers,Operations,journey workshop,should,3,verify identity,traced,89,75
+REQ-0092,Alerts and servicing,Support,support theme,must,4,link funding source,traced,45,31
+REQ-0093,Controls and audit,Customer,control review,could,5,select product goal,traced,82,68
+REQ-0094,Experience analytics,Product,analytics review,must,6,schedule transfer,traced,38,24
+REQ-0095,Identity and eligibility,Design,interview,could,2,configure alerts,traced,75,61
+REQ-0096,Funding and transfers,Engineering,journey workshop,must,3,confirm relationship,traced,31,98
+REQ-0097,Alerts and servicing,Risk,support theme,could,4,discover product fit,traced,68,54
+REQ-0098,Controls and audit,Compliance,control review,must,5,verify identity,traced,24,91
+REQ-0099,Experience analytics,Operations,analytics review,could,6,link funding source,partial,61,47
+REQ-0100,Identity and eligibility,Support,interview,should,2,select product goal,traced,98,84
+REQ-0101,Funding and transfers,Customer,journey workshop,could,3,schedule transfer,traced,54,40
+REQ-0102,Alerts and servicing,Product,support theme,should,4,configure alerts,open,91,77
+REQ-0103,Controls and audit,Design,control review,must,5,confirm relationship,traced,47,33
+REQ-0104,Experience analytics,Engineering,analytics review,should,6,discover product fit,traced,84,70
+REQ-0105,Identity and eligibility,Risk,interview,must,2,verify identity,traced,40,26
+REQ-0106,Funding and transfers,Compliance,journey workshop,could,3,link funding source,traced,77,63
+REQ-0107,Alerts and servicing,Operations,support theme,must,4,select product goal,traced,33,100
+REQ-0108,Controls and audit,Support,control review,could,5,schedule transfer,traced,70,56
+REQ-0109,Experience analytics,Customer,analytics review,must,6,configure alerts,traced,26,93
+REQ-0110,Identity and eligibility,Product,interview,could,2,confirm relationship,partial,63,49
+REQ-0111,Funding and transfers,Design,journey workshop,should,3,discover product fit,traced,100,86
+REQ-0112,Alerts and servicing,Engineering,support theme,could,4,verify identity,traced,56,42
+REQ-0113,Controls and audit,Risk,control review,should,5,link funding source,traced,93,79
+REQ-0114,Experience analytics,Compliance,analytics review,could,6,select product goal,traced,49,35
+REQ-0115,Identity and eligibility,Operations,interview,should,2,schedule transfer,traced,86,72
+REQ-0116,Funding and transfers,Support,journey workshop,must,3,configure alerts,traced,42,28
+REQ-0117,Alerts and servicing,Customer,support theme,could,4,confirm relationship,traced,79,65
+REQ-0118,Controls and audit,Product,control review,must,5,discover product fit,traced,35,21
+REQ-0119,Experience analytics,Design,analytics review,could,6,verify identity,open,72,58
+REQ-0120,Identity and eligibility,Engineering,interview,must,2,link funding source,traced,28,95
+REQ-0121,Funding and transfers,Risk,journey workshop,could,3,select product goal,partial,65,51
+REQ-0122,Alerts and servicing,Compliance,support theme,should,4,schedule transfer,traced,21,88
+REQ-0123,Controls and audit,Operations,control review,could,5,configure alerts,traced,58,44
+REQ-0124,Experience analytics,Support,analytics review,should,6,confirm relationship,traced,95,81
+REQ-0125,Identity and eligibility,Customer,interview,could,2,discover product fit,traced,51,37
+REQ-0126,Funding and transfers,Product,journey workshop,should,3,verify identity,traced,88,74
+REQ-0127,Alerts and servicing,Design,support theme,must,4,link funding source,traced,44,30
+REQ-0128,Controls and audit,Engineering,control review,could,5,select product goal,traced,81,67
+REQ-0129,Experience analytics,Risk,analytics review,must,6,schedule transfer,traced,37,23
+REQ-0130,Identity and eligibility,Compliance,interview,could,2,configure alerts,traced,74,60
+REQ-0131,Funding and transfers,Operations,journey workshop,must,3,confirm relationship,traced,30,97
+REQ-0132,Alerts and servicing,Support,support theme,could,4,discover product fit,partial,67,53
+REQ-0133,Controls and audit,Customer,control review,must,5,verify identity,traced,23,90
+REQ-0134,Experience analytics,Product,analytics review,could,6,link funding source,traced,60,46
+REQ-0135,Identity and eligibility,Design,interview,should,2,select product goal,traced,97,83
+REQ-0136,Funding and transfers,Engineering,journey workshop,could,3,schedule transfer,open,53,39
+REQ-0137,Alerts and servicing,Risk,support theme,should,4,configure alerts,traced,90,76
+REQ-0138,Controls and audit,Compliance,control review,must,5,confirm relationship,traced,46,32
+REQ-0139,Experience analytics,Operations,analytics review,should,6,discover product fit,traced,83,69
+REQ-0140,Identity and eligibility,Support,interview,must,2,verify identity,traced,39,25
+REQ-0141,Funding and transfers,Customer,journey workshop,could,3,link funding source,traced,76,62
+REQ-0142,Alerts and servicing,Product,support theme,must,4,select product goal,traced,32,99
+REQ-0143,Controls and audit,Design,control review,could,5,schedule transfer,partial,69,55
+REQ-0144,Experience analytics,Engineering,analytics review,must,6,configure alerts,traced,25,92
+REQ-0145,Identity and eligibility,Risk,interview,could,2,confirm relationship,traced,62,48
+REQ-0146,Funding and transfers,Compliance,journey workshop,should,3,discover product fit,traced,99,85
+REQ-0147,Alerts and servicing,Operations,support theme,could,4,verify identity,traced,55,41
+REQ-0148,Controls and audit,Support,control review,should,5,link funding source,traced,92,78
+REQ-0149,Experience analytics,Customer,analytics review,could,6,select product goal,traced,48,34
+REQ-0150,Identity and eligibility,Product,interview,should,2,schedule transfer,traced,85,71
+REQ-0151,Funding and transfers,Design,journey workshop,must,3,configure alerts,traced,41,27
+REQ-0152,Alerts and servicing,Engineering,support theme,could,4,confirm relationship,traced,78,64
+REQ-0153,Controls and audit,Risk,control review,must,5,discover product fit,open,34,20
+REQ-0154,Experience analytics,Compliance,analytics review,could,6,verify identity,partial,71,57
+REQ-0155,Identity and eligibility,Operations,interview,must,2,link funding source,traced,27,94
+REQ-0156,Funding and transfers,Support,journey workshop,could,3,select product goal,traced,64,50
+REQ-0157,Alerts and servicing,Customer,support theme,should,4,schedule transfer,traced,20,87
+REQ-0158,Controls and audit,Product,control review,could,5,configure alerts,traced,57,43
+REQ-0159,Experience analytics,Design,analytics review,should,6,confirm relationship,traced,94,80
+REQ-0160,Identity and eligibility,Engineering,interview,could,2,discover product fit,traced,50,36
+REQ-0161,Funding and transfers,Risk,journey workshop,should,3,verify identity,traced,87,73
+REQ-0162,Alerts and servicing,Compliance,support theme,must,4,link funding source,traced,43,29
+REQ-0163,Controls and audit,Operations,control review,could,5,select product goal,traced,80,66
+REQ-0164,Experience analytics,Support,analytics review,must,6,schedule transfer,traced,36,22
+REQ-0165,Identity and eligibility,Customer,interview,could,2,configure alerts,partial,73,59
+REQ-0166,Funding and transfers,Product,journey workshop,must,3,confirm relationship,traced,29,96
+REQ-0167,Alerts and servicing,Design,support theme,could,4,discover product fit,traced,66,52
+REQ-0168,Controls and audit,Engineering,control review,must,5,verify identity,traced,22,89
+REQ-0169,Experience analytics,Risk,analytics review,could,6,link funding source,traced,59,45
+REQ-0170,Identity and eligibility,Compliance,interview,should,2,select product goal,open,96,82
+REQ-0171,Funding and transfers,Operations,journey workshop,could,3,schedule transfer,traced,52,38
+REQ-0172,Alerts and servicing,Support,support theme,should,4,configure alerts,traced,89,75
+REQ-0173,Controls and audit,Customer,control review,must,5,confirm relationship,traced,45,31
+REQ-0174,Experience analytics,Product,analytics review,could,6,discover product fit,traced,82,68
+REQ-0175,Identity and eligibility,Design,interview,must,2,verify identity,traced,38,24
+REQ-0176,Funding and transfers,Engineering,journey workshop,could,3,link funding source,partial,75,61
+REQ-0177,Alerts and servicing,Risk,support theme,must,4,select product goal,traced,31,98
+REQ-0178,Controls and audit,Compliance,control review,could,5,schedule transfer,traced,68,54
+REQ-0179,Experience analytics,Operations,analytics review,must,6,configure alerts,traced,24,91
+REQ-0180,Identity and eligibility,Support,interview,could,2,confirm relationship,traced,61,47
+REQ-0181,Funding and transfers,Customer,journey workshop,should,3,discover product fit,traced,98,84
+REQ-0182,Alerts and servicing,Product,support theme,could,4,verify identity,traced,54,40
+REQ-0183,Controls and audit,Design,control review,should,5,link funding source,traced,91,77
+REQ-0184,Experience analytics,Engineering,analytics review,must,6,select product goal,traced,47,33
+REQ-0185,Identity and eligibility,Risk,interview,should,2,schedule transfer,traced,84,70
+REQ-0186,Funding and transfers,Compliance,journey workshop,must,3,configure alerts,traced,40,26
+REQ-0187,Alerts and servicing,Operations,support theme,could,4,confirm relationship,open,77,63
+REQ-0188,Controls and audit,Support,control review,must,5,discover product fit,traced,33,100
+REQ-0189,Experience analytics,Customer,analytics review,could,6,verify identity,traced,70,56
+REQ-0190,Identity and eligibility,Product,interview,must,2,link funding source,traced,26,93
+REQ-0191,Funding and transfers,Design,journey workshop,could,3,select product goal,traced,63,49
+REQ-0192,Alerts and servicing,Engineering,support theme,should,4,schedule transfer,traced,100,86
+REQ-0193,Controls and audit,Risk,control review,could,5,configure alerts,traced,56,42
+REQ-0194,Experience analytics,Compliance,analytics review,should,6,confirm relationship,traced,93,79
+REQ-0195,Identity and eligibility,Operations,interview,could,2,discover product fit,traced,49,35
+REQ-0196,Funding and transfers,Support,journey workshop,should,3,verify identity,traced,86,72
+REQ-0197,Alerts and servicing,Customer,support theme,must,4,link funding source,traced,42,28
+REQ-0198,Controls and audit,Product,control review,could,5,select product goal,partial,79,65
+REQ-0199,Experience analytics,Design,analytics review,must,6,schedule transfer,traced,35,21
+REQ-0200,Identity and eligibility,Engineering,interview,could,2,configure alerts,traced,72,58
+REQ-0201,Funding and transfers,Risk,journey workshop,must,3,confirm relationship,traced,28,95
+REQ-0202,Alerts and servicing,Compliance,support theme,could,4,discover product fit,traced,65,51
+REQ-0203,Controls and audit,Operations,control review,should,5,verify identity,traced,21,88
+REQ-0204,Experience analytics,Support,analytics review,could,6,link funding source,open,58,44
+REQ-0205,Identity and eligibility,Customer,interview,should,2,select product goal,traced,95,81
+REQ-0206,Funding and transfers,Product,journey workshop,could,3,schedule transfer,traced,51,37
+REQ-0207,Alerts and servicing,Design,support theme,should,4,configure alerts,traced,88,74
+REQ-0208,Controls and audit,Engineering,control review,must,5,confirm relationship,traced,44,30
+REQ-0209,Experience analytics,Risk,analytics review,could,6,discover product fit,partial,81,67
+REQ-0210,Identity and eligibility,Compliance,interview,must,2,verify identity,traced,37,23
+REQ-0211,Funding and transfers,Operations,journey workshop,could,3,link funding source,traced,74,60
+REQ-0212,Alerts and servicing,Support,support theme,must,4,select product goal,traced,30,97
+REQ-0213,Controls and audit,Customer,control review,could,5,schedule transfer,traced,67,53
+REQ-0214,Experience analytics,Product,analytics review,must,6,configure alerts,traced,23,90
+REQ-0215,Identity and eligibility,Design,interview,could,2,confirm relationship,traced,60,46
+REQ-0216,Funding and transfers,Engineering,journey workshop,should,3,discover product fit,traced,97,83
+REQ-0217,Alerts and servicing,Risk,support theme,could,4,verify identity,traced,53,39
+REQ-0218,Controls and audit,Compliance,control review,should,5,link funding source,traced,90,76
+REQ-0219,Experience analytics,Operations,analytics review,must,6,select product goal,traced,46,32
+REQ-0220,Identity and eligibility,Support,interview,should,2,schedule transfer,partial,83,69
+REQ-0221,Funding and transfers,Customer,journey workshop,must,3,configure alerts,open,39,25
+REQ-0222,Alerts and servicing,Product,support theme,could,4,confirm relationship,traced,76,62
+REQ-0223,Controls and audit,Design,control review,must,5,discover product fit,traced,32,99
+REQ-0224,Experience analytics,Engineering,analytics review,could,6,verify identity,traced,69,55
+REQ-0225,Identity and eligibility,Risk,interview,must,2,link funding source,traced,25,92
+REQ-0226,Funding and transfers,Compliance,journey workshop,could,3,select product goal,traced,62,48
+REQ-0227,Alerts and servicing,Operations,support theme,should,4,schedule transfer,traced,99,85
+REQ-0228,Controls and audit,Support,control review,could,5,configure alerts,traced,55,41
+REQ-0229,Experience analytics,Customer,analytics review,should,6,confirm relationship,traced,92,78
+REQ-0230,Identity and eligibility,Product,interview,could,2,discover product fit,traced,48,34
+REQ-0231,Funding and transfers,Design,journey workshop,should,3,verify identity,partial,85,71
+REQ-0232,Alerts and servicing,Engineering,support theme,must,4,link funding source,traced,41,27
+REQ-0233,Controls and audit,Risk,control review,could,5,select product goal,traced,78,64
+REQ-0234,Experience analytics,Compliance,analytics review,must,6,schedule transfer,traced,34,20
+REQ-0235,Identity and eligibility,Operations,interview,could,2,configure alerts,traced,71,57
+REQ-0236,Funding and transfers,Support,journey workshop,must,3,confirm relationship,traced,27,94
+REQ-0237,Alerts and servicing,Customer,support theme,could,4,discover product fit,traced,64,50
+REQ-0238,Controls and audit,Product,control review,should,5,verify identity,open,20,87
+REQ-0239,Experience analytics,Design,analytics review,could,6,link funding source,traced,57,43
+REQ-0240,Identity and eligibility,Engineering,interview,should,2,select product goal,traced,94,80
+REQ-0241,Funding and transfers,Risk,journey workshop,could,3,schedule transfer,traced,50,36
+REQ-0242,Alerts and servicing,Compliance,support theme,should,4,configure alerts,partial,87,73
+REQ-0243,Controls and audit,Operations,control review,must,5,confirm relationship,traced,43,29
+REQ-0244,Experience analytics,Support,analytics review,could,6,discover product fit,traced,80,66
+REQ-0245,Identity and eligibility,Customer,interview,must,2,verify identity,traced,36,22
+REQ-0246,Funding and transfers,Product,journey workshop,could,3,link funding source,traced,73,59
+REQ-0247,Alerts and servicing,Design,support theme,must,4,select product goal,traced,29,96
+REQ-0248,Controls and audit,Engineering,control review,could,5,schedule transfer,traced,66,52
+REQ-0249,Experience analytics,Risk,analytics review,must,6,configure alerts,traced,22,89
+REQ-0250,Identity and eligibility,Compliance,interview,could,2,confirm relationship,traced,59,45
+REQ-0251,Funding and transfers,Operations,journey workshop,should,3,discover product fit,traced,96,82
+REQ-0252,Alerts and servicing,Support,support theme,could,4,verify identity,traced,52,38
+REQ-0253,Controls and audit,Customer,control review,should,5,link funding source,partial,89,75
+REQ-0254,Experience analytics,Product,analytics review,must,6,select product goal,traced,45,31
+REQ-0255,Identity and eligibility,Design,interview,could,2,schedule transfer,open,82,68
+REQ-0256,Funding and transfers,Engineering,journey workshop,must,3,configure alerts,traced,38,24
+REQ-0257,Alerts and servicing,Risk,support theme,could,4,confirm relationship,traced,75,61
+REQ-0258,Controls and audit,Compliance,control review,must,5,discover product fit,traced,31,98
+REQ-0259,Experience analytics,Operations,analytics review,could,6,verify identity,traced,68,54
+REQ-0260,Identity and eligibility,Support,interview,must,2,link funding source,traced,24,91
+REQ-0261,Funding and transfers,Customer,journey workshop,could,3,select product goal,traced,61,47
+REQ-0262,Alerts and servicing,Product,support theme,should,4,schedule transfer,traced,98,84
+REQ-0263,Controls and audit,Design,control review,could,5,configure alerts,traced,54,40
+REQ-0264,Experience analytics,Engineering,analytics review,should,6,confirm relationship,partial,91,77
+REQ-0265,Identity and eligibility,Risk,interview,must,2,discover product fit,traced,47,33
+REQ-0266,Funding and transfers,Compliance,journey workshop,should,3,verify identity,traced,84,70
+REQ-0267,Alerts and servicing,Operations,support theme,must,4,link funding source,traced,40,26
+REQ-0268,Controls and audit,Support,control review,could,5,select product goal,traced,77,63
+REQ-0269,Experience analytics,Customer,analytics review,must,6,schedule transfer,traced,33,100
+REQ-0270,Identity and eligibility,Product,interview,could,2,configure alerts,traced,70,56
+REQ-0271,Funding and transfers,Design,journey workshop,must,3,confirm relationship,traced,26,93
+REQ-0272,Alerts and servicing,Engineering,support theme,could,4,discover product fit,open,63,49
+REQ-0273,Controls and audit,Risk,control review,should,5,verify identity,traced,100,86
+REQ-0274,Experience analytics,Compliance,analytics review,could,6,link funding source,traced,56,42
+REQ-0275,Identity and eligibility,Operations,interview,should,2,select product goal,partial,93,79
+REQ-0276,Funding and transfers,Support,journey workshop,could,3,schedule transfer,traced,49,35
+REQ-0277,Alerts and servicing,Customer,support theme,should,4,configure alerts,traced,86,72
+REQ-0278,Controls and audit,Product,control review,must,5,confirm relationship,traced,42,28
+REQ-0279,Experience analytics,Design,analytics review,could,6,discover product fit,traced,79,65
+REQ-0280,Identity and eligibility,Engineering,interview,must,2,verify identity,traced,35,21
+REQ-0281,Funding and transfers,Risk,journey workshop,could,3,link funding source,traced,72,58
+REQ-0282,Alerts and servicing,Compliance,support theme,must,4,select product goal,traced,28,95
+REQ-0283,Controls and audit,Operations,control review,could,5,schedule transfer,traced,65,51
+REQ-0284,Experience analytics,Support,analytics review,should,6,configure alerts,traced,21,88
+REQ-0285,Identity and eligibility,Customer,interview,could,2,confirm relationship,traced,58,44
+REQ-0286,Funding and transfers,Product,journey workshop,should,3,discover product fit,partial,95,81
+REQ-0287,Alerts and servicing,Design,support theme,could,4,verify identity,traced,51,37
+REQ-0288,Controls and audit,Engineering,control review,should,5,link funding source,traced,88,74
+REQ-0289,Experience analytics,Risk,analytics review,must,6,select product goal,open,44,30
+REQ-0290,Identity and eligibility,Compliance,interview,could,2,schedule transfer,traced,81,67
+REQ-0291,Funding and transfers,Operations,journey workshop,must,3,configure alerts,traced,37,23
+REQ-0292,Alerts and servicing,Support,support theme,could,4,confirm relationship,traced,74,60
+REQ-0293,Controls and audit,Customer,control review,must,5,discover product fit,traced,30,97
+REQ-0294,Experience analytics,Product,analytics review,could,6,verify identity,traced,67,53
+REQ-0295,Identity and eligibility,Design,interview,must,2,link funding source,traced,23,90
+REQ-0296,Funding and transfers,Engineering,journey workshop,could,3,select product goal,traced,60,46
+REQ-0297,Alerts and servicing,Risk,support theme,should,4,schedule transfer,partial,97,83
+REQ-0298,Controls and audit,Compliance,control review,could,5,configure alerts,traced,53,39
+REQ-0299,Experience analytics,Operations,analytics review,should,6,confirm relationship,traced,90,76
+REQ-0300,Identity and eligibility,Support,interview,must,2,discover product fit,traced,46,32
+REQ-0301,Funding and transfers,Customer,journey workshop,should,3,verify identity,traced,83,69
+REQ-0302,Alerts and servicing,Product,support theme,must,4,link funding source,traced,39,25
+REQ-0303,Controls and audit,Design,control review,could,5,select product goal,traced,76,62
+REQ-0304,Experience analytics,Engineering,analytics review,must,6,schedule transfer,traced,32,99
+REQ-0305,Identity and eligibility,Risk,interview,could,2,configure alerts,traced,69,55
+REQ-0306,Funding and transfers,Compliance,journey workshop,must,3,confirm relationship,open,25,92
+REQ-0307,Alerts and servicing,Operations,support theme,could,4,discover product fit,traced,62,48
+REQ-0308,Controls and audit,Support,control review,should,5,verify identity,partial,99,85
+REQ-0309,Experience analytics,Customer,analytics review,could,6,link funding source,traced,55,41
+REQ-0310,Identity and eligibility,Product,interview,should,2,select product goal,traced,92,78
+REQ-0311,Funding and transfers,Design,journey workshop,could,3,schedule transfer,traced,48,34
+REQ-0312,Alerts and servicing,Engineering,support theme,should,4,configure alerts,traced,85,71
+REQ-0313,Controls and audit,Risk,control review,must,5,confirm relationship,traced,41,27
+REQ-0314,Experience analytics,Compliance,analytics review,could,6,discover product fit,traced,78,64
+REQ-0315,Identity and eligibility,Operations,interview,must,2,verify identity,traced,34,20
+REQ-0316,Funding and transfers,Support,journey workshop,could,3,link funding source,traced,71,57
+REQ-0317,Alerts and servicing,Customer,support theme,must,4,select product goal,traced,27,94
+REQ-0318,Controls and audit,Product,control review,could,5,schedule transfer,traced,64,50
+REQ-0319,Experience analytics,Design,analytics review,should,6,configure alerts,partial,20,87
+REQ-0320,Identity and eligibility,Engineering,interview,could,2,confirm relationship,traced,57,43
+REQ-0321,Funding and transfers,Risk,journey workshop,should,3,discover product fit,traced,94,80
+REQ-0322,Alerts and servicing,Compliance,support theme,could,4,verify identity,traced,50,36
+REQ-0323,Controls and audit,Operations,control review,should,5,link funding source,open,87,73
+REQ-0324,Experience analytics,Support,analytics review,must,6,select product goal,traced,43,29
+REQ-0325,Identity and eligibility,Customer,interview,could,2,schedule transfer,traced,80,66
+REQ-0326,Funding and transfers,Product,journey workshop,must,3,configure alerts,traced,36,22
+REQ-0327,Alerts and servicing,Design,support theme,could,4,confirm relationship,traced,73,59
+REQ-0328,Controls and audit,Engineering,control review,must,5,discover product fit,traced,29,96
+REQ-0329,Experience analytics,Risk,analytics review,could,6,verify identity,traced,66,52
+REQ-0330,Identity and eligibility,Compliance,interview,must,2,link funding source,partial,22,89
+REQ-0331,Funding and transfers,Operations,journey workshop,could,3,select product goal,traced,59,45
+REQ-0332,Alerts and servicing,Support,support theme,should,4,schedule transfer,traced,96,82
+REQ-0333,Controls and audit,Customer,control review,could,5,configure alerts,traced,52,38
+REQ-0334,Experience analytics,Product,analytics review,should,6,confirm relationship,traced,89,75
+REQ-0335,Identity and eligibility,Design,interview,must,2,discover product fit,traced,45,31
+REQ-0336,Funding and transfers,Engineering,journey workshop,could,3,verify identity,traced,82,68
+REQ-0337,Alerts and servicing,Risk,support theme,must,4,link funding source,traced,38,24
+REQ-0338,Controls and audit,Compliance,control review,could,5,select product goal,traced,75,61
+REQ-0339,Experience analytics,Operations,analytics review,must,6,schedule transfer,traced,31,98
+REQ-0340,Identity and eligibility,Support,interview,could,2,configure alerts,open,68,54
+REQ-0341,Funding and transfers,Customer,journey workshop,must,3,confirm relationship,partial,24,91
+REQ-0342,Alerts and servicing,Product,support theme,could,4,discover product fit,traced,61,47
+REQ-0343,Controls and audit,Design,control review,should,5,verify identity,traced,98,84
+REQ-0344,Experience analytics,Engineering,analytics review,could,6,link funding source,traced,54,40
+REQ-0345,Identity and eligibility,Risk,interview,should,2,select product goal,traced,91,77
+REQ-0346,Funding and transfers,Compliance,journey workshop,must,3,schedule transfer,traced,47,33
+REQ-0347,Alerts and servicing,Operations,support theme,should,4,configure alerts,traced,84,70
+REQ-0348,Controls and audit,Support,control review,must,5,confirm relationship,traced,40,26
+REQ-0349,Experience analytics,Customer,analytics review,could,6,discover product fit,traced,77,63
+REQ-0350,Identity and eligibility,Product,interview,must,2,verify identity,traced,33,100
+REQ-0351,Funding and transfers,Design,journey workshop,could,3,link funding source,traced,70,56
+REQ-0352,Alerts and servicing,Engineering,support theme,must,4,select product goal,partial,26,93
+REQ-0353,Controls and audit,Risk,control review,could,5,schedule transfer,traced,63,49
+REQ-0354,Experience analytics,Compliance,analytics review,should,6,configure alerts,traced,100,86
+REQ-0355,Identity and eligibility,Operations,interview,could,2,confirm relationship,traced,56,42
+REQ-0356,Funding and transfers,Support,journey workshop,should,3,discover product fit,traced,93,79
+REQ-0357,Alerts and servicing,Customer,support theme,could,4,verify identity,open,49,35
+REQ-0358,Controls and audit,Product,control review,should,5,link funding source,traced,86,72
+REQ-0359,Experience analytics,Design,analytics review,must,6,select product goal,traced,42,28
+REQ-0360,Identity and eligibility,Engineering,interview,could,2,schedule transfer,traced,79,65
+REQ-0361,Funding and transfers,Risk,journey workshop,must,3,configure alerts,traced,35,21
+REQ-0362,Alerts and servicing,Compliance,support theme,could,4,confirm relationship,traced,72,58
+REQ-0363,Controls and audit,Operations,control review,must,5,discover product fit,partial,28,95
+REQ-0364,Experience analytics,Support,analytics review,could,6,verify identity,traced,65,51
+REQ-0365,Identity and eligibility,Customer,interview,should,2,link funding source,traced,21,88
+REQ-0366,Funding and transfers,Product,journey workshop,could,3,select product goal,traced,58,44
+REQ-0367,Alerts and servicing,Design,support theme,should,4,schedule transfer,traced,95,81
+REQ-0368,Controls and audit,Engineering,control review,could,5,configure alerts,traced,51,37
+REQ-0369,Experience analytics,Risk,analytics review,should,6,confirm relationship,traced,88,74
+REQ-0370,Identity and eligibility,Compliance,interview,must,2,discover product fit,traced,44,30
+REQ-0371,Funding and transfers,Operations,journey workshop,could,3,verify identity,traced,81,67
+REQ-0372,Alerts and servicing,Support,support theme,must,4,link funding source,traced,37,23
+REQ-0373,Controls and audit,Customer,control review,could,5,select product goal,traced,74,60
+REQ-0374,Experience analytics,Product,analytics review,must,6,schedule transfer,open,30,97
+REQ-0375,Identity and eligibility,Design,interview,could,2,configure alerts,traced,67,53
+REQ-0376,Funding and transfers,Engineering,journey workshop,must,3,confirm relationship,traced,23,90
+REQ-0377,Alerts and servicing,Risk,support theme,could,4,discover product fit,traced,60,46
+REQ-0378,Controls and audit,Compliance,control review,should,5,verify identity,traced,97,83
+REQ-0379,Experience analytics,Operations,analytics review,could,6,link funding source,traced,53,39
+REQ-0380,Identity and eligibility,Support,interview,should,2,select product goal,traced,90,76
+REQ-0381,Funding and transfers,Customer,journey workshop,must,3,schedule transfer,traced,46,32
+REQ-0382,Alerts and servicing,Product,support theme,should,4,configure alerts,traced,83,69
+REQ-0383,Controls and audit,Design,control review,must,5,confirm relationship,traced,39,25
+REQ-0384,Experience analytics,Engineering,analytics review,could,6,discover product fit,traced,76,62
+REQ-0385,Identity and eligibility,Risk,interview,must,2,verify identity,partial,32,99
+REQ-0386,Funding and transfers,Compliance,journey workshop,could,3,link funding source,traced,69,55
+REQ-0387,Alerts and servicing,Operations,support theme,must,4,select product goal,traced,25,92
+REQ-0388,Controls and audit,Support,control review,could,5,schedule transfer,traced,62,48
+REQ-0389,Experience analytics,Customer,analytics review,should,6,configure alerts,traced,99,85
+REQ-0390,Identity and eligibility,Product,interview,could,2,confirm relationship,traced,55,41
+REQ-0391,Funding and transfers,Design,journey workshop,should,3,discover product fit,open,92,78
+REQ-0392,Alerts and servicing,Engineering,support theme,could,4,verify identity,traced,48,34
+REQ-0393,Controls and audit,Risk,control review,should,5,link funding source,traced,85,71
+REQ-0394,Experience analytics,Compliance,analytics review,must,6,select product goal,traced,41,27
+REQ-0395,Identity and eligibility,Operations,interview,could,2,schedule transfer,traced,78,64
+REQ-0396,Funding and transfers,Support,journey workshop,must,3,configure alerts,partial,34,20
+REQ-0397,Alerts and servicing,Customer,support theme,could,4,confirm relationship,traced,71,57
+REQ-0398,Controls and audit,Product,control review,must,5,discover product fit,traced,27,94
+REQ-0399,Experience analytics,Design,analytics review,could,6,verify identity,traced,64,50
+REQ-0400,Identity and eligibility,Engineering,interview,should,2,link funding source,traced,20,87
+REQ-0401,Funding and transfers,Risk,journey workshop,could,3,select product goal,traced,57,43
+REQ-0402,Alerts and servicing,Compliance,support theme,should,4,schedule transfer,traced,94,80
+REQ-0403,Controls and audit,Operations,control review,could,5,configure alerts,traced,50,36
+REQ-0404,Experience analytics,Support,analytics review,should,6,confirm relationship,traced,87,73
+REQ-0405,Identity and eligibility,Customer,interview,must,2,discover product fit,traced,43,29
+REQ-0406,Funding and transfers,Product,journey workshop,could,3,verify identity,traced,80,66
+REQ-0407,Alerts and servicing,Design,support theme,must,4,link funding source,partial,36,22
+REQ-0408,Controls and audit,Engineering,control review,could,5,select product goal,open,73,59
+REQ-0409,Experience analytics,Risk,analytics review,must,6,schedule transfer,traced,29,96
+REQ-0410,Identity and eligibility,Compliance,interview,could,2,configure alerts,traced,66,52
+REQ-0411,Funding and transfers,Operations,journey workshop,must,3,confirm relationship,traced,22,89
+REQ-0412,Alerts and servicing,Support,support theme,could,4,discover product fit,traced,59,45
+REQ-0413,Controls and audit,Customer,control review,should,5,verify identity,traced,96,82
+REQ-0414,Experience analytics,Product,analytics review,could,6,link funding source,traced,52,38
+REQ-0415,Identity and eligibility,Design,interview,should,2,select product goal,traced,89,75
+REQ-0416,Funding and transfers,Engineering,journey workshop,must,3,schedule transfer,traced,45,31
+REQ-0417,Alerts and servicing,Risk,support theme,could,4,configure alerts,traced,82,68
+REQ-0418,Controls and audit,Compliance,control review,must,5,confirm relationship,partial,38,24
+REQ-0419,Experience analytics,Operations,analytics review,could,6,discover product fit,traced,75,61
+REQ-0420,Identity and eligibility,Support,interview,must,2,verify identity,traced,31,98
+REQ-0421,Funding and transfers,Customer,journey workshop,could,3,link funding source,traced,68,54
+REQ-0422,Alerts and servicing,Product,support theme,must,4,select product goal,traced,24,91
+REQ-0423,Controls and audit,Design,control review,could,5,schedule transfer,traced,61,47
+REQ-0424,Experience analytics,Engineering,analytics review,should,6,configure alerts,traced,98,84
+REQ-0425,Identity and eligibility,Risk,interview,could,2,confirm relationship,open,54,40
+REQ-0426,Funding and transfers,Compliance,journey workshop,should,3,discover product fit,traced,91,77
+REQ-0427,Alerts and servicing,Operations,support theme,must,4,verify identity,traced,47,33
+REQ-0428,Controls and audit,Support,control review,should,5,link funding source,traced,84,70
+REQ-0429,Experience analytics,Customer,analytics review,must,6,select product goal,partial,40,26
+REQ-0430,Identity and eligibility,Product,interview,could,2,schedule transfer,traced,77,63
+REQ-0431,Funding and transfers,Design,journey workshop,must,3,configure alerts,traced,33,100
+REQ-0432,Alerts and servicing,Engineering,support theme,could,4,confirm relationship,traced,70,56
+REQ-0433,Controls and audit,Risk,control review,must,5,discover product fit,traced,26,93
+REQ-0434,Experience analytics,Compliance,analytics review,could,6,verify identity,traced,63,49
+REQ-0435,Identity and eligibility,Operations,interview,should,2,link funding source,traced,100,86
+REQ-0436,Funding and transfers,Support,journey workshop,could,3,select product goal,traced,56,42
+REQ-0437,Alerts and servicing,Customer,support theme,should,4,schedule transfer,traced,93,79
+REQ-0438,Controls and audit,Product,control review,could,5,configure alerts,traced,49,35
+REQ-0439,Experience analytics,Design,analytics review,should,6,confirm relationship,traced,86,72
+REQ-0440,Identity and eligibility,Engineering,interview,must,2,discover product fit,partial,42,28
+REQ-0441,Funding and transfers,Risk,journey workshop,could,3,verify identity,traced,79,65
+REQ-0442,Alerts and servicing,Compliance,support theme,must,4,link funding source,open,35,21
+REQ-0443,Controls and audit,Operations,control review,could,5,select product goal,traced,72,58
+REQ-0444,Experience analytics,Support,analytics review,must,6,schedule transfer,traced,28,95
+REQ-0445,Identity and eligibility,Customer,interview,could,2,configure alerts,traced,65,51
+REQ-0446,Funding and transfers,Product,journey workshop,should,3,confirm relationship,traced,21,88
+REQ-0447,Alerts and servicing,Design,support theme,could,4,discover product fit,traced,58,44
+REQ-0448,Controls and audit,Engineering,control review,should,5,verify identity,traced,95,81
+REQ-0449,Experience analytics,Risk,analytics review,could,6,link funding source,traced,51,37
+REQ-0450,Identity and eligibility,Compliance,interview,should,2,select product goal,traced,88,74
+REQ-0451,Funding and transfers,Operations,journey workshop,must,3,schedule transfer,partial,44,30
+REQ-0452,Alerts and servicing,Support,support theme,could,4,configure alerts,traced,81,67
+REQ-0453,Controls and audit,Customer,control review,must,5,confirm relationship,traced,37,23
+REQ-0454,Experience analytics,Product,analytics review,could,6,discover product fit,traced,74,60
+REQ-0455,Identity and eligibility,Design,interview,must,2,verify identity,traced,30,97
+REQ-0456,Funding and transfers,Engineering,journey workshop,could,3,link funding source,traced,67,53
+REQ-0457,Alerts and servicing,Risk,support theme,must,4,select product goal,traced,23,90
+REQ-0458,Controls and audit,Compliance,control review,could,5,schedule transfer,traced,60,46
+REQ-0459,Experience analytics,Operations,analytics review,should,6,configure alerts,open,97,83
+REQ-0460,Identity and eligibility,Support,interview,could,2,confirm relationship,traced,53,39

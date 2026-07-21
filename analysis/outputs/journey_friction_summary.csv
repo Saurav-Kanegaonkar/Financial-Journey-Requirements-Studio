@@ -1,0 +1,8 @@
+journey_step,events,completion_rate_pct,support_contact_rate_pct,avg_customer_effort_score
+discover product fit,140,62.9,61.4,60
+verify identity,140,33.6,67.1,60.7
+link funding source,140,62.9,58.6,59.5
+select product goal,140,65,59.3,59.5
+schedule transfer,140,60,62.1,60.6
+configure alerts,140,34.3,67.9,60.6
+confirm relationship,140,64.3,59.3,59.4

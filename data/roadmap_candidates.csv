@@ -1,0 +1,13 @@
+candidate_id,opportunity,primary_segment,target_metric,reach_score,evidence_score,confidence_score,effort_points,control_risk_score,weighted_priority_score,priority_band
+OPP-01,Guided identity recovery,Consumer onboarding,workflow completion,59,92,44,3,82,40.2,Later
+OPP-02,Funding status transparency,Small business setup,transaction activation,96,48,81,4,38,45.6,Later
+OPP-03,Product-goal recommendation prompt,Advisor-assisted servicing,feature adoption,52,85,37,5,75,26.6,Later
+OPP-04,Alert bundle recommendations,Relationship deepening,customer effort,89,41,74,6,31,32,Later
+OPP-05,Branch-to-digital reason codes,Consumer onboarding,roadmap throughput,45,78,30,7,68,13,Later
+OPP-06,Servicing event taxonomy,Small business setup,workflow completion,82,34,67,2,24,42.3,Later
+OPP-07,Control evidence launch checklist,Advisor-assisted servicing,transaction activation,38,71,23,3,61,23.4,Later
+OPP-08,Advisor-assisted journey handoff,Relationship deepening,feature adoption,75,27,60,4,98,24.7,Later
+OPP-09,Transfer schedule confirmation,Consumer onboarding,customer effort,31,64,97,5,54,30.1,Later
+OPP-10,Mobile activation progress tracker,Small business setup,roadmap throughput,68,20,53,6,91,11.1,Later
+OPP-11,Support status deflection,Advisor-assisted servicing,workflow completion,24,57,90,7,47,16.4,Later
+OPP-12,Relationship-depth nudges,Relationship deepening,transaction activation,61,94,46,2,84,45.8,Later

@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 42 24% 97%;
+    --foreground: 218 25% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 218 25% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 25% 13%;
+    --primary: 177 54% 26%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 221 28% 92%;
+    --secondary-foreground: 218 25% 13%;
+    --muted: 220 17% 94%;
+    --muted-foreground: 218 12% 43%;
+    --accent: 37 88% 91%;
+    --accent-foreground: 32 63% 22%;
+    --destructive: 354 66% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 18% 84%;
+    --input: 215 18% 84%;
+    --ring: 177 54% 26%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family:
+      Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+}
+
+@layer components {
+  .metric-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .studio-shell {
+    min-height: 100vh;
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.74), rgba(248, 246, 241, 0.95)),
+      radial-gradient(circle at top left, rgba(18, 131, 126, 0.14), transparent 34%),
+      radial-gradient(circle at bottom right, rgba(245, 158, 11, 0.13), transparent 28%);
+  }
+}
